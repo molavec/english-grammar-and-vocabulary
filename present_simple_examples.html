@@ -14,6 +14,12 @@
         .main-verb { color: #059669; font-weight: bold; }
         .complement { color: #7c3aed; font-weight: bold; }
         .examples-card { border-top-width: 8px; }
+
+        @media print {
+            section {
+                page-break-inside: avoid;
+            }
+        }
     </style>
 </head>
 <body class="p-4 md:p-8">
@@ -34,7 +40,7 @@
         <main class="grid gap-6 md:grid-cols-2">
             <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
                 <h3 class="font-bold text-emerald-700 mb-2">Affirmative — 10 examples</h3>
-                <ol class="list-decimal list-inside space-y-2 text-lg text-slate-700">
+                <ol class="list-decimal list-inside space-y-2 text-slate-700">
                     <li><span class="subject">I</span> <span class="main-verb">work</span> <span class="complement">from home</span>.</li>
                     <li><span class="subject">You</span> <span class="main-verb">read</span> <span class="complement">books</span>.</li>
                     <li><span class="subject">We</span> <span class="main-verb">play</span> <span class="complement">tennis</span> <span class="complement">on Sundays</span>.</li>
@@ -50,7 +56,7 @@
 
             <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
                 <h3 class="font-bold text-emerald-700 mb-2">Negative — 10 examples (5 contractions)</h3>
-                <ol class="list-decimal list-inside space-y-2 text-lg text-slate-700">
+                <ol class="list-decimal list-inside space-y-2 text-slate-700">
                     <li><span class="subject">I</span> <span class="auxiliary">do</span> <span class="not">not</span> <span class="main-verb">like</span> <span class="complement">coffee</span>.</li>
                     <li><span class="subject">You</span> <span class="auxiliary">do</span> <span class="not">not</span> <span class="main-verb">drive</span> <span class="complement">to work</span>.</li>
                     <li><span class="subject">He</span> <span class="auxiliary">does</span> <span class="not">not</span> <span class="main-verb">eat</span> <span class="complement">meat</span>.</li>
@@ -66,7 +72,7 @@
 
             <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
                 <h3 class="font-bold text-emerald-700 mb-2">Yes/No Questions</h3>
-                <ol class="list-decimal list-inside space-y-2 text-lg text-slate-700">
+                <ol class="list-decimal list-inside space-y-2 text-slate-700">
                     <li><span class="auxiliary">Do</span> <span class="subject">I</span> <span class="main-verb">need</span> <span class="complement">a ticket</span>?</li>
                     <li><span class="auxiliary">Do</span> <span class="subject">you</span> <span class="main-verb">know</span> <span class="complement">the answer</span>?</li>
                     <li><span class="auxiliary">Does</span> <span class="subject">he</span> <span class="main-verb">play</span> <span class="complement">guitar</span>?</li>
@@ -82,7 +88,7 @@
 
             <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
                 <h3 class="font-bold text-emerald-700 mb-2">Question Words</h3>
-                <ol class="list-decimal list-inside space-y-2 text-lg text-slate-700">
+                <ol class="list-decimal list-inside space-y-2 text-slate-700">
                     <li><span class="complement">Where</span> <span class="auxiliary">do</span> <span class="subject">you</span> <span class="main-verb">work</span>?</li>
                     <li><span class="complement">What</span> <span class="auxiliary">do</span> <span class="subject">they</span> <span class="main-verb">eat</span>?</li>
                     <li><span class="complement">When</span> <span class="auxiliary">do</span> <span class="subject">classes</span> <span class="main-verb">start</span>?</li>
@@ -98,7 +104,7 @@
         </main>
 
         <footer class="text-center text-slate-400 text-xs mt-8 pb-12">
-            Examples created to match the formula pages' color and structure.
+            Make with ♥️ by your SWEET Cosi.
         </footer>
     </div>
 </body>
