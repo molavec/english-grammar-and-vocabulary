@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,46 +8,1841 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
-        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
-        .examples-card { border-top-width: 8px; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .examples-card {
+            border-top-width: 8px;
+        }
+
+        .subject {
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .auxiliary {
+            color: #ca8004;
+            font-weight: bold;
+        }
+
+        .not {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .main-verb {
+            color: #059669;
+            font-weight: bold;
+        }
+
+        .second-verb {
+            color: #84cc16;
+            font-weight: bold;
+        }
+
+        .complement {
+            color: #7c3aed;
+            font-weight: bold;
+        }
     </style>
 </head>
+
 <body class="p-4 md:p-8">
     <div class="max-w-4xl mx-auto">
         <header class="text-center mb-8">
             <h1 class="text-3xl font-extrabold text-yellow-700 mb-2">Infinitive Examples in All Tenses</h1>
             <p class="text-sm text-slate-500">Examples of infinitive usage (to + verb) across all tenses.</p>
+
+            <div
+                class="mt-6 flex flex-wrap justify-center gap-4 bg-white p-3 rounded-xl shadow-sm border border-slate-200">
+                <span class="flex items-center gap-2 subject"><span class="w-3 h-3 rounded-full bg-blue-600"></span>
+                    Subject</span>
+                <span class="flex items-center gap-2 auxiliary"><span class="w-3 h-3 rounded-full bg-yellow-600"></span>
+                    Auxiliary</span>
+                <span class="flex items-center gap-2 main-verb"><span class="w-3 h-3 rounded-full bg-green-600"></span>
+                    Main Verb</span>
+                <span class="flex items-center gap-2 second-verb"><span class="w-3 h-3 rounded-full bg-lime-600"></span>
+                    Second Verb</span>
+                <span class="flex items-center gap-2 not"><span class="w-3 h-3 rounded-full bg-red-600"></span>
+                    Not</span>
+                <span class="flex items-center gap-2 complement"><span
+                        class="w-3 h-3 rounded-full bg-purple-600"></span> Complement</span>
+            </div>
         </header>
 
-        <main class="grid gap-6 md:grid-cols-2">
-            <section class="bg-white p-6 rounded-xl shadow-md examples-card border-yellow-500">
-                <h3 class="font-bold text-yellow-700 mb-2">Present Tenses</h3>
-                <ul class="list-disc list-inside space-y-2 text-slate-700">
-                    <li><strong>Present Simple:</strong> I want <em>to learn</em>.</li>
-                    <li><strong>Present Continuous:</strong> I am trying <em>to understand</em>.</li>
-                    <li><strong>Present Perfect:</strong> I have decided <em>to stay</em>.</li>
-                    <li><strong>Present Perfect Continuous:</strong> I have been planning <em>to visit</em>.</li>
-                </ul>
+        <main>
+            <!-- Present Tenses -->
+            <section class="mb-12">
+                <div>
+                    <h2 class="text-2xl font-bold text-emerald-700 mb-6 flex items-center gap-2">
+                        <span class="px-3 py-1 bg-emerald-100 rounded-lg">1</span> Present Tenses
+                    </h2>
+                    <h4 class="font-semibold text-lg text-emerald-800 mt-2">Present Simple</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to learn</span> <span class="complement">new skills</span>.
+                                </li>
+                                <li><span class="subject">You</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to remember</span> <span class="complement">the
+                                        password</span>.</li>
+                                <li><span class="subject">He</span> <span class="main-verb">likes</span> <span
+                                        class="second-verb">to read</span> <span class="complement">before bed</span>.
+                                </li>
+                                <li><span class="subject">She</span> <span class="main-verb">prefers</span> <span
+                                        class="second-verb">to walk</span> <span class="complement">to work</span>.</li>
+                                <li><span class="subject">It</span> <span class="main-verb">seems</span> <span
+                                        class="second-verb">to be</span> <span class="complement">a good idea</span>.
+                                </li>
+                                <li><span class="subject">We</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to finish</span> <span class="complement">the project
+                                        soon</span>.</li>
+                                <li><span class="subject">They</span> <span class="main-verb">aim</span> <span
+                                        class="second-verb">to reduce</span> <span class="complement">waste this
+                                        year</span>.</li>
+                                <li><span class="subject">The teacher</span> <span class="main-verb">expects</span>
+                                    <span class="second-verb">to receive</span> <span class="complement">answers</span>.
+                                </li>
+                                <li><span class="subject">My friend</span> <span class="main-verb">plans</span> <span
+                                        class="second-verb">to arrive</span> <span class="complement">early</span>.</li>
+                                <li><span class="subject">People</span> <span class="main-verb">tend</span> <span
+                                        class="second-verb">to avoid</span> <span class="complement">loud places</span>.
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">do</span> <span
+                                        class="not">not</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to go</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">do</span> <span
+                                        class="not">not</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">does</span> <span
+                                        class="not">not</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to cook</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">does</span> <span
+                                        class="not">not</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to return</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">do</span> <span
+                                        class="not">not</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to win</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">do</span> <span
+                                        class="not">not</span> <span class="main-verb">aim</span> <span
+                                        class="second-verb">to lose</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">does</span> <span
+                                        class="not">not</span> <span class="main-verb">seem</span> <span
+                                        class="second-verb">to fit</span>.</li>
+                                <li><span class="subject">The teacher</span> <span class="auxiliary">does</span> <span
+                                        class="not">not</span> <span class="main-verb">expect</span> <span
+                                        class="second-verb">to fail</span>.</li>
+                                <li><span class="subject">My friend</span> <span class="auxiliary">does</span> <span
+                                        class="not">not</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to learn</span>.</li>
+                                <li><span class="subject">People</span> <span class="auxiliary">do</span> <span
+                                        class="not">not</span> <span class="main-verb">tend</span> <span
+                                        class="second-verb">to agree</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Do</span> <span class="subject">you</span> <span
+                                        class="main-verb">want</span> <span class="second-verb">to come</span>?</li>
+                                <li><span class="auxiliary">Does</span> <span class="subject">he</span> <span
+                                        class="main-verb">like</span> <span class="second-verb">to read</span>?</li>
+                                <li><span class="auxiliary">Do</span> <span class="subject">they</span> <span
+                                        class="main-verb">plan</span> <span class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Does</span> <span class="subject">she</span> <span
+                                        class="main-verb">need</span> <span class="second-verb">to work</span>?</li>
+                                <li><span class="auxiliary">Do</span> <span class="subject">we</span> <span
+                                        class="main-verb">hope</span> <span class="second-verb">to finish</span>?</li>
+                                <li><span class="auxiliary">Does</span> <span class="subject">it</span> <span
+                                        class="main-verb">seem</span> <span class="second-verb">to matter</span>?</li>
+                                <li><span class="auxiliary">Do</span> <span class="subject">you</span> <span
+                                        class="main-verb">try</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Does</span> <span class="subject">the team</span> <span
+                                        class="main-verb">aim</span> <span class="second-verb">to succeed</span>?</li>
+                                <li><span class="auxiliary">Do</span> <span class="subject">students</span> <span
+                                        class="main-verb">expect</span> <span class="second-verb">to pass</span>?</li>
+                                <li><span class="auxiliary">Does</span> <span class="subject">your brother</span> <span
+                                        class="main-verb">prefer</span> <span class="second-verb">to drive</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">do</span> <span
+                                        class="subject">you</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">does</span> <span
+                                        class="subject">she</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">do</span> <span
+                                        class="subject">they</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to arrive</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">does</span> <span
+                                        class="subject">he</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">do</span> <span
+                                        class="subject">we</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to improve</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">do</span> <span
+                                        class="subject">you</span> <span class="main-verb">expect</span> <span
+                                        class="second-verb">to see</span>?</li>
+                                <li><span class="complement">Which</span> <span class="auxiliary">book</span> <span
+                                        class="auxiliary">does</span> <span class="subject">she</span> <span
+                                        class="main-verb">choose</span> <span class="second-verb">to read</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">does</span> <span
+                                        class="subject">it</span> <span class="main-verb">seem</span> <span
+                                        class="second-verb">to break</span>?</li>
+                                <li><span class="complement">How often</span> <span class="auxiliary">do</span> <span
+                                        class="subject">they</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to call</span>?</li>
+                                <li><span class="complement">What time</span> <span class="auxiliary">does</span> <span
+                                        class="subject">the show</span> <span class="main-verb">start</span> <span
+                                        class="second-verb">to play</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg text-emerald-800 mt-4">Present Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">am</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to understand</span>
+                                    <span class="complement">the instructions</span>.
+                                </li>
+                                <li><span class="subject">You</span> <span class="auxiliary">are</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to play</span> <span
+                                        class="complement">the guitar</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">is</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to work</span> <span
+                                        class="complement">on the report</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">is</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to move</span> <span
+                                        class="complement">next month</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">is</span> <span
+                                        class="main-verb">beginning</span> <span class="second-verb">to look</span>
+                                    <span class="complement">better</span>.
+                                </li>
+                                <li><span class="subject">We</span> <span class="auxiliary">are</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to present</span>
+                                    <span class="complement">our ideas</span>.
+                                </li>
+                                <li><span class="subject">They</span> <span class="auxiliary">are</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to find</span> <span
+                                        class="complement">a solution</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">is</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to improve</span>
+                                    <span class="complement">accuracy</span>.
+                                </li>
+                                <li><span class="subject">My sister</span> <span class="auxiliary">is</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to speak</span>
+                                    <span class="complement">fluently</span>.
+                                </li>
+                                <li><span class="subject">Customers</span> <span class="auxiliary">are</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to ask</span> <span
+                                        class="complement">more questions</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">am</span> <span
+                                        class="not">not</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to argue</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">are</span> <span
+                                        class="not">not</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to drive</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">is</span> <span
+                                        class="not">not</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to cry</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">is</span> <span
+                                        class="not">not</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to quit</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">is</span> <span
+                                        class="not">not</span> <span class="main-verb">beginning</span> <span
+                                        class="second-verb">to rain</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">are</span> <span
+                                        class="not">not</span> <span class="main-verb">preparing</span> <span
+                                        class="second-verb">to leave</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">are</span> <span
+                                        class="not">not</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to fail</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">is</span> <span
+                                        class="not">not</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to cheat</span>.</li>
+                                <li><span class="subject">My sister</span> <span class="auxiliary">is</span> <span
+                                        class="not">not</span> <span class="main-verb">practicing</span> <span
+                                        class="second-verb">to sing</span>.</li>
+                                <li><span class="subject">Customers</span> <span class="auxiliary">are</span> <span
+                                        class="not">not</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to complain</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Am</span> <span class="subject">I</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Are</span> <span class="subject">you</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to ski</span>?</li>
+                                <li><span class="auxiliary">Is</span> <span class="subject">he</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to
+                                        understand</span>?</li>
+                                <li><span class="auxiliary">Is</span> <span class="subject">she</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to attend</span>?
+                                </li>
+                                <li><span class="auxiliary">Is</span> <span class="subject">it</span> <span
+                                        class="main-verb">beginning</span> <span class="second-verb">to work</span>?
+                                </li>
+                                <li><span class="auxiliary">Are</span> <span class="subject">we</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Are</span> <span class="subject">they</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to join</span>?</li>
+                                <li><span class="auxiliary">Is</span> <span class="subject">the team</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to score</span>?</li>
+                                <li><span class="auxiliary">Is</span> <span class="subject">your sister</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to dance</span>?
+                                </li>
+                                <li><span class="auxiliary">Are</span> <span class="subject">customers</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to buy</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">am</span> <span
+                                        class="subject">I</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to say</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">are</span> <span
+                                        class="subject">you</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to swim</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">is</span> <span
+                                        class="subject">he</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to run</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">is</span> <span
+                                        class="subject">she</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to stay</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">is</span> <span
+                                        class="subject">it</span> <span class="main-verb">beginning</span> <span
+                                        class="second-verb">to fade</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">are</span> <span
+                                        class="subject">we</span> <span class="main-verb">preparing</span> <span
+                                        class="second-verb">to eat</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">are</span> <span
+                                        class="subject">they</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">is</span> <span
+                                        class="subject">the team</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to lose</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">is</span> <span
+                                        class="subject">your sister</span> <span class="main-verb">practicing</span>
+                                    <span class="second-verb">to ride</span>?
+                                </li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">are</span> <span
+                                        class="subject">customers</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg  text-emerald-800 mt-4">Present Perfect</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to stay</span> <span
+                                        class="complement">for another week</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">chosen</span> <span class="second-verb">to join</span> <span
+                                        class="complement">the team</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to help</span> <span
+                                        class="complement">with the task</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">refused</span> <span class="second-verb">to comment</span>
+                                    <span class="complement">on the issue</span>.
+                                </li>
+                                <li><span class="subject">It</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to rain</span> <span
+                                        class="complement">heavily</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to meet</span> <span
+                                        class="complement">at noon</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to solve</span> <span
+                                        class="complement">the problem</span>.</li>
+                                <li><span class="subject">The group</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to expand</span>
+                                    <span class="complement">operations</span>.
+                                </li>
+                                <li><span class="subject">My colleague</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">offered</span> <span class="second-verb">to review</span>
+                                    <span class="complement">the draft</span>.
+                                </li>
+                                <li><span class="subject">Researchers</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">begun</span> <span class="second-verb">to explore</span> <span
+                                        class="complement">the idea</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">chosen</span> <span
+                                        class="second-verb">to join</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">promised</span> <span
+                                        class="second-verb">to help</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">refused</span> <span
+                                        class="second-verb">to comment</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to rain</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to meet</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">managed</span> <span
+                                        class="second-verb">to solve</span>.</li>
+                                <li><span class="subject">The group</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to expand</span>.</li>
+                                <li><span class="subject">My colleague</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">offered</span> <span
+                                        class="second-verb">to review</span>.</li>
+                                <li><span class="subject">Researchers</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">begun</span> <span
+                                        class="second-verb">to explore</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Have</span> <span class="subject">I</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to stay</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">you</span> <span
+                                        class="main-verb">chosen</span> <span class="second-verb">to join</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">he</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">she</span> <span
+                                        class="main-verb">refused</span> <span class="second-verb">to comment</span>?
+                                </li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">it</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to rain</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">we</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to meet</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">they</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to solve</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">the group</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to expand</span>?
+                                </li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">my colleague</span> <span
+                                        class="main-verb">offered</span> <span class="second-verb">to review</span>?
+                                </li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">researchers</span> <span
+                                        class="main-verb">begun</span> <span class="second-verb">to explore</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">Why</span> <span class="auxiliary">have</span> <span
+                                        class="subject">I</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to stay</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">have</span> <span
+                                        class="subject">you</span> <span class="main-verb">chosen</span> <span
+                                        class="second-verb">to join</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">has</span> <span
+                                        class="subject">he</span> <span class="main-verb">promised</span> <span
+                                        class="second-verb">to help</span> <span class="complement">with</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">has</span> <span
+                                        class="subject">she</span> <span class="main-verb">refused</span> <span
+                                        class="second-verb">to comment</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">has</span> <span
+                                        class="subject">it</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to rain</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">have</span> <span
+                                        class="subject">we</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">have</span> <span
+                                        class="subject">they</span> <span class="main-verb">managed</span> <span
+                                        class="second-verb">to solve</span> <span class="complement">it</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">has</span> <span
+                                        class="subject">the group</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to expand</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">has</span> <span
+                                        class="subject">my colleague</span> <span class="main-verb">offered</span> <span
+                                        class="second-verb">to review</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">have</span> <span
+                                        class="subject">researchers</span> <span class="main-verb">begun</span> <span
+                                        class="second-verb">to explore</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg text-emerald-800 mt-4">Present Perfect Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">been planning</span> <span class="second-verb">to visit</span>
+                                    <span class="complement">that museum</span>.
+                                </li>
+                                <li><span class="subject">You</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to contact</span>
+                                    <span class="complement">support</span>.
+                                </li>
+                                <li><span class="subject">He</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">been learning</span> <span class="second-verb">to code</span>
+                                    <span class="complement">for weeks</span>.
+                                </li>
+                                <li><span class="subject">She</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">been preparing</span> <span class="second-verb">to
+                                        apply</span> <span class="complement">for jobs</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">been starting</span> <span class="second-verb">to
+                                        change</span> <span class="complement">slowly</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">been hoping</span> <span class="second-verb">to improve</span>
+                                    <span class="complement">results</span>.
+                                </li>
+                                <li><span class="subject">They</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">been attempting</span> <span class="second-verb">to
+                                        reduce</span> <span class="complement">costs</span>.</li>
+                                <li><span class="subject">The class</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">been practicing</span> <span class="second-verb">to
+                                        perform</span> <span class="complement">well</span>.</li>
+                                <li><span class="subject">My team</span> <span class="auxiliary">has</span> <span
+                                        class="main-verb">been arranging</span> <span class="second-verb">to
+                                        launch</span> <span class="complement">soon</span>.</li>
+                                <li><span class="subject">Scientists</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to prove</span>
+                                    <span class="complement">the theory</span>.
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">been planning</span> <span
+                                        class="second-verb">to visit</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to contact</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">been learning</span> <span
+                                        class="second-verb">to code</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">been preparing</span> <span
+                                        class="second-verb">to apply</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">been starting</span> <span
+                                        class="second-verb">to change</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">been hoping</span> <span
+                                        class="second-verb">to improve</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">been attempting</span> <span
+                                        class="second-verb">to reduce</span>.</li>
+                                <li><span class="subject">The class</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">been practicing</span> <span
+                                        class="second-verb">to perform</span>.</li>
+                                <li><span class="subject">My team</span> <span class="auxiliary">has</span> <span
+                                        class="not">not</span> <span class="main-verb">been arranging</span> <span
+                                        class="second-verb">to launch</span>.</li>
+                                <li><span class="subject">Scientists</span> <span class="auxiliary">have</span> <span
+                                        class="not">not</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to prove</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Have</span> <span class="subject">I</span> <span
+                                        class="main-verb">been planning</span> <span class="second-verb">to
+                                        visit</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">you</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to
+                                        contact</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">he</span> <span
+                                        class="main-verb">been learning</span> <span class="second-verb">to code</span>?
+                                </li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">she</span> <span
+                                        class="main-verb">been preparing</span> <span class="second-verb">to
+                                        apply</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">it</span> <span
+                                        class="main-verb">been starting</span> <span class="second-verb">to
+                                        change</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">we</span> <span
+                                        class="main-verb">been hoping</span> <span class="second-verb">to
+                                        improve</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">they</span> <span
+                                        class="main-verb">been attempting</span> <span class="second-verb">to
+                                        reduce</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">the class</span> <span
+                                        class="main-verb">been practicing</span> <span class="second-verb">to
+                                        perform</span>?</li>
+                                <li><span class="auxiliary">Has</span> <span class="subject">my team</span> <span
+                                        class="main-verb">been arranging</span> <span class="second-verb">to
+                                        launch</span>?</li>
+                                <li><span class="auxiliary">Have</span> <span class="subject">scientists</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to prove</span>?
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
+                            <h4 class="font-semibold text-lg text-emerald-800 mt-4">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">Where</span> <span class="auxiliary">have</span> <span
+                                        class="subject">I</span> <span class="main-verb">been planning</span> <span
+                                        class="second-verb">to visit</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">have</span> <span
+                                        class="subject">you</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to contact</span>?</li>
+                                <li><span class="complement">How long</span> <span class="auxiliary">has</span> <span
+                                        class="subject">he</span> <span class="main-verb">been learning</span> <span
+                                        class="second-verb">to code</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">has</span> <span
+                                        class="subject">she</span> <span class="main-verb">been preparing</span> <span
+                                        class="second-verb">to apply</span> <span class="complement">for</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">has</span> <span
+                                        class="subject">it</span> <span class="main-verb">been starting</span> <span
+                                        class="second-verb">to change</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">have</span> <span
+                                        class="subject">we</span> <span class="main-verb">been hoping</span> <span
+                                        class="second-verb">to improve</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">have</span> <span
+                                        class="subject">they</span> <span class="main-verb">been attempting</span> <span
+                                        class="second-verb">to reduce</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">has</span> <span
+                                        class="subject">the class</span> <span class="main-verb">been practicing</span>
+                                    <span class="second-verb">to perform</span>?
+                                </li>
+                                <li><span class="complement">When</span> <span class="auxiliary">has</span> <span
+                                        class="subject">my team</span> <span class="main-verb">been arranging</span>
+                                    <span class="second-verb">to launch</span>?
+                                </li>
+                                <li><span class="complement">What</span> <span class="auxiliary">have</span> <span
+                                        class="subject">scientists</span> <span class="main-verb">been trying</span>
+                                    <span class="second-verb">to prove</span>?
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
             </section>
 
-            <section class="bg-white p-6 rounded-xl shadow-md examples-card border-yellow-500">
-                <h3 class="font-bold text-yellow-700 mb-2">Past Tenses</h3>
-                <ul class="list-disc list-inside space-y-2 text-slate-700">
-                    <li><strong>Past Simple:</strong> She needed <em>to leave</em>.</li>
-                    <li><strong>Past Continuous:</strong> She was hoping <em>to see</em>.</li>
-                    <li><strong>Past Perfect:</strong> She had promised <em>to help</em>.</li>
-                    <li><strong>Past Perfect Continuous:</strong> She had been preparing <em>to present</em>.</li>
-                </ul>
+            <!-- Past Tenses -->
+
+            <!-- Past Tenses -->
+            <section class="mb-12">
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-6 flex items-center gap-2">
+                        <span class="px-3 py-1 bg-blue-100 rounded-lg">2</span> Past Tenses
+                    </h2>
+
+                    <h4 class="font-semibold text-lg text-blue-800 mt-2">Past Simple</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">She</span> <span class="main-verb">needed</span> <span
+                                        class="second-verb">to leave</span> <span class="complement">early
+                                        yesterday</span>.</li>
+                                <li><span class="subject">I</span> <span class="main-verb">wanted</span> <span
+                                        class="second-verb">to speak</span> <span class="complement">with you after
+                                        class</span>.
+                                </li>
+                                <li><span class="subject">He</span> <span class="main-verb">refused</span> <span
+                                        class="second-verb">to cooperate</span> <span class="complement">last
+                                        week</span>.</li>
+                                <li><span class="subject">They</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to postpone</span> <span class="complement">the
+                                        meeting</span>.</li>
+                                <li><span class="subject">We</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to surprise</span> <span class="complement">her on
+                                        Saturday</span>.</li>
+                                <li><span class="subject">The manager</span> <span class="main-verb">chose</span> <span
+                                        class="second-verb">to promote</span> <span class="complement">a junior
+                                        staffer</span>.</li>
+                                <li><span class="subject">My parents</span> <span class="main-verb">hoped</span> <span
+                                        class="second-verb">to visit</span> <span class="complement">us then</span>.
+                                </li>
+                                <li><span class="subject">Students</span> <span class="main-verb">tried</span> <span
+                                        class="second-verb">to finish</span> <span class="complement">the
+                                        assignment</span>.</li>
+                                <li><span class="subject">She</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to help</span> <span class="complement">with the charity
+                                        event</span>.
+                                </li>
+                                <li><span class="subject">He</span> <span class="main-verb">expected</span> <span
+                                        class="second-verb">to receive</span> <span class="complement">the
+                                        package</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to go</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to cook</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to return</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to win</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">aim</span> <span
+                                        class="second-verb">to lose</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">seem</span> <span
+                                        class="second-verb">to fit</span>.</li>
+                                <li><span class="subject">The teacher</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">expect</span> <span
+                                        class="second-verb">to fail</span>.</li>
+                                <li><span class="subject">My friend</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to learn</span>.</li>
+                                <li><span class="subject">People</span> <span class="auxiliary">did</span> <span
+                                        class="not">not</span> <span class="main-verb">tend</span> <span
+                                        class="second-verb">to agree</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Did</span> <span class="subject">you</span> <span
+                                        class="main-verb">want</span> <span class="second-verb">to come</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">he</span> <span
+                                        class="main-verb">like</span> <span class="second-verb">to read</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">they</span> <span
+                                        class="main-verb">plan</span> <span class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">she</span> <span
+                                        class="main-verb">need</span> <span class="second-verb">to work</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">we</span> <span
+                                        class="main-verb">hope</span> <span class="second-verb">to finish</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">it</span> <span
+                                        class="main-verb">seem</span> <span class="second-verb">to matter</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">you</span> <span
+                                        class="main-verb">try</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">the team</span> <span
+                                        class="main-verb">aim</span> <span class="second-verb">to succeed</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">students</span> <span
+                                        class="main-verb">expect</span> <span class="second-verb">to pass</span>?</li>
+                                <li><span class="auxiliary">Did</span> <span class="subject">your brother</span> <span
+                                        class="main-verb">prefer</span> <span class="second-verb">to drive</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">did</span> <span
+                                        class="subject">you</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">did</span> <span
+                                        class="subject">she</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">did</span> <span
+                                        class="subject">they</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to arrive</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">did</span> <span
+                                        class="subject">he</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">did</span> <span
+                                        class="subject">we</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to improve</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">did</span> <span
+                                        class="subject">you</span> <span class="main-verb">expect</span> <span
+                                        class="second-verb">to see</span>?</li>
+                                <li><span class="complement">Which</span> <span class="auxiliary">book</span> <span
+                                        class="auxiliary">did</span> <span class="subject">she</span> <span
+                                        class="main-verb">choose</span> <span class="second-verb">to read</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">did</span> <span
+                                        class="subject">it</span> <span class="main-verb">seem</span> <span
+                                        class="second-verb">to break</span>?</li>
+                                <li><span class="complement">How often</span> <span class="auxiliary">did</span> <span
+                                        class="subject">they</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to call</span>?</li>
+                                <li><span class="complement">What time</span> <span class="auxiliary">did</span> <span
+                                        class="subject">the show</span> <span class="main-verb">start</span> <span
+                                        class="second-verb">to play</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">She</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to see</span> <span
+                                        class="complement">an improvement at the time</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to reach</span> <span
+                                        class="complement">you during the afternoon</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to move</span> <span
+                                        class="complement">when the job ended</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to present</span>
+                                    <span class="complement">her results then</span>.
+                                </li>
+                                <li><span class="subject">It</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">beginning</span> <span class="second-verb">to snow</span>
+                                    <span class="complement">as we walked home</span>.
+                                </li>
+                                <li><span class="subject">We</span> <span class="auxiliary">were</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to contact</span>
+                                    <span class="complement">the client all day</span>.
+                                </li>
+                                <li><span class="subject">They</span> <span class="auxiliary">were</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to use</span> <span
+                                        class="complement">the new software</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to improve</span>
+                                    <span class="complement">last season</span>.
+                                </li>
+                                <li><span class="subject">My neighbor</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to renovate</span>
+                                    <span class="complement">the kitchen</span>.
+                                </li>
+                                <li><span class="subject">She</span> <span class="auxiliary">was</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to perform</span>
+                                    <span class="complement">that scene</span>.
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to help</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">were</span> <span
+                                        class="not">not</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to drive</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to cry</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to quit</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">beginning</span> <span
+                                        class="second-verb">to rain</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">were</span> <span
+                                        class="not">not</span> <span class="main-verb">preparing</span> <span
+                                        class="second-verb">to leave</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">were</span> <span
+                                        class="not">not</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to fail</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to cheat</span>.</li>
+                                <li><span class="subject">My sister</span> <span class="auxiliary">was</span> <span
+                                        class="not">not</span> <span class="main-verb">practicing</span> <span
+                                        class="second-verb">to sing</span>.</li>
+                                <li><span class="subject">Customers</span> <span class="auxiliary">were</span> <span
+                                        class="not">not</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to complain</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Was</span> <span class="subject">I</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Were</span> <span class="subject">you</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to ski</span>?</li>
+                                <li><span class="auxiliary">Was</span> <span class="subject">he</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to
+                                        understand</span>?</li>
+                                <li><span class="auxiliary">Was</span> <span class="subject">she</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to attend</span>?
+                                </li>
+                                <li><span class="auxiliary">Was</span> <span class="subject">it</span> <span
+                                        class="main-verb">beginning</span> <span class="second-verb">to work</span>?
+                                </li>
+                                <li><span class="auxiliary">Were</span> <span class="subject">we</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Were</span> <span class="subject">they</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to join</span>?</li>
+                                <li><span class="auxiliary">Was</span> <span class="subject">the team</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to score</span>?</li>
+                                <li><span class="auxiliary">Was</span> <span class="subject">your sister</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to dance</span>?
+                                </li>
+                                <li><span class="auxiliary">Were</span> <span class="subject">customers</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to buy</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">was</span> <span
+                                        class="subject">I</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to say</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">were</span> <span
+                                        class="subject">you</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to swim</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">was</span> <span
+                                        class="subject">he</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to run</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">was</span> <span
+                                        class="subject">she</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to stay</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">was</span> <span
+                                        class="subject">it</span> <span class="main-verb">beginning</span> <span
+                                        class="second-verb">to fade</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">were</span> <span
+                                        class="subject">we</span> <span class="main-verb">preparing</span> <span
+                                        class="second-verb">to eat</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">were</span> <span
+                                        class="subject">they</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">was</span> <span
+                                        class="subject">the team</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to lose</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">was</span> <span
+                                        class="subject">your sister</span> <span class="main-verb">practicing</span>
+                                    <span class="second-verb">to ride</span>?
+                                </li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">were</span> <span
+                                        class="subject">customers</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Perfect</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to help</span> <span
+                                        class="complement">before she left</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">hoped</span> <span class="second-verb">to attend</span> <span
+                                        class="complement">the conference</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to sell</span> <span
+                                        class="complement">the car earlier</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to launch</span>
+                                    <span class="complement">the product by then</span>.
+                                </li>
+                                <li><span class="subject">We</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to cancel</span>
+                                    <span class="complement">the trip</span>.
+                                </li>
+                                <li><span class="subject">The committee</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">chosen</span> <span class="second-verb">to fund</span> <span
+                                        class="complement">the project</span>.</li>
+                                <li><span class="subject">My boss</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">asked</span> <span class="second-verb">to review</span> <span
+                                        class="complement">the report</span>.</li>
+                                <li><span class="subject">Students</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">failed</span> <span class="second-verb">to submit</span> <span
+                                        class="complement">on time</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to call</span> <span
+                                        class="complement">after the meeting</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to retire</span>
+                                    <span class="complement">by last year</span>.
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">chosen</span> <span
+                                        class="second-verb">to join</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">promised</span> <span
+                                        class="second-verb">to help</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">refused</span> <span
+                                        class="second-verb">to comment</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to rain</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to meet</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">managed</span> <span
+                                        class="second-verb">to solve</span>.</li>
+                                <li><span class="subject">The group</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to expand</span>.</li>
+                                <li><span class="subject">My colleague</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">offered</span> <span
+                                        class="second-verb">to review</span>.</li>
+                                <li><span class="subject">Researchers</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">begun</span> <span
+                                        class="second-verb">to explore</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Had</span> <span class="subject">you</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to stay</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">she</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to call</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">he</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">they</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to leave</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">it</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to snow</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">we</span> <span
+                                        class="main-verb">chosen</span> <span class="second-verb">to go</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">the team</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">your boss</span> <span
+                                        class="main-verb">offered</span> <span class="second-verb">to pay</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">students</span> <span
+                                        class="main-verb">failed</span> <span class="second-verb">to submit</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">the car</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to break</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">you</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to stay</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">had</span> <span
+                                        class="subject">she</span> <span class="main-verb">promised</span> <span
+                                        class="second-verb">to call</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">had</span> <span
+                                        class="subject">he</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">had</span> <span
+                                        class="subject">they</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">it</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to snow</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">had</span> <span
+                                        class="subject">we</span> <span class="main-verb">chosen</span> <span
+                                        class="second-verb">to help</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">had</span> <span
+                                        class="subject">the team</span> <span class="main-verb">managed</span> <span
+                                        class="second-verb">to fix</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">your boss</span> <span class="main-verb">offered</span> <span
+                                        class="second-verb">to pay</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">students</span> <span class="main-verb">failed</span> <span
+                                        class="second-verb">to submit</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">had</span> <span
+                                        class="subject">the car</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to break</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Perfect Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">had</span>
+                                    <span "main-verb">been
+                                        hope</span><span class="main-verb">been hoping</span> <span
+                                        class="second-verb">to
+                                        finish</span> <span class="complement">it by the deadline</span>.
+                                </li>
+                                <li><span class="subject">You</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to fix</span>
+                                    <span class="complement">the car all day</span>.
+                                </li>
+                                <li><span class="subject">He</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been planning</span> <span class="second-verb">to visit</span>
+                                    <span class="complement">Europe for years</span>.
+                                </li>
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been preparing</span> <span class="second-verb">to
+                                        launch</span> <span class="complement">her business</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been starting</span> <span class="second-verb">to leak</span>
+                                    <span class="complement">before the rain stopped</span>.
+                                </li>
+                                <li><span class="subject">We</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been attempting</span> <span class="second-verb">to
+                                        contact</span> <span class="complement">you repeatedly</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been practicing</span> <span class="second-verb">to
+                                        win</span> <span class="complement">the championship</span>.</li>
+                                <li><span class="subject">The researchers</span> <span class="auxiliary">had</span>
+                                    <span class="main-verb">been trying</span> <span class="second-verb">to
+                                        solve</span> <span class="complement">the mystery</span>.
+                                </li>
+                                <li><span class="subject">My team</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been arranging</span> <span class="second-verb">to meet</span>
+                                    <span class="complement">for weeks</span>.
+                                </li>
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="main-verb">been learning</span> <span class="second-verb">to
+                                        drive</span> <span class="complement">since summer</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been planning</span> <span
+                                        class="second-verb">to visit</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to contact</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been learning</span> <span
+                                        class="second-verb">to code</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been preparing</span> <span
+                                        class="second-verb">to apply</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been starting</span> <span
+                                        class="second-verb">to change</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been hoping</span> <span
+                                        class="second-verb">to improve</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been attempting</span> <span
+                                        class="second-verb">to reduce</span>.</li>
+                                <li><span class="subject">The class</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been practicing</span> <span
+                                        class="second-verb">to perform</span>.</li>
+                                <li><span class="subject">My team</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been arranging</span> <span
+                                        class="second-verb">to launch</span>.</li>
+                                <li><span class="subject">Scientists</span> <span class="auxiliary">had</span> <span
+                                        class="not">not</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to prove</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Had</span> <span class="subject">you</span> <span
+                                        class="main-verb">been planning</span> <span class="second-verb">to
+                                        visit</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">he</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to call</span>?
+                                </li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">she</span> <span
+                                        class="main-verb">been learning</span> <span class="second-verb">to
+                                        drive</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">they</span> <span
+                                        class="main-verb">been preparing</span> <span class="second-verb">to
+                                        leave</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">it</span> <span
+                                        class="main-verb">been starting</span> <span class="second-verb">to fade</span>?
+                                </li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">we</span> <span
+                                        class="main-verb">been hoping</span> <span class="second-verb">to win</span>?
+                                </li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">the team</span> <span
+                                        class="main-verb">been attempting</span> <span class="second-verb">to
+                                        fix</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">the class</span> <span
+                                        class="main-verb">been practicing</span> <span class="second-verb">to
+                                        sing</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">your group</span> <span
+                                        class="main-verb">been arranging</span> <span class="second-verb">to
+                                        meet</span>?</li>
+                                <li><span class="auxiliary">Had</span> <span class="subject">researchers</span> <span
+                                        class="main-verb">been trying</span> <span class="second-verb">to find</span>?
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
+                            <h4 class="font-semibold text-lg text-blue-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">Where</span> <span class="auxiliary">had</span> <span
+                                        class="subject">you</span> <span class="main-verb">been planning</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">he</span> <span class="main-verb">been trying</span> <span
+                                        class="second-verb">to call</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">had</span> <span
+                                        class="subject">she</span> <span class="main-verb">been learning</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">had</span> <span
+                                        class="subject">they</span> <span class="main-verb">been preparing</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">had</span> <span
+                                        class="subject">it</span> <span class="main-verb">been starting</span> <span
+                                        class="second-verb">to fade</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">had</span> <span
+                                        class="subject">we</span> <span class="main-verb">been hoping</span> <span
+                                        class="second-verb">to win</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">had</span> <span
+                                        class="subject">the team</span> <span class="main-verb">been attempting</span>
+                                    <span class="second-verb">to fix</span>?
+                                </li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">had</span> <span
+                                        class="subject">the class</span> <span class="main-verb">been practicing</span>
+                                    <span class="second-verb">to sing</span>?
+                                </li>
+                                <li><span class="complement">When</span> <span class="auxiliary">had</span> <span
+                                        class="subject">your group</span> <span class="main-verb">been arranging</span>
+                                    <span class="second-verb">to meet</span>?
+                                </li>
+                                <li><span class="complement">What</span> <span class="auxiliary">had</span> <span
+                                        class="subject">researchers</span> <span class="main-verb">been trying</span>
+                                    <span class="second-verb">to find</span>?
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
             </section>
 
-            <section class="bg-white p-6 rounded-xl shadow-md examples-card border-yellow-500">
-                <h3 class="font-bold text-yellow-700 mb-2">Future Tenses</h3>
-                <ul class="list-disc list-inside space-y-2 text-slate-700">
-                    <li><strong>Future Simple:</strong> They will decide <em>to join</em>.</li>
-                    <li><strong>Future Continuous:</strong> They will be trying <em>to finish</em>.</li>
-                    <li><strong>Future Perfect:</strong> They will have managed <em>to complete</em>.</li>
-                    <li><strong>Future Perfect Continuous:</strong> They will have been planning <em>to travel</em>.</li>
-                </ul>
+            <!-- Future Tenses -->
+            <section class="mb-12">
+                <h3 class="font-bold text-2xl text-purple-700 mb-6 border-b-2 border-purple-200 pb-2">Future Tenses
+                </h3>
+
+                <!-- Future Simple -->
+                <div class="mb-12">
+                    <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Simple</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">decide</span> <span class="second-verb">to join</span> <span
+                                        class="complement">the program next month</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">try</span> <span class="second-verb">to finish</span> <span
+                                        class="complement">the task by Friday</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">choose</span> <span class="second-verb">to accept</span> <span
+                                        class="complement">the offer</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">want</span> <span class="second-verb">to travel</span> <span
+                                        class="complement">after graduation</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">plan</span> <span class="second-verb">to launch</span> <span
+                                        class="complement">the site soon</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">hope</span> <span class="second-verb">to find</span> <span
+                                        class="complement">a solution</span>.</li>
+                                <li><span class="subject">The board</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">decide</span> <span class="second-verb">to fund</span> <span
+                                        class="complement">the initiative</span>.</li>
+                                <li><span class="subject">My friend</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">ask</span> <span class="second-verb">to join</span> <span
+                                        class="complement">the committee</span>.</li>
+                                <li><span class="subject">Scientists</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">continue</span> <span class="second-verb">to explore</span>
+                                    <span class="complement">the problem</span>.</li>
+                                <li><span class="subject">People</span> <span class="auxiliary">will</span> <span
+                                        class="main-verb">choose</span> <span class="second-verb">to support</span>
+                                    <span class="complement">the cause</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to go</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">need</span> <span
+                                        class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to cook</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to attend</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to find</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to win</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">start</span> <span
+                                        class="second-verb">to rain</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">decide</span> <span
+                                        class="second-verb">to play</span>.</li>
+                                <li><span class="subject">My boss</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">agree</span> <span
+                                        class="second-verb">to pay</span>.</li>
+                                <li><span class="subject">Students</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="main-verb">fail</span> <span
+                                        class="second-verb">to learn</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Will</span> <span class="subject">you</span> <span
+                                        class="main-verb">want</span> <span class="second-verb">to come</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">he</span> <span
+                                        class="main-verb">like</span> <span class="second-verb">to read</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">she</span> <span
+                                        class="main-verb">plan</span> <span class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">they</span> <span
+                                        class="main-verb">try</span> <span class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">it</span> <span
+                                        class="main-verb">start</span> <span class="second-verb">to snow</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">we</span> <span
+                                        class="main-verb">hope</span> <span class="second-verb">to see</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the dog</span> <span
+                                        class="main-verb">need</span> <span class="second-verb">to eat</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">your friend</span> <span
+                                        class="main-verb">decide</span> <span class="second-verb">to join</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the car</span> <span
+                                        class="main-verb">start</span> <span class="second-verb">to move</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">customers</span> <span
+                                        class="main-verb">agree</span> <span class="second-verb">to buy</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">you</span> <span class="main-verb">want</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">she</span> <span class="main-verb">like</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">he</span> <span class="main-verb">plan</span> <span
+                                        class="second-verb">to leave</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">they</span> <span class="main-verb">try</span> <span
+                                        class="second-verb">to hide</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">will</span> <span
+                                        class="subject">it</span> <span class="main-verb">start</span> <span
+                                        class="second-verb">to work</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">will</span> <span
+                                        class="subject">we</span> <span class="main-verb">hope</span> <span
+                                        class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the team</span> <span class="main-verb">decide</span> <span
+                                        class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">your boss</span> <span class="main-verb">refuse</span> <span
+                                        class="second-verb">to sign</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">students</span> <span class="main-verb">learn</span> <span
+                                        class="second-verb">to swim</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the game</span> <span class="main-verb">start</span> <span
+                                        class="second-verb">to end</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future Continuous -->
+                <div class="mb-12">
+                    <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">They</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to finish</span> <span
+                                        class="complement">the experiment tomorrow</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to contact</span>
+                                    <span class="complement">the client at that time</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to use</span> <span
+                                        class="complement">the new system next week</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to present</span>
+                                    <span class="complement">at the conference</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to change</span>
+                                    <span class="complement">as the project evolves</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to expand</span>
+                                    <span class="complement">production in May</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to perform</span>
+                                    <span class="complement">for the show</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to improve</span>
+                                    <span class="complement">the score</span>.</li>
+                                <li><span class="subject">My neighbor</span> <span class="auxiliary">will be</span>
+                                    <span class="main-verb">arranging</span> <span class="second-verb">to
+                                        renovate</span> <span class="complement">the house</span>.</li>
+                                <li><span class="subject">Students</span> <span class="auxiliary">will be</span> <span
+                                        class="main-verb">studying</span> <span class="second-verb">to pass</span> <span
+                                        class="complement">the exam then</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to help</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to drive</span>.
+                                </li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to leave</span>.
+                                </li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to snow</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to win</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to sing</span>.
+                                </li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to score</span>.
+                                </li>
+                                <li><span class="subject">My sister</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">arranging</span> <span class="second-verb">to meet</span>.
+                                </li>
+                                <li><span class="subject">Customers</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">waiting</span> <span class="second-verb">to buy</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Will</span> <span class="subject">you</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">she</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to ski</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">he</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">they</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">preparing</span> <span
+                                        class="second-verb">to start</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">it</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to rain</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">we</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to see</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the band</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">practicing</span> <span
+                                        class="second-verb">to play</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the team</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">attempting</span> <span
+                                        class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">your brother</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">arranging</span> <span
+                                        class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">customers</span> <span
+                                        class="auxiliary">be</span> <span class="main-verb">waiting</span> <span
+                                        class="second-verb">to enter</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">you</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">she</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to swim</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">he</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to leave</span>?
+                                </li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">they</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to go</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">will</span> <span
+                                        class="subject">it</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to change</span>?
+                                </li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">will</span> <span
+                                        class="subject">we</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the team</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to fix</span>?
+                                </li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the class</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to dance</span>?
+                                </li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">your group</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">arranging</span> <span class="second-verb">to meet</span>?
+                                </li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">customers</span> <span class="auxiliary">be</span> <span
+                                        class="main-verb">waiting</span> <span class="second-verb">to buy</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future Perfect -->
+                <div class="mb-12">
+                    <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Perfect</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">They</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to complete</span>
+                                    <span class="complement">the task by Monday</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to accept</span>
+                                    <span class="complement">the offer before then</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to move</span> <span
+                                        class="complement">by the end of the year</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">arranged</span> <span class="second-verb">to meet</span> <span
+                                        class="complement">the client</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">prepared</span> <span class="second-verb">to launch</span>
+                                    <span class="complement">the product</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">learned</span> <span class="second-verb">to operate</span>
+                                    <span class="complement">the equipment</span>.</li>
+                                <li><span class="subject">The committee</span> <span class="auxiliary">will have</span>
+                                    <span class="main-verb">chosen</span> <span class="second-verb">to invest</span>
+                                    <span class="complement">in the idea</span>.</li>
+                                <li><span class="subject">My team</span> <span class="auxiliary">will have</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to reduce</span>
+                                    <span class="complement">costs</span>.</li>
+                                <li><span class="subject">Engineers</span> <span class="auxiliary">will have</span>
+                                    <span class="main-verb">developed</span> <span class="second-verb">to solve</span>
+                                    <span class="complement">the issue</span>.</li>
+                                <li><span class="subject">Researchers</span> <span class="auxiliary">will have</span>
+                                    <span class="main-verb">started</span> <span class="second-verb">to publish</span>
+                                    <span class="complement">the results</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to stay</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to call</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to help</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to move</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to melt</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to finish</span>.
+                                </li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">chosen</span> <span class="second-verb">to go</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">learned</span> <span class="second-verb">to play</span>.</li>
+                                <li><span class="subject">My boss</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">offered</span> <span class="second-verb">to pay</span>.</li>
+                                <li><span class="subject">Students</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">failed</span> <span class="second-verb">to submit</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Will</span> <span class="subject">you</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">decided</span> <span
+                                        class="second-verb">to go</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">she</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">promised</span> <span
+                                        class="second-verb">to write</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">he</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to sign</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">they</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">planned</span> <span
+                                        class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">it</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">started</span> <span
+                                        class="second-verb">to rain</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">we</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">managed</span> <span
+                                        class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the team</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">learned</span> <span
+                                        class="second-verb">to work</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">your boss</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">offered</span> <span
+                                        class="second-verb">to help</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">customers</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">agreed</span> <span
+                                        class="second-verb">to buy</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the project</span> <span
+                                        class="auxiliary">have</span> <span class="main-verb">failed</span> <span
+                                        class="second-verb">to launch</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">you</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">decided</span> <span class="second-verb">to leave</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">she</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">promised</span> <span class="second-verb">to return</span>?
+                                </li>
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">he</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">agreed</span> <span class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">they</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">planned</span> <span class="second-verb">to stay</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">it</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to snow</span>?</li>
+                                <li><span class="complement">How</span> <span class="auxiliary">will</span> <span
+                                        class="subject">we</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">managed</span> <span class="second-verb">to escape</span>?
+                                </li>
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the team</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">learned</span> <span class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">your boss</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">offered</span> <span class="second-verb">to pay</span>?</li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">students</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">failed</span> <span class="second-verb">to pass</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the car</span> <span class="auxiliary">have</span> <span
+                                        class="main-verb">started</span> <span class="second-verb">to leak</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future Perfect Continuous -->
+                <div class="mb-12">
+                    <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Perfect Continuous</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Affirmative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">They</span> <span class="auxiliary">will have been</span>
+                                    <span class="main-verb">planning</span> <span class="second-verb">to travel</span>
+                                    <span class="complement">for months by then</span>.</li>
+                                <li><span class="subject">I</span> <span class="auxiliary">will have been</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to contact</span>
+                                    <span class="complement">support for hours</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will have been</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to code</span> <span
+                                        class="complement">for several months</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will have been</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to present</span>
+                                    <span class="complement">her thesis</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will have been</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to show</span> <span
+                                        class="complement">results by Friday</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will have been</span> <span
+                                        class="main-verb">working</span> <span class="second-verb">to improve</span>
+                                    <span class="complement">the product all quarter</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will have been</span>
+                                    <span class="main-verb">attempting</span> <span class="second-verb">to secure</span>
+                                    <span class="complement">funding for a while</span>.</li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will have been</span>
+                                    <span class="main-verb">practicing</span> <span class="second-verb">to
+                                        perform</span> <span class="complement">every week</span>.</li>
+                                <li><span class="subject">My colleague</span> <span class="auxiliary">will have
+                                        been</span>
+                                    <span class="main-verb">arranging</span> <span class="second-verb">to
+                                        relocate</span>
+                                    <span class="complement">overseas</span>.
+                                </li>
+                                <li><span class="subject">Scientists</span> <span class="auxiliary">will have
+                                        been</span>
+                                    <span class="main-verb">trying</span> <span class="second-verb">to prove</span>
+                                    <span class="complement">the hypothesis</span>.
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Negative</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="subject">I</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to sleep</span>.</li>
+                                <li><span class="subject">You</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to go</span>.</li>
+                                <li><span class="subject">He</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to fly</span>.</li>
+                                <li><span class="subject">She</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to act</span>.</li>
+                                <li><span class="subject">It</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to fade</span>.</li>
+                                <li><span class="subject">We</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to see</span>.</li>
+                                <li><span class="subject">They</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to run</span>.
+                                </li>
+                                <li><span class="subject">The team</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to score</span>.
+                                </li>
+                                <li><span class="subject">My sister</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">arranging</span> <span class="second-verb">to meet</span>.
+                                </li>
+                                <li><span class="subject">Researchers</span> <span class="auxiliary">will</span> <span
+                                        class="not">not</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to find</span>.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Yes/No Questions</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="auxiliary">Will</span> <span class="subject">you</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to call</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">she</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">planning</span> <span
+                                        class="second-verb">to visit</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">he</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">learning</span> <span
+                                        class="second-verb">to cook</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">they</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">preparing</span>
+                                    <span class="second-verb">to leave</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">it</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">starting</span> <span
+                                        class="second-verb">to snow</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">we</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">hoping</span> <span
+                                        class="second-verb">to win</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the team</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">attempting</span>
+                                    <span class="second-verb">to fix</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">the band</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">practicing</span>
+                                    <span class="second-verb">to play</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">your group</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">arranging</span>
+                                    <span class="second-verb">to go</span>?</li>
+                                <li><span class="auxiliary">Will</span> <span class="subject">scientists</span> <span
+                                        class="auxiliary">have been</span> <span class="main-verb">trying</span> <span
+                                        class="second-verb">to prove</span>?</li>
+                            </ol>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+                            <h4 class="font-semibold text-lg text-purple-800 mt-2">Question Words</h4>
+                            <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">you</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to do</span>?</li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">she</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">planning</span> <span class="second-verb">to go</span>?</li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">he</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">learning</span> <span class="second-verb">to drive</span>?
+                                </li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">they</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">preparing</span> <span class="second-verb">to start</span>?
+                                </li>
+                                <li><span class="complement">How</span> <span class="auxiliary">will</span> <span
+                                        class="subject">it</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">starting</span> <span class="second-verb">to work</span>?</li>
+                                <li><span class="complement">Who</span> <span class="auxiliary">will</span> <span
+                                        class="subject">we</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">hoping</span> <span class="second-verb">to meet</span>?</li>
+                                <li><span class="complement">What</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the team</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">attempting</span> <span class="second-verb">to solve</span>?
+                                </li>
+                                <li><span class="complement">Where</span> <span class="auxiliary">will</span> <span
+                                        class="subject">the class</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">practicing</span> <span class="second-verb">to dance</span>?
+                                </li>
+                                <li><span class="complement">When</span> <span class="auxiliary">will</span> <span
+                                        class="subject">your group</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">arranging</span> <span class="second-verb">to meet</span>?
+                                </li>
+                                <li><span class="complement">Why</span> <span class="auxiliary">will</span> <span
+                                        class="subject">scientists</span> <span class="auxiliary">have been</span> <span
+                                        class="main-verb">trying</span> <span class="second-verb">to look</span>?</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
             </section>
         </main>
 
@@ -54,4 +1850,5 @@
             Examples created to illustrate the use of infinitives in all English tenses.</footer>
     </div>
 </body>
+
 </html>
