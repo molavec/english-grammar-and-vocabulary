@@ -1,0 +1,1402 @@
+Am I considering selling?
+Am I trying to help?
+Am I working now?
+Are customers quitting buying?
+Are customers starting to buy?
+Are the children playing in the park?
+Are they hoping to join?
+Are they imagining winning?
+Are they watching a movie?
+Are we discussing going?
+Are we preparing to win?
+Are we studying together?
+Are you learning to ski?
+Are you practicing driving?
+Are you reading a book?
+Birds fly south.
+Customers are not quitting buying.
+Customers are not starting to complain.
+Customers are quitting buying this product.
+Customers are starting to ask more questions.
+Customers have been quitting buying it.
+Customers weren't quitting buying.
+Customers weren't starting to complain.
+Customers will not be waiting to buy.
+Did I go to the store?
+Did he finish reading?
+Did he like to read?
+Did he play football?
+Did it rain yesterday?
+Did it seem to matter?
+Did it stop snowing?
+Did my friend call me?
+Did she cook dinner?
+Did she need to work?
+Did she quit singing?
+Did students expect to pass?
+Did students keep studying?
+Did the children play in the park?
+Did the dog bark loudly?
+Did the team aim to succeed?
+Did the team avoid playing?
+Did they mind waiting?
+Did they plan to visit?
+Did they visit the museum?
+Did we hope to finish?
+Did we risk losing?
+Did we watch a movie?
+Did you enjoy swimming?
+Did you practice speaking?
+Did you study for the exam?
+Did you try to help?
+Did you want to come?
+Did your brother deny taking it?
+Did your brother prefer to drive?
+Do I need a ticket?
+Do birds migrate in autumn?
+Do students expect to pass?
+Do students study hard?
+Do students suggest changing?
+Do they avoid talking?
+Do they plan to visit?
+Do they speak English?
+Do we have time?
+Do we hope to finish?
+Do we miss traveling?
+Do you enjoy cooking?
+Do you know the answer?
+Do you risk asking?
+Do you try to help?
+Do you want to come?
+Does he like to read?
+Does he mind driving?
+Does he play guitar?
+Does it keep happening?
+Does it open today?
+Does it seem to matter?
+Does she finish working?
+Does she need to work?
+Does she work here?
+Does the team aim to succeed?
+Does the team practice winning?
+Does your brother admit lying?
+Does your brother live nearby?
+Does your brother prefer to drive?
+Engineers will have developed to solve the issue.
+Engineers will have finished testing the device.
+Everyone has denied knowing the truth.
+Everyone hasn't denied liking it.
+Had I been working all day?
+Had I finished my work?
+Had he agreed to help?
+Had he been playing football?
+Had he been practicing singing?
+Had he been trying to call?
+Had he considered taking?
+Had he played football?
+Had it been raining since morning?
+Had it been risking collapsing?
+Had it been starting to fade?
+Had it quit snowing?
+Had it rained all night?
+Had it started to snow?
+Had my friend been calling me?
+Had my friend called me?
+Had researchers been considering quitting?
+Had researchers been trying to find?
+Had she avoided answering?
+Had she been avoiding meeting?
+Had she been cooking dinner?
+Had she been learning to drive?
+Had she cooked dinner?
+Had she promised to call?
+Had students admitted cheating?
+Had students failed to submit?
+Had the car kept making?
+Had the car started to break?
+Had the children been playing in the park?
+Had the children played in the park?
+Had the class been enjoying learning?
+Had the class been practicing to sing?
+Had the dog barked loudly?
+Had the dog been barking loudly?
+Had the team been anticipating winning?
+Had the team been attempting to fix?
+Had the team discussed changing?
+Had the team managed to win?
+Had they been discussing moving?
+Had they been preparing to leave?
+Had they been watching a movie?
+Had they denied breaking?
+Had they planned to leave?
+Had they visited the museum?
+Had we been dreading going?
+Had we been hoping to win?
+Had we been studying together?
+Had we chosen to go?
+Had we practiced playing?
+Had we watched a movie?
+Had you been considering retiring?
+Had you been planning to visit?
+Had you been reading a book?
+Had you decided to stay?
+Had you finished reading?
+Had you studied for the exam?
+Had your boss offered to pay?
+Had your boss suggested leaving?
+Had your group been arranging to meet?
+Had your group been suggesting waiting?
+Has he been learning to code?
+Has he been playing football?
+Has he eaten lunch?
+Has he promised to help?
+Has he suggested going?
+Has it been raining since morning?
+Has it been starting to change?
+Has it started to rain?
+Has it stopped raining?
+Has my colleague offered to review?
+Has my friend been calling me?
+Has my friend called me?
+Has my team been arranging to launch?
+Has she avoided answering?
+Has she been cooking dinner?
+Has she been preparing to apply?
+Has she refused to comment?
+Has she visited Paris?
+Has the class been practicing to perform?
+Has the dog barked all night?
+Has the dog been barking loudly?
+Has the group planned to expand?
+Has the teacher recommended buying?
+Has your brother denied lying?
+Have I been planning to visit?
+Have I been working all day?
+Have I decided to stay?
+Have I finished my homework?
+Have researchers begun to explore?
+Have scientists been trying to prove?
+Have students stopped complaining?
+Have the children been playing in the park?
+Have the children played in the park?
+Have they been attempting to reduce?
+Have they been watching a movie?
+Have they managed to solve?
+Have they practiced winning?
+Have they started a new project?
+Have we agreed to meet?
+Have we been hoping to improve?
+Have we been studying together?
+Have we enjoyed visiting?
+Have we won the game?
+Have you been reading a book?
+Have you been trying to contact?
+Have you chosen to join?
+Have you considered moving?
+Have you finished working?
+Have you read this book?
+He denied breaking the window.
+He didn't like to cook.
+He didn't play football.
+He didn't quit trying.
+He does not eat meat.
+He does not like to cook.
+He doesn't mind helping.
+He doesn't swim well.
+He expected to receive the package.
+He had agreed to sell the car earlier.
+He had been enjoying playing golf.
+He had been imagining winning the lottery.
+He had been planning to visit Europe for years.
+He had been playing football.
+He had considered buying the house.
+He had not been learning to code.
+He had not been practicing driving.
+He had not missed living.
+He had not promised to help.
+He had planned to retire by last year.
+He had played football.
+He had recalled meeting her before.
+He hadn't been playing football.
+He hadn't played football.
+He has been learning to code for weeks.
+He has been playing football.
+He has been risking losing his job.
+He has eaten lunch.
+He has promised to help with the task.
+He has suggested going to the cinema.
+He hasn't been learning to code.
+He hasn't been playing football.
+He hasn't eaten lunch.
+He hasn't promised to help.
+He hasn't suggested staying.
+He is not playing football.
+He is playing football.
+He is risking losing his job.
+He is starting to work on the report.
+He isn't risking losing.
+He isn't sleeping now.
+He isn't starting to cry.
+He likes to read before bed.
+He played football.
+He quit smoking last week.
+He refused to cooperate last week.
+He was avoiding answering the phone.
+He was planning to move when the job ended.
+He was playing football.
+He wasn't playing football.
+He wasn't quitting trying.
+He wasn't starting to cry.
+He watches movies.
+He will be avoiding meeting her.
+He will be learning to use the new system next week.
+He will be playing football.
+He will choose to accept the offer.
+He will enjoy playing tennis.
+He will have been avoiding meeting.
+He will have been learning to code for several months.
+He will have been playing football.
+He will have enjoyed playing tennis.
+He will have planned to move by the end of the year.
+He will have played football.
+He will not have been learning to fly.
+He will play football.
+He won't be keeping working.
+He won't be planning to stay.
+He won't be playing football.
+He won't finish cleaning.
+He won't have agreed to help.
+He won't have been keeping working.
+He won't have been playing football.
+He won't have finished cleaning.
+He won't have played football.
+He won't like to cook.
+He won't play football.
+How are we managing this?
+How did we hope to improve?
+How did we manage this?
+How did we risk failing?
+How do we hope to improve?
+How do we keep losing?
+How do you make coffee?
+How had we avoided paying?
+How had we been hoping to win?
+How had we been managing this?
+How had we been practicing playing?
+How had we chosen to help?
+How had we managed this?
+How has she practiced singing?
+How have they managed to solve it?
+How have we been hoping to improve?
+How have we been managing this?
+How have we managed this?
+How is it beginning to fade?
+How is it keeping raining?
+How long has he been learning to code?
+How long have they considered staying?
+How often did they go fishing?
+How often did they try to call?
+How often do they practice dancing?
+How often do they try to call?
+How often do they visit?
+How was it beginning to fade?
+How was it risking failing?
+How were we managing this?
+How will it be keeping functioning?
+How will it be starting to change?
+How will it have been keeping functioning?
+How will it have been starting to work?
+How will it have kept functioning?
+How will it keep functioning?
+How will it start to work?
+How will we be managing this?
+How will we have been managing this?
+How will we have managed this?
+How will we have managed to escape?
+How will we manage this?
+I I'm not working today.
+I I've not been working all day.
+I am considering selling my car.
+I am not considering selling.
+I am not trying to argue.
+I am not working now.
+I am trying to understand the instructions.
+I am working now.
+I avoided talking to him after class.
+I did not enjoy waiting in line.
+I didn't go to the store.
+I didn't want to go.
+I do not enjoy running.
+I do not like coffee.
+I don't drink tea.
+I don't want to go.
+I had avoided mentioning the incident.
+I had been considering moving to the city.
+I had been hopebeen hoping to finish it by the deadline.
+I had been working all day.
+I had finished my work.
+I had hoped to attend the conference.
+I had not been considering leaving.
+I had not been planning to visit.
+I had not decided to stay.
+I had not enjoyed working.
+I hadn't been working all day.
+I hadn't finished my work.
+I have been considering moving house.
+I have been planning to visit that museum.
+I have been working all day.
+I have decided to stay for another week.
+I have finished my homework.
+I have finished working on the project.
+I have not been planning to visit.
+I have not decided to stay.
+I have not finished eating.
+I haven't finished my homework.
+I want to learn new skills.
+I wanted to speak with you after class.
+I was considering moving to a new city.
+I was not enjoying working there.
+I was not trying to help.
+I was trying to reach you during the afternoon.
+I was working all day.
+I wasn't working all day.
+I went to the store.
+I will be attempting to contact the client at that time.
+I will be finishing writing the report.
+I will be working all day.
+I will have been finishing writing.
+I will have been trying to contact support for hours.
+I will have been working for five hours.
+I will have decided to accept the offer before then.
+I will have finished my work.
+I will have started reading the book by then.
+I will not have been trying to sleep.
+I will not mind waiting.
+I will not want to go.
+I will start reading the book by Friday.
+I will travel to Paris.
+I will try to finish the task by Friday.
+I won't be minding waiting.
+I won't be trying to help.
+I won't be working all day.
+I won't have been minding waiting.
+I won't have been working for five hours.
+I won't have decided to stay.
+I won't have finished my work.
+I won't have minded waiting.
+I won't travel to Paris.
+I work from home.
+Is he playing football?
+Is he risking losing?
+Is he starting to understand?
+Is it beginning to work?
+Is it keeping raining?
+Is it raining outside?
+Is my friend calling me?
+Is she avoiding answering?
+Is she cooking dinner?
+Is she planning to attend?
+Is the dog barking loudly?
+Is the team practicing scoring?
+Is the team trying to score?
+Is your sister enjoying painting?
+Is your sister practicing to dance?
+It didn't rain yesterday.
+It didn't seem to fit.
+It didn't stop raining.
+It doesn't keep snowing.
+It doesn't seem to fit.
+It had been raining since morning.
+It had been starting to leak before the rain stopped.
+It had not been risking falling.
+It had not been starting to change.
+It had not quit raining.
+It had not started to rain.
+It had rained all night.
+It hadn't been raining since morning.
+It hadn't rained all night.
+It has been keeping raining since Monday.
+It has been raining since morning.
+It has been starting to change slowly.
+It has not been starting to change.
+It has not started to rain.
+It has started to rain heavily.
+It has stopped raining.
+It hasn't been raining since morning.
+It hasn't stopped raining.
+It hasn't stopped snowing.
+It is beginning to look better.
+It is keeping raining all week.
+It is raining outside.
+It isn't beginning to rain.
+It isn't keeping raining.
+It isn't working properly.
+It rained yesterday.
+It rains a lot here.
+It seems to be a good idea.
+It was beginning to snow as we walked home.
+It was raining since morning.
+It was risking falling apart.
+It wasn't beginning to rain.
+It wasn't raining since morning.
+It wasn't stopping raining.
+It will be raining since morning.
+It will be starting to change as the project evolves.
+It will be stopping raining soon.
+It will have been raining since morning.
+It will have been starting to show results by Friday.
+It will have been stopping raining.
+It will have rained all night.
+It will not have been starting to fade.
+It will rain tomorrow.
+It won't be raining since morning.
+It won't be starting to snow.
+It won't be stopping raining.
+It won't have been raining since morning.
+It won't have been stopping raining.
+It won't have rained all night.
+It won't have started to melt.
+It won't have stopped raining.
+It won't rain tomorrow.
+It won't start to rain.
+It won't stop raining.
+Maria speaks Spanish.
+My boss had asked to review the report.
+My boss had suggested changing the plan.
+My boss will not agree to pay.
+My boss will not have offered to pay.
+My boss will not have postponed meeting.
+My boss will not postpone meeting.
+My boss won't be postponing meeting.
+My boss won't have been postponing meeting.
+My brother is not driving to work.
+My colleague had not offered to review.
+My colleague had not resisted eating.
+My colleague has not offered to review.
+My colleague has offered to review the draft.
+My colleague will have been arranging to relocate overseas.
+My friend called me.
+My friend did not call me.
+My friend didn't give up trying.
+My friend didn't try to learn.
+My friend does not try to learn.
+My friend doesn't practice singing.
+My friend had been calling me.
+My friend had called me.
+My friend had not been calling me.
+My friend had not called me.
+My friend has been calling me.
+My friend has called me.
+My friend has considered moving abroad.
+My friend has not considered quitting.
+My friend hasn't been calling me.
+My friend hasn't called me.
+My friend is calling me.
+My friend is not coming tonight.
+My friend plans to arrive early.
+My friend was calling me.
+My friend was not calling me.
+My friend will ask to join the committee.
+My friend will be calling me.
+My friend will call me.
+My friend will have been calling me.
+My friend will have called me.
+My friend will not be calling me.
+My friend will not call me.
+My friend will not have been calling me.
+My friend will not have called me.
+My friend will quit smoking soon.
+My neighbor was considering selling his car.
+My neighbor was planning to renovate the kitchen.
+My neighbor will be arranging to renovate the house.
+My parents discussed moving to Florida.
+My parents hoped to visit us then.
+My sister has been enjoying painting a lot.
+My sister is enjoying painting landscapes.
+My sister is not enjoying painting.
+My sister is not practicing to sing.
+My sister is practicing to speak fluently.
+My sister was not practicing driving.
+My sister was not practicing to sing.
+My sister will not be arranging to meet.
+My sister won't have been arranging to meet.
+My team had been arranging to meet for weeks.
+My team had not been arranging to launch.
+My team had not been suggesting cancelling.
+My team has been arranging to launch soon.
+My team has not been arranging to launch.
+My team will have kept trying until success.
+My team will have managed to reduce costs.
+People did not keep buying it.
+People did not tend to agree.
+People do not recommend waiting.
+People don't tend to agree.
+People tend to avoid loud places.
+People will choose to support the cause.
+People will resist buying expensive items.
+Researchers had not begun to explore.
+Researchers had not discussed publishing.
+Researchers have begun to explore the idea.
+Researchers have not begun to explore.
+Researchers will have resumed publishing results.
+Researchers will have started to publish the results.
+Researchers will not have been trying to find.
+Sarah will be keeping trying to win.
+Sarah will have been keeping trying.
+Scientists hadn't been considering stopping.
+Scientists hadn't been trying to prove.
+Scientists have been trying to prove the theory.
+Scientists have not been trying to prove.
+Scientists will continue to explore the problem.
+Scientists will have been trying to prove the hypothesis.
+Scientists will resume testing tomorrow.
+She admitted stealing the money.
+She agreed to help with the charity event.
+She cooked dinner.
+She did not consider leaving early.
+She did not cook dinner.
+She did not plan to return.
+She does not call often.
+She does not finish reading.
+She does not plan to return.
+She doesn't play the piano.
+She enjoyed painting the sunset yesterday.
+She had admitted stealing the money.
+She had been cooking dinner.
+She had been learning to drive since summer.
+She had been missing working with us.
+She had been practicing dancing all day.
+She had been preparing to launch her business.
+She had cooked dinner.
+She had not been cooking dinner.
+She had not cooked dinner.
+She had promised to call after the meeting.
+She had promised to help before she left.
+She had quit smoking before her pregnancy.
+She hadn't been missing living.
+She hadn't been preparing to apply.
+She hadn't refused to comment.
+She hadn't resented being.
+She has been avoiding answering all day.
+She has been cooking dinner.
+She has been preparing to apply for jobs.
+She has not been cooking dinner.
+She has not been preparing to apply.
+She has not practiced dancing.
+She has not refused to comment.
+She has practiced singing for the show.
+She has refused to comment on the issue.
+She has visited Paris.
+She hasn't visited Paris.
+She is avoiding answering my calls.
+She is cooking dinner.
+She is not avoiding answering.
+She is not planning to quit.
+She is not watching TV.
+She is planning to move next month.
+She needed to leave early yesterday.
+She prefers to walk to work.
+She teaches English.
+She was cooking dinner.
+She was enjoying dancing at the party.
+She was hoping to see an improvement at the time.
+She was imagining winning the lottery.
+She was not considering leaving.
+She was not cooking dinner.
+She was not planning to quit.
+She was practicing singing all morning.
+She was practicing to perform that scene.
+She was preparing to present her results then.
+She will be cooking dinner.
+She will be practicing singing all night.
+She will be preparing to present at the conference.
+She will cook dinner.
+She will have arranged to meet the client.
+She will have been cooking dinner.
+She will have been practicing singing.
+She will have been preparing to present her thesis.
+She will have considered moving by the end of the year.
+She will have cooked dinner.
+She will keep trying until she succeeds.
+She will not be cooking dinner.
+She will not be enjoying losing.
+She will not be preparing to leave.
+She will not cook dinner.
+She will not enjoy losing.
+She will not have been cooking dinner.
+She will not have been enjoying losing.
+She will not have cooked dinner.
+She will not have enjoyed losing.
+She will not have planned to move.
+She will not plan to attend.
+She will want to travel after graduation.
+She won't have been preparing to act.
+Students had failed to submit on time.
+Students had practiced speaking English.
+Students practiced writing essays.
+Students tried to finish the assignment.
+Students will be studying to pass the exam then.
+Students will not be quitting studying.
+Students will not have been quitting studying.
+Students will not have failed to submit.
+Students won't fail to learn.
+Students won't have quit studying.
+Students won't quit studying.
+The board will consider hiring new staff.
+The board will decide to fund the initiative.
+The board will have discussed changing the policy.
+The cat sleeps on the couch.
+The children are playing in the park.
+The children didn't play in the park.
+The children don't watch TV after dinner.
+The children had been playing in the park.
+The children had played in the park.
+The children hadn't been playing in the park.
+The children hadn't played in the park.
+The children have been playing in the park.
+The children have played in the park.
+The children haven't been playing in the park.
+The children haven't played in the park.
+The children played in the park.
+The children were playing in the park.
+The children weren't playing in the park.
+The children will be playing in the park.
+The children will have been playing in the park.
+The children will have played in the park.
+The children will play in the park.
+The children won't be playing in the park.
+The children won't have been playing in the park.
+The children won't have played in the park.
+The children won't play in the park.
+The class hadn't been enjoying studying.
+The class hadn't been practicing to perform.
+The class has been practicing to perform well.
+The class hasn't been practicing to perform.
+The committee had chosen to fund the project.
+The committee had postponed holding the meeting.
+The committee will have chosen to invest in the idea.
+The dog barked loudly.
+The dog did not bark loudly.
+The dog does not bark at night.
+The dog had barked loudly.
+The dog had been barking loudly.
+The dog had not barked loudly.
+The dog had not been barking loudly.
+The dog has barked all night.
+The dog has been barking loudly.
+The dog has not barked all night.
+The dog has not been barking loudly.
+The dog is barking loudly.
+The dog was barking loudly.
+The dog was not barking loudly.
+The dog will bark loudly.
+The dog will be barking loudly.
+The dog will have barked loudly.
+The dog will have been barking loudly.
+The dog will not bark loudly.
+The dog will not be barking loudly.
+The dog will not have barked loudly.
+The dog will not have been barking loudly.
+The group hadn't planned to expand.
+The group hadn't reported seeing.
+The group has planned to expand operations.
+The group hasn't planned to expand.
+The kids aren't sleeping yet.
+The manager chose to promote a junior staffer.
+The manager suggested hiring a new staffer.
+The researchers had been trying to solve the mystery.
+The teacher did not expect to fail.
+The teacher did not mention testing us.
+The teacher does not suggest cheating.
+The teacher doesn't expect to fail.
+The teacher expects to receive answers.
+The teacher has recommended reading this book.
+The teacher hasn't recommended cheating.
+The team had been anticipating winning the match.
+The team has been practicing scoring goals.
+The team is practicing scoring goals.
+The team is trying to improve accuracy.
+The team isn't practicing scoring.
+The team isn't trying to cheat.
+The team was missing playing together.
+The team was not enjoying losing.
+The team was not trying to cheat.
+The team was trying to improve last season.
+The team will be suggesting improving the design.
+The team will be trying to improve the score.
+The team will have been practicing to perform every week.
+The team will have been suggesting improving.
+The team will not be avoiding playing.
+The team will not have been attempting to score.
+The team will not have been avoiding playing.
+The team won't admit cheating.
+The team won't be attempting to score.
+The team won't decide to play.
+The team won't have avoided playing.
+The team won't have learned to play.
+They aim to reduce waste this year.
+They are hoping to find a solution.
+They are imagining winning the lottery.
+They are not hoping to fail.
+They are not imagining winning.
+They are watching a movie.
+They aren't playing football.
+They decided to postpone the meeting.
+They did not aim to lose.
+They did not risk losing the game.
+They didn't visit the museum.
+They do not aim to lose.
+They do not risk investing.
+They finished working on the project last night.
+They had been practicing to win the championship.
+They had been risking losing everything.
+They had been watching a movie.
+They had denied knowing the truth by then.
+They had not been anticipating failing.
+They had not been attempting to reduce.
+They had not imagined winning.
+They had not managed to solve.
+They had planned to launch the product by then.
+They had visited the museum.
+They hadn't been watching a movie.
+They hadn't visited the museum.
+They have avoided answering my calls.
+They have been attempting to reduce costs.
+They have been imagining winning the prize.
+They have been watching a movie.
+They have managed to solve the problem.
+They have not avoided paying.
+They have not been watching a movie.
+They have not managed to solve.
+They have started a new project.
+They haven't been attempting to reduce.
+They haven't started a new project.
+They live in Madrid.
+They visited the museum.
+They were finishing painting the wall.
+They were learning to use the new software.
+They were not discussing moving.
+They were watching a movie.
+They weren't hoping to fail.
+They weren't watching a movie.
+They will be considering moving soon.
+They will be practicing to perform for the show.
+They will be risking losing money.
+They will be trying to finish the experiment tomorrow.
+They will be watching a movie.
+They will decide to join the program next month.
+They will finish working on the project next month.
+They will have been attempting to secure funding for a while.
+They will have been considering moving.
+They will have been planning to travel for months by then.
+They will have been risking losing.
+They will have been visiting the museum.
+They will have finished working on the project by Monday.
+They will have learned to operate the equipment.
+They will have managed to complete the task by Monday.
+They will have quitted smoking by next year.
+They will have visited the museum.
+They will hope to find a solution.
+They will not be practicing to sing.
+They will not have chosen to go.
+They will not have risked going.
+They will not risk losing.
+They will not try to win.
+They will propose changing the rule.
+They will visit the museum.
+They won't be risking going.
+They won't be watching a movie.
+They won't have been practicing to run.
+They won't have been risking going.
+They won't have been visiting the museum.
+They won't have visited the museum.
+They won't visit the museum.
+Try Try to open the door. (Haz el esfuerzo) Try opening the door. (Haz la prueba, experimento)
+Was I enjoying working?
+Was I trying to help?
+Was I working all day?
+Was he finishing cleaning?
+Was he playing football?
+Was he starting to understand?
+Was it beginning to work?
+Was it raining since morning?
+Was it stopping raining?
+Was my friend calling me?
+Was she cooking dinner?
+Was she planning to attend?
+Was she practicing dancing?
+Was the dog barking loudly?
+Was the team risking losing?
+Was the team trying to score?
+Was your sister avoiding helping?
+Was your sister practicing to dance?
+We are discussing going on vacation.
+We are preparing to present our ideas.
+We are studying together.
+We aren't discussing going.
+We aren't preparing to leave.
+We did not watch a movie.
+We didn't finish eating dinner.
+We didn't hope to win.
+We don't hope to win.
+We don't miss going.
+We had been attempting to contact you repeatedly.
+We had been considering leaving early.
+We had been discussing buying a new house.
+We had been studying together.
+We had decided to cancel the trip.
+We had finished painting the room.
+We had not been discussing selling.
+We had not been hoping to improve.
+We had not been studying together.
+We had not watched a movie.
+We had watched a movie.
+We hadn't agreed to meet.
+We hadn't risked losing.
+We have agreed to meet at noon.
+We have been discussing going away.
+We have been hoping to improve results.
+We have been studying together.
+We have enjoyed visiting Paris.
+We have not been hoping to improve.
+We have won the game.
+We haven't agreed to meet.
+We haven't enjoyed waiting.
+We haven't won the game.
+We hope to finish the project soon.
+We missed seeing her on Saturday.
+We planned to surprise her on Saturday.
+We play tennis on Sundays.
+We watched a movie.
+We we're not going out.
+We we've not been studying together.
+We were attempting to contact the client all day.
+We were discussing buying a house.
+We were not studying together.
+We were studying together.
+We weren't finishing eating.
+We weren't preparing to leave.
+We will avoid eating late at night.
+We will be discussing changing the plans.
+We will be planning to expand production in May.
+We will be studying together.
+We will have avoided meeting them.
+We will have been discussing changing.
+We will have been watching a movie.
+We will have been working to improve the product all quarter.
+We will have prepared to launch the product.
+We will have watched a movie.
+We will not be hoping to win.
+We will not be practicing singing.
+We will not be studying together.
+We will not have been hoping to see.
+We will not have been practicing singing.
+We will not have been watching a movie.
+We will not have managed to finish.
+We will not have practiced singing.
+We will not have watched a movie.
+We will not hope to find.
+We will not practice singing.
+We will not watch a movie.
+We will plan to launch the site soon.
+We will watch a movie.
+Were customers keeping buying?
+Were customers starting to buy?
+Were the children playing in the park?
+Were they hoping to join?
+Were they missing traveling?
+Were they watching a movie?
+Were we discussing leaving?
+Were we preparing to win?
+Were we studying together?
+Were you considering moving?
+Were you learning to ski?
+Were you reading a book?
+What am I considering selling?
+What am I doing now?
+What am I trying to say?
+What are they watching on TV?
+What are we discussing doing?
+What are we preparing to eat?
+What did I do yesterday?
+What did they watch on TV?
+What did you enjoy doing?
+What did you want to do?
+What do they eat?
+What do you enjoy doing?
+What do you want to do?
+What had I been doing all day?
+What had I done yesterday?
+What had he agreed to do?
+What had he imagined doing?
+What had researchers been considering testing?
+What had researchers been trying to find?
+What had she been avoiding saying?
+What had she been learning to do?
+What had the team been attempting to fix?
+What had the team been suggesting doing?
+What had the team managed to fix?
+What had the team suggested doing?
+What had they been watching on TV?
+What had they watched on TV?
+What has he promised to help with?
+What has my colleague offered to review?
+What has she been preparing to apply for?
+What have I been doing all day?
+What have I done today?
+What have scientists been trying to prove?
+What have they been attempting to reduce?
+What have they been watching on TV?
+What have they done so far?
+What have we enjoyed seeing?
+What have you finished doing?
+What time did the show finish playing?
+What time did the show start to play?
+What time does the show finish playing?
+What time does the show start to play?
+What time does the train leave?
+What was I doing all day?
+What was I enjoying doing?
+What was I trying to say?
+What were they watching on TV?
+What were we discussing buying?
+What were we preparing to eat?
+What will I be doing all day?
+What will I do tomorrow?
+What will I have been doing for five hours?
+What will I have done by tomorrow?
+What will he have agreed to do?
+What will the team be attempting to fix?
+What will the team be suggesting doing?
+What will the team decide to do?
+What will the team have been attempting to solve?
+What will the team have been suggesting doing?
+What will the team have learned to do?
+What will the team have suggested doing?
+What will the team suggest doing?
+What will they be watching on TV?
+What will they have been watching on TV?
+What will they have watched on TV?
+What will they watch on TV?
+What will you be finishing doing?
+What will you be trying to do?
+What will you enjoy doing?
+What will you have been finishing doing?
+What will you have been trying to do?
+What will you have finished doing?
+What will you want to do?
+When did it rain yesterday?
+When did they plan to arrive?
+When did they quit smoking?
+When do classes start?
+When do they finish working?
+When do they plan to arrive?
+When had it been raining since morning?
+When had it rained all night?
+When had she finished writing?
+When had she promised to call?
+When had the car kept stalling?
+When had the car started to break?
+When had they been discussing moving?
+When had they been preparing to leave?
+When had your group been arranging to meet?
+When had your group been avoiding meeting?
+When has it been raining since morning?
+When has it happened?
+When has it started to rain?
+When has it stopped raining?
+When has my team been arranging to launch?
+When have you chosen to join?
+When is he risking losing?
+When is he starting to run?
+When is it happening?
+When was he finishing working?
+When was he starting to run?
+When was it raining since morning?
+When will he be finishing working?
+When will he be planning to leave?
+When will he finish working?
+When will he have been finishing working?
+When will he have finished working?
+When will he plan to leave?
+When will it be raining since morning?
+When will it have been raining since morning?
+When will it have rained all night?
+When will it rain tomorrow?
+When will she have promised to return?
+When will students have failed to pass?
+When will the game be finishing playing?
+When will the game finish playing?
+When will the game have been finishing playing?
+When will the game have finished playing?
+When will the game start to end?
+When will they have been preparing to start?
+When will your group be arranging to meet?
+When will your group have been arranging to meet?
+Where are you going?
+Where are you learning to swim?
+Where are you practicing driving?
+Where did she finish working?
+Where did she like to go?
+Where did the dog run?
+Where did you go?
+Where do you work?
+Where does she like to go?
+Where does she suggest going?
+Where had the class been dreading performing?
+Where had the class been practicing to sing?
+Where had the dog been running?
+Where had the dog run?
+Where had they considered moving?
+Where had they planned to go?
+Where had you been considering going?
+Where had you been going?
+Where had you been planning to go?
+Where had you gone?
+Where has he suggested going?
+Where has the class been practicing to perform?
+Where has the dog been running?
+Where has the dog gone?
+Where have I been planning to visit?
+Where have we agreed to meet?
+Where have you been going?
+Where have you been?
+Where is the dog running?
+Where is your sister enjoying painting?
+Where is your sister practicing to ride?
+Where was the dog running?
+Where was your sister practicing driving?
+Where was your sister practicing to ride?
+Where were you considering moving?
+Where were you going?
+Where were you learning to swim?
+Where will she be learning to swim?
+Where will she be practicing driving?
+Where will she have been planning to go?
+Where will she have been practicing driving?
+Where will she have practiced driving?
+Where will she like to go?
+Where will she practice driving?
+Where will students be practicing swimming?
+Where will students have been practicing swimming?
+Where will students have practiced swimming?
+Where will students learn to swim?
+Where will students practice swimming?
+Where will the car have started to leak?
+Where will the class be practicing to dance?
+Where will the class have been practicing to dance?
+Where will the dog be running?
+Where will the dog have been running?
+Where will the dog have run?
+Where will the dog run?
+Where will they have planned to stay?
+Where will you be going?
+Where will you go?
+Where will you have been studying?
+Where will you have gone?
+Which book did she choose to read?
+Which book do you recommend?
+Which book does she choose to read?
+Which book does she recommend reading?
+Which book has the teacher recommended reading?
+Which game did she practice playing?
+Who are they hoping to meet?
+Who are they imagining winning?
+Who did my friend call?
+Who did she call?
+Who did you expect to see?
+Who did you miss seeing?
+Who do you expect to see?
+Who do you miss seeing?
+Who do you see?
+Who had my friend been calling?
+Who had my friend called?
+Who had she been calling?
+Who had she called?
+Who has my friend been calling?
+Who has my friend invited?
+Who has she been calling?
+Who has she called?
+Who is my friend calling?
+Who is she talking to?
+Who teaches this class?
+Who was my friend calling?
+Who was she calling?
+Who were they hoping to meet?
+Who were they missing seeing?
+Who will my friend be calling?
+Who will my friend call?
+Who will my friend have been calling?
+Who will my friend have called?
+Who will she be calling?
+Who will she call?
+Who will she have been calling?
+Who will she have called?
+Who will we avoid meeting?
+Who will we be avoiding meeting?
+Who will we be hoping to meet?
+Who will we have avoided meeting?
+Who will we have been avoiding meeting?
+Who will we have been hoping to meet?
+Who will we hope to meet?
+Why are customers quitting buying?
+Why are customers starting to leave?
+Why are the children shouting so loudly?
+Why did he avoid answering?
+Why did he need to leave?
+Why did he play football?
+Why did it seem to break?
+Why did it stop working?
+Why did the children shout so loudly?
+Why does he avoid calling?
+Why does he need to leave?
+Why does it keep beeping?
+Why does it seem to break?
+Why does she smile?
+Why had he been playing football?
+Why had he been practicing driving?
+Why had he been trying to call?
+Why had he played football?
+Why had it been risking breaking?
+Why had it been starting to fade?
+Why had it quit working?
+Why had it started to snow?
+Why had students failed to submit?
+Why had students practiced speaking?
+Why had the children been shouting so loudly?
+Why had the children shouted so loudly?
+Why had you decided to stay?
+Why had you postponed visiting?
+Why had your boss offered to pay?
+Why had your boss resented helping?
+Why has he been playing football?
+Why has he left early?
+Why has it been starting to change?
+Why has she denied knowing?
+Why has she refused to comment?
+Why has the group planned to expand?
+Why have I decided to stay?
+Why have researchers begun to explore?
+Why have the children been shouting so loudly?
+Why have the children stopped playing?
+Why have they stopped playing?
+Why have you avoided answering?
+Why have you been trying to contact?
+Why is he laughing so much?
+Why is she avoiding answering?
+Why is she planning to stay?
+Why is the team practicing scoring?
+Why is the team trying to lose?
+Why was he playing football?
+Why was she planning to stay?
+Why was she practicing singing?
+Why was the team quiting playing?
+Why was the team trying to lose?
+Why were customers starting to leave?
+Why were customers stopping buying?
+Why were the children shouting so loudly?
+Why will customers be waiting to buy?
+Why will he be playing football?
+Why will he have been learning to drive?
+Why will he have been playing football?
+Why will he have played football?
+Why will he play football?
+Why will it have started to snow?
+Why will scientists have been trying to look?
+Why will the children be shouting so loudly?
+Why will the children have been shouting so loudly?
+Why will the children have shouted so loudly?
+Why will the children shout so loudly?
+Why will they be preparing to go?
+Why will they be risking going?
+Why will they have been risking going?
+Why will they have risked going?
+Why will they risk going there?
+Why will they try to hide?
+Why will you have decided to leave?
+Why will your boss be delaying signing?
+Why will your boss delay signing?
+Why will your boss have been delaying signing?
+Why will your boss have delayed signing?
+Why will your boss have offered to pay?
+Why will your boss refuse to sign?
+Will I be working all day?
+Will I have been working for five hours?
+Will I have finished my work?
+Will I travel to Paris?
+Will customers agree to buy?
+Will customers be resisting buying?
+Will customers be waiting to enter?
+Will customers have agreed to buy?
+Will customers have been resisting buying?
+Will customers have resisted buying?
+Will he be admitting lying?
+Will he be planning to go?
+Will he be playing football?
+Will he have admitted signing?
+Will he have agreed to sign?
+Will he have been admitting lying?
+Will he have been learning to cook?
+Will he have been playing football?
+Will he have played football?
+Will he like to read?
+Will he mind driving?
+Will he play football?
+Will it be raining since morning?
+Will it be starting to rain?
+Will it be stopping raining?
+Will it have been raining since morning?
+Will it have been starting to snow?
+Will it have been stopping raining?
+Will it have rained all night?
+Will it have started to rain?
+Will it have stopped raining?
+Will it keep happening?
+Will it rain tomorrow?
+Will it start to snow?
+Will my friend be calling me?
+Will my friend call me?
+Will my friend have been calling me?
+Will my friend have called me?
+Will scientists have been trying to prove?
+Will she be cooking dinner?
+Will she be enjoying writing?
+Will she be learning to ski?
+Will she cook dinner?
+Will she finish working?
+Will she have been cooking dinner?
+Will she have been enjoying writing?
+Will she have been planning to visit?
+Will she have cooked dinner?
+Will she have enjoyed writing?
+Will she have promised to write?
+Will she plan to visit?
+Will students suggest changing?
+Will the band be practicing to play?
+Will the band have been practicing to play?
+Will the car start to move?
+Will the children be playing in the park?
+Will the children have been playing in the park?
+Will the children have played in the park?
+Will the children play in the park?
+Will the dog bark loudly?
+Will the dog be barking loudly?
+Will the dog have barked loudly?
+Will the dog have been barking loudly?
+Will the dog need to eat?
+Will the project be keeping growing?
+Will the project have been keeping growing?
+Will the project have failed to launch?
+Will the project have kept growing?
+Will the team be attempting to win?
+Will the team be practicing working?
+Will the team have been attempting to fix?
+Will the team have been practicing working?
+Will the team have learned to work?
+Will the team have practiced working?
+Will the team practice winning?
+Will they avoid talking?
+Will they be considering visiting?
+Will they be preparing to start?
+Will they be watching a movie?
+Will they have been considering visiting?
+Will they have been preparing to leave?
+Will they have been visiting the museum?
+Will they have considered visiting?
+Will they have planned to visit?
+Will they have visited the museum?
+Will they try to help?
+Will they visit the museum?
+Will we be hoping to see?
+Will we be risking winning?
+Will we be studying together?
+Will we have been hoping to win?
+Will we have been risking winning?
+Will we have been watching a movie?
+Will we have managed to win?
+Will we have risked winning?
+Will we have watched a movie?
+Will we hope to see?
+Will we miss traveling?
+Will we watch a movie?
+Will you be finishing working?
+Will you be reading a book?
+Will you be trying to help?
+Will you enjoy cooking?
+Will you have been finishing working?
+Will you have been studying all night?
+Will you have been trying to call?
+Will you have decided to go?
+Will you have finished working?
+Will you have studied for the exam?
+Will you risk asking?
+Will you study hard?
+Will you want to come?
+Will your boss be suggesting helping?
+Will your boss have been suggesting helping?
+Will your boss have offered to help?
+Will your boss have suggested helping?
+Will your brother admit lying?
+Will your brother be arranging to visit?
+Will your friend decide to join?
+Will your group have been arranging to go?
+You are learning to play the guitar.
+You are not listening to me.
+You are not reading a book.
+You are practicing driving every day.
+You are reading a book.
+You aren't learning to drive.
+You aren't practicing driving.
+You did not need to stay.
+You did not study for the exam.
+You didn't mind helping me.
+You do not drive to work.
+You do not need to stay.
+You don't avoid working.
+You don't study French.
+You had been avoiding answering my calls.
+You had been reading a book.
+You had been trying to fix the car all day.
+You had not been reading a book.
+You had not studied for the exam.
+You had studied for the exam.
+You hadn't been avoiding helping.
+You hadn't been trying to contact.
+You hadn't chosen to join.
+You hadn't minded waiting.
+You have been practicing driving lately.
+You have been reading a book.
+You have been trying to contact support.
+You have chosen to join the team.
+You have not been reading a book.
+You have not read this book.
+You have read this book.
+You have stopped smoking this year.
+You haven't been trying to contact.
+You haven't chosen to join.
+You haven't stopped talking.
+You need to remember the password.
+You read books.
+You studied for the exam.
+You were not learning to drive.
+You were not reading a book.
+You were reading a book.
+You weren't minding waiting.
+You will be enjoying relaxing at home.
+You will be reading a book.
+You will have been enjoying relaxing.
+You will have been studying all night.
+You will have studied for the exam.
+You will not be learning to drive.
+You will not be missing driving.
+You will not be reading a book.
+You will not have been missing driving.
+You will not have been studying all night.
+You will not have missed driving.
+You will not have promised to call.
+You will not have studied for the exam.
+You will not study hard.
+You will study hard.
+You won't have been planning to go.
+You won't miss driving.
+You won't need to stay.
