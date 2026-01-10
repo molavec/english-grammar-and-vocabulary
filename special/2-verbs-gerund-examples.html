@@ -52,6 +52,10 @@
       .print-no-break {
         page-break-inside: avoid;
       }
+
+      .print-page-break {
+        page-break-before: always;
+      }
     }
   </style>
 </head>
@@ -217,7 +221,8 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg text-emerald-800 mt-4">Present Continuous</h4>
+          <!-- how to force to next page in print version?? -->
+          <h4 class="print-page-break font-semibold text-lg text-emerald-800 mt-4">Present Continuous</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
               <h4 class="font-semibold text-lg text-emerald-800 mt-4">
@@ -386,7 +391,7 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg  text-emerald-800 mt-4">Present Perfect</h4>
+          <h4 class="print-page-break font-semibold text-lg text-emerald-800 mt-4">Present Perfect</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
               <h4 class="font-semibold text-lg text-emerald-800 mt-4">
@@ -550,7 +555,7 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg  text-emerald-800 mt-4">Present Perfect
+          <h4 class="print-page-break font-semibold text-lg  text-emerald-800 mt-4">Present Perfect
             Continuous</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
@@ -717,11 +722,9 @@
       </section>
 
       <!-- Past Tenses -->
-
-      <!-- Past Tenses -->
       <section class="mb-12">
         <div>
-          <h2 class="text-2xl font-bold text-blue-700 mb-6 flex items-center gap-2">
+          <h2 class="print-page-break text-2xl font-bold text-blue-700 mb-6 flex items-center gap-2">
             <span class="px-3 py-1 bg-blue-100 rounded-lg">2</span> Past Tenses
           </h2>
 
@@ -892,7 +895,7 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Continuous</h4>
+          <h4 class="print-page-break font-semibold text-lg text-blue-800 mt-4">Past Continuous</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
               <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative
@@ -1064,7 +1067,7 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Perfect</h4>
+          <h4 class="print-page-break font-semibold text-lg text-blue-800 mt-4">Past Perfect</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
               <h4 class="font-semibold text-lg text-blue-800 mt-2">Affirmative
@@ -1222,7 +1225,7 @@
             </div>
           </div>
 
-          <h4 class="font-semibold text-lg text-blue-800 mt-4">Past Perfect Continuous
+          <h4 class="print-page-break font-semibold text-lg text-blue-800 mt-4">Past Perfect Continuous
           </h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-blue-500">
@@ -1428,15 +1431,16 @@
 
       <!-- Future Tenses -->
       <section class="mb-12">
-        <h3 class="font-bold text-2xl text-purple-700 mb-6 border-b-2 border-purple-200 pb-2">
-          Future Tenses
-        </h3>
+
+        <h2 class="print-page-break text-2xl font-bold text-purple-700 mb-6 flex items-center gap-2">
+          <span class="px-3 py-1 bg-purple-100 rounded-lg">3</span> Future Tenses
+        </h2>
 
         <!-- Future Simple -->
         <div class="mb-12">
           <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Simple</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
+            <div class="bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
               <h4 class="font-semibold text-lg text-purple-800 mt-2">
                 Affirmative</h4>
               <ol class="list-decimal list-inside space-y-1 text-slate-700">
@@ -1583,7 +1587,7 @@
 
         <!-- Future Continuous -->
         <div class="mb-12">
-          <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Continuous</h4>
+          <h4 class="print-page-break font-semibold text-lg text-purple-800 mb-4">Future Continuous</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
               <h4 class="font-semibold text-lg text-purple-800 mt-2">
@@ -1772,7 +1776,7 @@
         </div>
         <!-- Future Perfect -->
         <div class="mb-12">
-          <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Perfect</h4>
+          <h4 class="print-page-break font-semibold text-lg text-purple-800 mb-4">Future Perfect</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
               <h4 class="font-semibold text-lg text-purple-800 mt-2">
@@ -1944,7 +1948,7 @@
 
         <!-- Future Perfect Continuous -->
         <div class="mb-12">
-          <h4 class="font-semibold text-lg text-purple-800 mb-4">Future Perfect Continuous
+          <h4 class="print-page-break font-semibold text-lg text-purple-800 mb-4">Future Perfect Continuous
           </h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="print-no-break bg-white p-6 rounded-xl shadow-md examples-card border-purple-500">
