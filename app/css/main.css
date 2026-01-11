@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-slate-50;
+  }
+}
+
+@layer components {
+  .subject {
+    @apply text-blue-600 font-bold;
+  }
+
+  .auxiliary {
+    @apply text-yellow-600 font-bold;
+  }
+
+  .not {
+    @apply text-red-600 font-bold;
+  }
+
+  .main-verb {
+    @apply text-green-600 font-bold;
+  }
+
+  .complement {
+    @apply text-purple-600 font-bold;
+  }
+
+  .examples-card {
+    @apply border-t-8;
+  }
+
+  .category-card {
+    @apply border-t-8;
+  }
+}
+
+@layer utilities {
+  @media print {
+    .print-no-break {
+      page-break-inside: avoid;
+    }
+
+    .print-page-break {
+      page-break-before: always;
+    }
+  }
+}
