@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply font-sans bg-slate-50;
+    @apply font-sans;
   }
 }
 
@@ -39,6 +39,42 @@
 }
 
 @layer utilities {
+
+  .subject {
+    color: #2563eb;
+    font-weight: bold;
+  }
+
+  .auxiliary {
+    color: #ca8004;
+    font-weight: bold;
+  }
+
+  .not {
+    color: #dc2626;
+    font-weight: bold;
+  }
+
+  .main-verb {
+    color: #059669;
+    font-weight: bold;
+  }
+
+  .second-verb {
+    color: #84cc16;
+    font-weight: bold;
+  }
+
+  .complement {
+    color: #7c3aed;
+    font-weight: bold;
+  }
+
+  .question-word {
+    color: #db2777;
+    font-weight: bold;
+  }
+
   @media print {
     .print-no-break {
       page-break-inside: avoid;
