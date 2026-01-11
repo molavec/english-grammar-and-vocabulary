@@ -17,16 +17,16 @@
           title-color-class="text-indigo-700"
         >
           <li>
-            <NuxtLink to="/nouns/commons" class="text-indigo-600 hover:underline">Common</NuxtLink>
+            <NuxtLink to="/nouns?type=commons" class="text-indigo-600 hover:underline">Common</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/nouns/marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
+            <NuxtLink to="/nouns?type=marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/nouns/body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
+            <NuxtLink to="/nouns?type=body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/nouns/food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
+            <NuxtLink to="/nouns?type=food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
           </li>
         </TenseCard>
 
