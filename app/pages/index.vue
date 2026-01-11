@@ -17,7 +17,10 @@
           title-color-class="text-indigo-700"
         >
           <li>
-            <NuxtLink to="/nouns" class="text-indigo-600 hover:underline">Common Nouns List</NuxtLink>
+            <NuxtLink to="/nouns/commons" class="text-indigo-600 hover:underline">Common</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/nouns/marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
           </li>
         </TenseCard>
 

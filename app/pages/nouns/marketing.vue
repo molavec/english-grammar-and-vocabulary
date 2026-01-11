@@ -1,3 +1,8 @@
+
+<script setup lang="ts">
+import { nouns } from './marketing_data.js'
+</script>
+
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-4xl mx-auto">
@@ -17,26 +22,19 @@
                 <th class="px-6 py-4">Noun</th>
                 <th class="px-6 py-4">Traducción</th>
                 <th class="px-6 py-4">Synonyms</th>
+                <th class="px-6 py-4">Example</th>
                 <th class="px-6 py-4 text-center">Audio</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
               <!-- Example Entry -->
-              <tr class="hover:bg-slate-50 transition-colors">
-                <td class="px-6 py-4 font-medium text-slate-900">Time</td>
-                <td class="px-6 py-4">Tiempo</td>
-                <td class="px-6 py-4 italic">Period, Duration, Moment</td>
+              <tr v-for="noun in nouns" :key="noun.english" class="hover:bg-slate-50 transition-colors">
+                <td class="px-6 py-4 font-medium text-slate-900">{{ noun.english }}</td>
+                <td class="px-6 py-4">{{ noun.spanish }}</td>
+                <td class="px-6 py-4 italic">{{ noun.synonyms }}</td>
+                <td class="px-6 py-4">{{ noun.example }}</td>
                 <td class="px-6 py-4 text-center">
-                  <TranslateIcon translateText="Time" />
-                </td>
-              </tr>
-              <!-- Example Entry -->
-              <tr class="hover:bg-slate-50 transition-colors">
-                <td class="px-6 py-4 font-medium text-slate-900">Way</td>
-                <td class="px-6 py-4">Camino / Manera</td>
-                <td class="px-6 py-4 italic">Path, Method, Route</td>
-                <td class="px-6 py-4 text-center">
-                  <TranslateIcon translateText="Way" />
+                  <TranslateIcon :translateText="`${noun.english}. ${noun.example}`" />
                 </td>
               </tr>
             </tbody>
