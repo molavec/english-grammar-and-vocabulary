@@ -47,5 +47,24 @@
     .print-page-break {
       page-break-before: always;
     }
+
+    /* Hide Audio column header and cells */
+    th:last-child,
+    td:last-child {
+      display: none;
+    }
+
+    /* Reduce padding on table cells */
+    td,
+    th {
+      padding-top: 0.5rem !important;
+      padding-bottom: 0.5rem !important;
+    }
+
+    /* Hide header navigation and description for cleaner print */
+    header a,
+    header p {
+      display: none;
+    }
   }
 }
