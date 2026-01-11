@@ -1,7 +1,7 @@
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-4xl mx-auto">
-      <AppHeader 
+      <PageTitle 
         title="English Cheat Sheets" 
         description="Explore vocabulary, examples of English tenses grouped by category." 
       />
@@ -125,7 +125,6 @@
         </TenseCard>
       </div>
 
-      <AppFooter />
     </div>
   </div>
 </template>

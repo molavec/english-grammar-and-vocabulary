@@ -13,36 +13,26 @@ useHead({
 
   <div class="p-4 md:p-8">
   <div class="max-w-7xl mx-auto">
-    <header class="text-center mb-12">
-      <h1 class="text-4xl md:text-4xl font-extrabold text-slate-900 mb-4 italic">English Verb <span
-          class="text-emerald-700">Present Tenses</span></h1>
-
-      <!-- Structure Key -->
-      <div class="mt-8 flex flex-wrap justify-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <span class="flex items-center gap-2 subject"><span class="w-3 h-3 rounded-full bg-blue-600"></span>
-          Subject</span>
-        <span class="flex items-center gap-2 auxiliary"><span class="w-3 h-3 rounded-full bg-yellow-600"></span>
-          Auxiliary/Modal</span>
-        <span class="flex items-center gap-2 main-verb"><span class="w-3 h-3 rounded-full bg-green-600"></span>
-          Main Verb</span>
-        <span class="flex items-center gap-2 not"><span class="w-3 h-3 rounded-full bg-red-600"></span>
-          Not</span>
-        <span class="flex items-center gap-2 question-word"><span class="w-3 h-3 rounded-full bg-pink-600"></span>
-          Question Word</span>
-        <span class="flex items-center gap-2 complement"><span class="w-3 h-3 rounded-full bg-purple-600"></span>
-          Complement</span>
-      </div>
+    <header class="mb-12">
+      <PageTitle 
+        title="Present Tense" 
+        description="Structure of present tenses" 
+      />
+      <NuxtLink to="/" class="text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>
+      <StructureKey />
     </header>
+
 
     <!-- Section: Present -->
     <div class="mb-16">
-      <h2 class="text-2xl font-bold text-emerald-700 mb-6 flex items-center gap-2">
-        <span class="px-3 py-1 bg-emerald-100 rounded-lg">1</span> Present Tenses
+      <h2 class="text-2xl font-bold text-green-700 mb-6 flex items-center gap-2">
+        <span class="px-3 py-1 bg-green-100 rounded-lg">1</span> Present Tenses
       </h2>
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
 
         <!-- Present Simple -->
-        <div class="tense-card bg-white p-5 rounded-xl shadow-md border-emerald-500">
+        <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Simple</h3>
           <p class="text-xs text-slate-500 mb-4">Habits & General Truths</p>
           <div class="space-y-4 text-sm">
@@ -67,10 +57,11 @@ useHead({
                 class="subject">she</span> <span class="main-verb">eat</span>?
             </div>
           </div>
-        </div>
+        </BlockContainer>
+        
 
         <!-- Present Continuous -->
-        <div class="tense-card bg-white p-5 rounded-xl shadow-md border-emerald-500">
+        <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Continuous</h3>
           <p class="text-xs text-slate-500 mb-4">Actions happening now</p>
           <div class="space-y-4 text-sm">
@@ -94,10 +85,10 @@ useHead({
               <span class="main-verb">working</span>?
             </div>
           </div>
-        </div>
+        </BlockContainer>
 
         <!-- Present Perfect -->
-        <div class="tense-card bg-white p-5 rounded-xl shadow-md border-emerald-500">
+        <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Perfect</h3>
           <p class="text-xs text-slate-500 mb-4">Past actions, present result</p>
           <div class="space-y-4 text-sm">
@@ -122,10 +113,10 @@ useHead({
                 class="subject">they</span> <span class="main-verb">finished</span>?
             </div>
           </div>
-        </div>
+        </BlockContainer>
 
         <!-- Present Perfect Continuous -->
-        <div class="tense-card bg-white p-5 rounded-xl shadow-md border-emerald-500">
+        <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Present Perf. Cont.</h3>
           <p class="text-xs text-slate-500 mb-4">Duration up to now</p>
           <div class="space-y-4 text-sm">
@@ -150,7 +141,7 @@ useHead({
               <span class="auxiliary">been</span> <span class="main-verb">studying</span>?
             </div>
           </div>
-        </div>
+        </BlockContainer>
       </div>
     </div>
   </div>

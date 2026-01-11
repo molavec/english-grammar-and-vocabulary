@@ -12,25 +12,13 @@ useHead({
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-7xl mx-auto">
-      <header class="text-center mb-12">
-        <h1 class="text-4xl md:text-4xl font-extrabold text-slate-900 mb-4 italic">English Verb <span
-            class="text-blue-700">Past Tenses</span></h1>
-
-        <!-- Structure Key -->
-        <div class="mt-8 flex flex-wrap justify-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-          <span class="flex items-center gap-2 subject"><span class="w-3 h-3 rounded-full bg-blue-600"></span>
-            Subject</span>
-          <span class="flex items-center gap-2 auxiliary"><span class="w-3 h-3 rounded-full bg-yellow-600"></span>
-            Auxiliary/Modal</span>
-          <span class="flex items-center gap-2 main-verb"><span class="w-3 h-3 rounded-full bg-green-600"></span>
-            Main Verb</span>
-          <span class="flex items-center gap-2 not"><span class="w-3 h-3 rounded-full bg-red-600"></span>
-            Not</span>
-          <span class="flex items-center gap-2 question-word"><span class="w-3 h-3 rounded-full bg-pink-600"></span>
-            Question Word</span>
-          <span class="flex items-center gap-2 complement"><span class="w-3 h-3 rounded-full bg-purple-600"></span>
-            Complement</span>
-        </div>
+      <header class="mb-12">
+        <PageTitle 
+        title="Past Tenses" 
+        description="Structure of past tenses" 
+      />
+      <NuxtLink to="/" class="text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>
+      <StructureKey />
       </header>
 
       <!-- Section: Past -->
@@ -41,7 +29,7 @@ useHead({
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
 
           <!-- Past Simple -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-blue-500">
+          <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Simple</h3>
             <p class="text-xs text-slate-500 mb-4">Finished past actions</p>
             <div class="space-y-4 text-sm">
@@ -66,10 +54,10 @@ useHead({
                 <span class="main-verb">play</span> <span class="complement">soccer</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Past Continuous -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-blue-500">
+          <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Continuous</h3>
             <p class="text-xs text-slate-500 mb-4">Interrupted past actions</p>
             <div class="space-y-4 text-sm">
@@ -94,10 +82,10 @@ useHead({
                   class="subject">you</span> <span class="main-verb">sleeping</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Past Perfect -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-blue-500">
+          <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Perfect</h3>
             <p class="text-xs text-slate-500 mb-4">Past before another past</p>
             <div class="space-y-4 text-sm">
@@ -121,10 +109,10 @@ useHead({
                 <span class="main-verb">left</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Past Perfect Continuous -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-blue-500">
+          <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Past Perf. Cont.</h3>
             <p class="text-xs text-slate-500 mb-4">Ongoing past before event</p>
             <div class="space-y-4 text-sm">
@@ -149,7 +137,7 @@ useHead({
                   class="subject">she</span> <span class="auxiliary">been</span> <span class="main-verb">waiting</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
         </div>
       </div>
 

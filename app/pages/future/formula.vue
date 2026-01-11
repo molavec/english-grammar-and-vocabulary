@@ -12,38 +12,13 @@ useHead({
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-7xl mx-auto">
-      <header class="text-center mb-12">
-        <h1 class="text-4xl md:text-4xl font-extrabold text-slate-900 mb-4">
-          English Verb <span class="text-purple-700">Future Tenses</span>
-        </h1>
-
-        <!-- Structure Key -->
-        <div class="mt-8 flex flex-wrap justify-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-          <span class="flex items-center gap-2 subject">
-            <span class="w-3 h-3 rounded-full bg-blue-600"></span>
-            Subject
-          </span>
-          <span class="flex items-center gap-2 auxiliary">
-            <span class="w-3 h-3 rounded-full bg-yellow-600"></span>
-            Auxiliary/Modal
-          </span>
-          <span class="flex items-center gap-2 main-verb">
-            <span class="w-3 h-3 rounded-full bg-green-600"></span>
-            Main Verb
-          </span>
-          <span class="flex items-center gap-2 not">
-            <span class="w-3 h-3 rounded-full bg-red-600"></span>
-            Not
-          </span>
-          <span class="flex items-center gap-2 question-word">
-            <span class="w-3 h-3 rounded-full bg-pink-600"></span>
-            Question Word
-          </span>
-          <span class="flex items-center gap-2 complement">
-            <span class="w-3 h-3 rounded-full bg-purple-600"></span>
-            Complement
-          </span>
-        </div>
+      <header class="mb-12">
+        <PageTitle 
+          title="Future Tense" 
+          description="Structure of future tenses" 
+        />
+        <NuxtLink to="/" class="text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>
+        <StructureKey />
       </header>
 
       <!-- Section: Future -->
@@ -54,7 +29,7 @@ useHead({
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
 
           <!-- Future Simple -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-purple-500">
+          <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Simple</h3>
             <p class="text-xs text-slate-500 mb-4">Predictions & Promises</p>
             <div class="space-y-4 text-sm">
@@ -78,10 +53,10 @@ useHead({
                   class="subject">we</span> <span class="main-verb">travel</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Future Continuous -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-purple-500">
+          <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Continuous</h3>
             <p class="text-xs text-slate-500 mb-4">Future in-progress actions</p>
             <div class="space-y-4 text-sm">
@@ -106,10 +81,10 @@ useHead({
                 <span class="auxiliary">be</span> <span class="main-verb">flying</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Future Perfect -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-purple-500">
+          <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Perfect</h3>
             <p class="text-xs text-slate-500 mb-4">Finished by future point</p>
             <div class="space-y-4 text-sm">
@@ -134,10 +109,10 @@ useHead({
                   class="subject">he</span> <span class="auxiliary">have</span> <span class="main-verb">won</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
 
           <!-- Future Perfect Continuous -->
-          <div class="tense-card bg-white p-5 rounded-xl shadow-md border-purple-500">
+          <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Future Perf. Cont.</h3>
             <p class="text-xs text-slate-500 mb-4">Duration up to future point</p>
             <div class="space-y-4 text-sm">
@@ -163,7 +138,7 @@ useHead({
                   class="main-verb">living</span>?
               </div>
             </div>
-          </div>
+          </BlockContainer>
         </div>
       </div>
     </div>

@@ -2,9 +2,11 @@
   <div class="p-4 md:p-8">
     <div class="max-w-4xl mx-auto">
       <header class="mb-8">
+        <PageTitle 
+          title="Common Nouns" 
+          description="List of common English nouns with translations and synonyms." 
+        />
         <NuxtLink to="/" class="text-blue-600 hover:underline mb-4 inline-block">&larr; Back to Home</NuxtLink>
-        <h1 class="text-3xl font-extrabold text-slate-900 mb-2">Common Nouns</h1>
-        <p class="text-sm text-slate-500">List of common English nouns with translations and synonyms.</p>
       </header>
 
       <div class="bg-white rounded-xl shadow-md overflow-hidden">
