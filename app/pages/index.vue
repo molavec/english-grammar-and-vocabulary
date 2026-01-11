@@ -22,6 +22,9 @@
           <li>
             <NuxtLink to="/nouns/marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
           </li>
+          <li>
+            <NuxtLink to="/nouns/body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
+          </li>
         </TenseCard>
 
         <TenseCard

@@ -8,8 +8,8 @@ import { nouns } from './marketing_data.js'
     <div class="max-w-4xl mx-auto">
       <header class="mb-8">
         <PageTitle 
-          title="Common Nouns" 
-          description="List of common English nouns with translations and synonyms." 
+          title="Marketing Nouns" 
+          description="List of English nouns related to marketing with translations and synonyms." 
         />
         <NuxtLink to="/" class="text-blue-600 hover:underline mb-4 inline-block">&larr; Back to Home</NuxtLink>
       </header>
