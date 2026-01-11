@@ -25,6 +25,9 @@
           <li>
             <NuxtLink to="/nouns/body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
           </li>
+          <li>
+            <NuxtLink to="/nouns/food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
+          </li>
         </TenseCard>
 
         <TenseCard
