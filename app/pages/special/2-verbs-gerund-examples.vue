@@ -72,8 +72,6 @@ const forms = ['Affirmative', 'Negative', 'Yes/No Questions', 'Question Words']
           </div>
         </section>
       </main>
-
-      <AppFooter />
     </div>
   </div>
 </template>
