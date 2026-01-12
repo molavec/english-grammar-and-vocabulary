@@ -36,6 +36,11 @@
   .category-card {
     @apply border-t-8;
   }
+
+  /* Add space between consecutive sentence parts */
+  .sentence-part+.sentence-part {
+    margin-left: 0.35em;
+  }
 }
 
 @layer utilities {

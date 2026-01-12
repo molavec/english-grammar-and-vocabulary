@@ -1,5 +1,5 @@
 <template>
-  <span :class="partClass">
+  <span :class="['sentence-part', partClass]">
     <slot />
   </span>
 </template>

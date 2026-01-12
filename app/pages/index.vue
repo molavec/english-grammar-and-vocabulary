@@ -126,10 +126,10 @@
             <NuxtLink to="/special/2-verbs" class="text-yellow-600 hover:underline">2 Verbs: Infinitive vs Gerund</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/special/2-verbs-infinitive" class="text-yellow-600 hover:underline">2 Verbs infinitive examples</NuxtLink>
+            <NuxtLink to="/special/2-verbs-infinitive-examples" class="text-yellow-600 hover:underline">2 Verbs infinitive examples</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/special/2-verbs-gerund" class="text-yellow-600 hover:underline">2 Verbs gerund examples</NuxtLink>
+            <NuxtLink to="/special/2-verbs-gerund-examples" class="text-yellow-600 hover:underline">2 Verbs gerund examples</NuxtLink>
           </li>
         </TenseCard>
       </div>
