@@ -10,6 +10,7 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "push": "node --env-file=.env deploy.mjs",
+    "push:compare-only-size": "node --env-file=.env deploy.mjs --compare-only-size",
     "push:dry-run": "node --env-file=.env deploy.mjs --dry-run",
     "full-push": "npm run build && npm run push"
   },
