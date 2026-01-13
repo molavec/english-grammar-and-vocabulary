@@ -3,7 +3,6 @@ import path from 'path';
 import fs from 'fs';
 
 const isDryRun = process.argv.includes('--dry-run');
-const compareOnlySize = process.argv.includes('--compare-only-size') || process.argv.includes('--comparte-only-size');
 
 async function listRemoteFilesRecursive(sftp, remoteDir, prefix = '') {
   const currentRemotePath = path.join(remoteDir, prefix).replace(/\\/g, '/');
@@ -89,19 +88,23 @@ async function sync() {
         const localStat = fs.statSync(localFile);
 
         // Comparación según el modo elegido
-        console.log(`localFile - remoteFilePath: ${localFile} - ${remoteFilePath}`);
-        console.log(`localStat.size - remoteStat.size: ${localStat.size} - ${remoteStat.size}`);
-        console.log(`localStat.mtimeMs - remoteStat.mtimeMs: ${localStat.mtimeMs} - ${remoteStat.mtimeMs}`);
+        // console.log(`localFile - remoteFilePath: ${localFile} - ${remoteFilePath}`);
+        // console.log(`localStat.size - remoteStat.size: ${localStat.size} - ${remoteStat.size}`);
+        // console.log(`localStat.mtimeMs - remoteStat.modifyTime: ${localStat.mtimeMs} - ${remoteStat.modifyTime}`);
 
         const isSameSize = localStat.size === remoteStat.size;
-        const isNotNewer = localStat.mtimeMs <= remoteStat.mtimeMs;
 
-        const skipBySize = compareOnlySize && isSameSize;
-        const skipByDefault = !compareOnlySize && isSameSize && isNotNewer;
+        let isNotNewer = false;
+        // Check if modifyTime is a valid property before using it
+        if (typeof remoteStat.modifyTime === 'number') {
+          isNotNewer = localStat.mtimeMs <= remoteStat.modifyTime;
+        }
 
-        if (skipBySize || skipByDefault) {
+        // console.log(`isSameSize - isNotNewer: ${isSameSize} - ${isNotNewer}`);
+
+        if (isSameSize && isNotNewer) {
           shouldUpload = false;
-          console.log(`✨ No subido${compareOnlySize ? ' (solo tamaño)' : ''}. Archivo existente: ${relativePath}`);
+          console.log(`✨ No subido. Archivo existente: ${relativePath}`);
         }
       } catch (e) {
         // Si no existe el archivo remoto, se captura el error y shouldUpload sigue true
@@ -120,7 +123,7 @@ async function sync() {
     console.log('Limpiando archivos remotos...');
     const remoteFiles = await listRemoteFilesRecursive(sftp, remoteDir);
     for (const remoteFile of remoteFiles) {
-      console.log(`comparando remoteFile: ${remoteFile.name}`);
+      // console.log(`comparando remoteFile: ${remoteFile.name}`);
       // remoteFile.name ahora es la ruta relativa desde remoteDir
       const relativePath = remoteFile.name;
       const fullRemotePath = path.join(remoteDir, relativePath).replace(/\\/g, '/');
