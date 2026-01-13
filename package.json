@@ -10,7 +10,8 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "push": "node --env-file=.env deploy.mjs",
-    "full-push": "npm run build && npm run deploy"
+    "push:dry-run": "node --env-file=.env deploy.mjs --dry-run",
+    "full-push": "npm run build && npm run push"
   },
   "dependencies": {
     "nuxt": "^4.2.2",

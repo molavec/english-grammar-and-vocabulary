@@ -2,18 +2,49 @@ import Client from 'ssh2-sftp-client';
 import path from 'path';
 import fs from 'fs';
 
+const isDryRun = process.argv.includes('--dry-run');
+
+async function listRemoteFilesRecursive(sftp, remoteDir, prefix = '') {
+  const currentRemotePath = path.join(remoteDir, prefix).replace(/\\/g, '/');
+  let list;
+  try {
+    list = await sftp.list(currentRemotePath);
+  } catch (err) {
+    // It is possible the directory does not exist, which is not an error in this context.
+    if (err.code === 2) return [];
+    throw err;
+  }
+
+  let fileList = [];
+
+  for (const item of list) {
+    if (item.name === '.' || item.name === '..') continue;
+
+    const newPrefix = path.join(prefix, item.name).replace(/\\/g, '/');
+    if (item.type === 'd') {
+      const subFiles = await listRemoteFilesRecursive(sftp, remoteDir, newPrefix);
+      fileList = fileList.concat(subFiles);
+    } else if (item.type === '-') {
+      fileList.push({ ...item, name: newPrefix });
+    }
+  }
+  return fileList;
+}
+
 async function sync() {
   const sftp = new Client();
   const localDir = path.join(process.cwd(), '.output');
   const remoteDir = process.env.SFTP_REMOTE_PATH;
 
   console.log('🚀 Iniciando sincronización...');
+  if (isDryRun) {
+    console.log('💨 Ejecutando en modo dry-run. No se modificarán archivos.');
+  }
   console.log('Local dir:', localDir);
   console.log('Remote dir:', remoteDir);
   console.log('SFTP_HOST:', process.env.SFTP_HOST);
   console.log('SFTP_PORT:', process.env.SFTP_PORT);
   console.log('SFTP_USER:', process.env.SFTP_USER);
-  console.log('SFTP_PASS:', process.env.SFTP_PASS);
 
   try {
     await sftp.connect({
@@ -21,7 +52,17 @@ async function sync() {
       port: process.env.SFTP_PORT || 22,
       username: process.env.SFTP_USER,
       password: process.env.SFTP_PASS,
+      // debug: (msg) => {
+      //   console.log(`[SFTP DEBUG] ${msg}`);
+      // }
     });
+
+    console.log('✅ Conexión SFTP exitosa.');
+
+    if (isDryRun) {
+      console.log('✅ Dry-run finalizado. La conexión fue exitosa.');
+      return;
+    }
 
     console.log('🔍 Escaneando archivos...');
 
@@ -49,6 +90,7 @@ async function sync() {
         // Si el tamaño es igual y el local no es más nuevo, saltamos
         if (localStat.size === remoteStat.size && localStat.mtimeMs <= remoteStat.mtimeMs) {
           shouldUpload = false;
+          console.log(`✨ No subido. Archivo existente: ${relativePath}`);
         }
       } catch (e) {
         // Si no existe el archivo remoto, se captura el error y shouldUpload sigue true
@@ -64,11 +106,11 @@ async function sync() {
     }
 
     // 3. Limpieza: Eliminar remotos que no están en local
-    const remoteFiles = await sftp.list(remoteDir, true); // Listado recursivo
+    const remoteFiles = await listRemoteFilesRecursive(sftp, remoteDir);
     for (const remoteFile of remoteFiles) {
-      // sftp.list devuelve objetos con 'name' y 'type'
-      const fullRemotePath = path.join(remoteDir, remoteFile.name).replace(/\\/g, '/');
+      // remoteFile.name ahora es la ruta relativa desde remoteDir
       const relativePath = remoteFile.name;
+      const fullRemotePath = path.join(remoteDir, relativePath).replace(/\\/g, '/');
       const localEquivalent = path.join(localDir, relativePath);
 
       if (!fs.existsSync(localEquivalent)) {
@@ -83,9 +125,13 @@ async function sync() {
     console.log(`\n✅ Resumen: ${uploadedCount} subidos, ${deletedCount} eliminados.`);
 
   } catch (err) {
-    console.error('❌ Error:', err.message);
+    console.error('❌ Error en la conexión o sincronización:', err.message);
+    console.error('👉 Asegúrate de que las variables de entorno en tu archivo .env son correctas (SFTP_HOST, SFTP_USER, SFTP_PASS, SFTP_REMOTE_PATH).');
   } finally {
-    await sftp.end();
+    if (sftp.client) {
+      await sftp.end();
+      console.log('🔌 Conexión SFTP cerrada.');
+    }
   }
 }
 
@@ -95,8 +141,8 @@ function getAllFiles(dirPath, arrayOfFiles) {
   arrayOfFiles = arrayOfFiles || [];
 
   files.forEach(function (file) {
-    if (fs.statSync(dirPath + "/" + file).isDirectory()) {
-      arrayOfFiles = getAllFiles(dirPath + "/" + file, arrayOfFiles);
+    if (fs.statSync(path.join(dirPath, file)).isDirectory()) {
+      arrayOfFiles = getAllFiles(path.join(dirPath, file), arrayOfFiles);
     } else {
       arrayOfFiles.push(path.join(dirPath, "/", file));
     }

@@ -134,6 +134,8 @@
         </TenseCard>
       </div>
 
+      <FaqsBlock />
+
     </div>
   </div>
 </template>
