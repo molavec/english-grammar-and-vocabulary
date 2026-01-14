@@ -14,7 +14,7 @@
     "postinstall": "nuxt prepare",
     "push": "node --env-file=.env deploy.mjs",
     "push:dry-run": "node --env-file=.env deploy.mjs --dry-run",
-    "full-push": "npm run build && npm run push"
+    "push:full": "npm run build && npm run push"
   },
   "dependencies": {
     "@nuxt/scripts": "0.13.2",
