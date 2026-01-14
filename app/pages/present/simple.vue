@@ -5,6 +5,11 @@ import {
   yesNoSentences, 
   questionWordsSentences 
 } from './data/simple'
+
+useSeoMeta({
+  title: 'Present Simple — Example Sentences',
+  description: 'Twenty example sentences using the same colors and structure as the formula pages.'
+})
 </script>
 
 <template>

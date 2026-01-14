@@ -3,6 +3,11 @@ import { gerundData } from './data/gerund-examples'
 
 const categories = Object.keys(gerundData)
 const forms = ['Affirmative', 'Negative', 'Yes/No Questions', 'Question Words']
+
+useSeoMeta({
+  title: 'Gerund Examples in All Tenses',
+  description: 'A comprehensive guide to using the gerund (verb + -ing) across different English tenses.'
+})
 </script>
 
 <template>

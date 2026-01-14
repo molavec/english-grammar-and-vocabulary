@@ -22,6 +22,11 @@ const pageInfo = computed(() => {
   return (info || titles['commons']) as { title: string; description: string }
 })
 
+useSeoMeta({
+  title: () => pageInfo.value.title,
+  description: () => pageInfo.value.description
+})
+
 const nouns = ref<Noun[]>([])
 const isLoading = ref(true)
 

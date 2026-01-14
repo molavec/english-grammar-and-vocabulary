@@ -33,5 +33,24 @@ export default defineNuxtConfig({
       Inter: [400, 600, 800]
     },
     display: 'swap'
+  },
+
+  site: {
+    url: 'https://english-cheat-sheets.digitalwriters.art',
+    name: 'English Cheat Sheets',
+    description: 'Comprehensive English grammar cheat sheets and examples.',
+    defaultLocale: 'en',
+  },
+
+  app: {
+    head: {
+      meta: [
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { charset: 'utf-8' },
+        { property: 'og:image', content: '/ecs.jpg' },
+        { name: 'twitter:image', content: '/ecs.jpg' },
+        { name: 'twitter:card', content: 'summary_large_image' }
+      ]
+    }
   }
 })

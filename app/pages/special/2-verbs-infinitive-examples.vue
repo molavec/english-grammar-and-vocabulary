@@ -4,6 +4,10 @@ import { infinitiveData } from './data/infinitive-examples'
 const categories = Object.keys(infinitiveData)
 const forms = ['Affirmative', 'Negative', 'Yes/No Questions', 'Question Words']
 
+useSeoMeta({
+  title: 'Infinitive Examples in All Tenses',
+  description: 'A comprehensive guide to using the infinitive (to + verb) across different English tenses.'
+})
 </script>
 
 <template>

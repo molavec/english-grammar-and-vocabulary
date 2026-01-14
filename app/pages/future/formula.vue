@@ -1,12 +1,8 @@
-<script setup>
-
-useHead({
-  title: 'Future Tenses',
-  meta: [
-    { name: 'description', content: 'Structure of future tenses' },
-  ]
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Future Tense Formula',
+  description: 'Learn the structure and formulas for all English future tenses.'
 })
-
 </script>
 
 <template>

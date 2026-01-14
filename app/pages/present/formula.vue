@@ -1,12 +1,8 @@
-<script setup>
-
-useHead({
-  title: 'Present Tenses',
-  meta: [
-    { name: 'description', content: 'Structure of present tenses' },
-  ]
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Present Tense Formula',
+  description: 'Learn the structure and formulas for all English present tenses.'
 })
-
 </script>
 
 <template>

@@ -1,5 +1,9 @@
 <script setup lang="ts">
 // This page describes the difference between Infinitive and Gerund
+useSeoMeta({
+  title: 'Infinitive vs Gerund',
+  description: 'Key differences between the infinitive and the gerund in English.'
+})
 </script>
 
 <template>

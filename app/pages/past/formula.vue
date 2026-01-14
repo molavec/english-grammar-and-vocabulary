@@ -1,12 +1,8 @@
-<script setup>
-
-useHead({
-  title: 'Past Tenses',
-  meta: [
-    { name: 'description', content: 'Structure of past tenses' },
-  ]
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Past Tense Formula',
+  description: 'Learn the structure and formulas for all English past tenses.'
 })
-
 </script>
 
 <template>

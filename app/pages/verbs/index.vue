@@ -1,5 +1,10 @@
 <script setup lang="ts">
 import { verbs } from './verbs.js'
+
+useSeoMeta({
+  title: 'Common Verbs',
+  description: 'List of 100+ common regular and irregular verbs with forms and translations.'
+})
 </script>
 
 <template>
