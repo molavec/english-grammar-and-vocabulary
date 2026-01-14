@@ -6,7 +6,7 @@
         description="Explore vocabulary, examples of English tenses grouped by category." 
       />
 
-      <h2 class="text-2xl font-bold text-slate-700 mb-6 flex items-center gap-2">
+      <h2 class="text-3xl font-bold text-slate-700 mb-6 flex items-center gap-2">
         <span class="px-3 py-1 bg-slate-100 rounded-lg">1</span> Vocabulary
       </h2>
       <div class="grid gap-6 md:grid-cols-2">
@@ -42,14 +42,14 @@
         </TenseCard>
       </div>
 
-      <h2 class="text-2xl font-bold text-slate-700 mt-12 mb-6 flex items-center gap-2">
+      <h2 class="text-3xl font-bold text-slate-700 mt-12 mb-6 flex items-center gap-2">
         <span class="px-3 py-1 bg-slate-100 rounded-lg">2</span> Basic Grammar
       </h2>
 
       <div class="grid gap-6 md:grid-cols-2">
         <TenseCard
           title="Present Tenses"
-          description=""
+          description="Explore forms like Simple, Continuous, Perfect, and Perfect Continuous for current actions."
           border-color-class="border-green-500"
           title-color-class="text-green-700"
         >
@@ -72,7 +72,7 @@
 
         <TenseCard
           title="Past Tenses"
-          description=""
+          description="Learn how to express completed actions, past habits, and events that happened before others."
           border-color-class="border-blue-500"
           title-color-class="text-blue-700"
         >
@@ -95,7 +95,7 @@
 
         <TenseCard
           title="Future Tenses"
-          description=""
+          description="Understand how to express future plans, predictions, and scheduled events."
           border-color-class="border-purple-500"
           title-color-class="text-purple-700"
         >
@@ -118,7 +118,7 @@
 
         <TenseCard
           title="Special Cases"
-          description=""
+          description="Master complex structures like Infinitive vs. Gerund usage in sentences."
           border-color-class="border-yellow-500"
           title-color-class="text-yellow-700"
         >
