@@ -5,7 +5,8 @@ export default defineNuxtConfig({
   modules: [
     '@nuxtjs/tailwindcss',
     '@nuxtjs/google-fonts',
-    '@nuxt/scripts'
+    '@nuxt/scripts',
+    '@nuxtjs/seo'
   ],
   css: ['./app/css/main.css'],
 
