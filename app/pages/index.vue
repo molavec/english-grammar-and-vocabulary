@@ -19,10 +19,10 @@ useSeoMeta({
         <span class="px-3 py-1 bg-slate-100 rounded-lg">1</span> Vocabulary
       </h2>
       <div class="grid gap-6 md:grid-cols-2">
-        <TenseCard
+        <TopicCard
           title="Nouns"
           description="Common English nouns with translations and synonyms."
-          border-color-class="border-indigo-500"
+          border-color-class="border-indigo-700"
           title-color-class="text-indigo-700"
         >
           <li>
@@ -37,18 +37,29 @@ useSeoMeta({
           <li>
             <NuxtLink to="/nouns?type=food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
 
-        <TenseCard
+        <TopicCard
           title="Verbs"
           description="Regular and irregular verbs with forms and translations."
-          border-color-class="border-rose-500"
+          border-color-class="border-rose-700"
           title-color-class="text-rose-700"
         >
           <li>
             <NuxtLink to="/verbs" class="text-rose-600 hover:underline">Common Verbs List</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
+
+        <TopicCard
+          title="Adjectives"
+          description="Common English adjectives with translations, synonyms and examples."
+          border-color-class="border-orange-700"
+          title-color-class="text-orange-700"
+        >
+          <li>
+            <NuxtLink to="/adjectives" class="text-orange-600 hover:underline">Common Adjectives List</NuxtLink>
+          </li>
+        </TopicCard>
       </div>
 
       <h2 class="text-3xl font-bold text-slate-700 mt-12 mb-6 flex items-center gap-2">
@@ -56,10 +67,10 @@ useSeoMeta({
       </h2>
 
       <div class="grid gap-6 md:grid-cols-2">
-        <TenseCard
+        <TopicCard
           title="Present Tenses"
           description="Explore forms like Simple, Continuous, Perfect, and Perfect Continuous for current actions."
-          border-color-class="border-green-500"
+          border-color-class="border-green-700"
           title-color-class="text-green-700"
         >
           <p class="mb-4">
@@ -77,12 +88,12 @@ useSeoMeta({
           <li>
             <NuxtLink to="/present/perfect-continuous" class="text-blue-600 hover:underline">Present Perfect Continuous</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
 
-        <TenseCard
+        <TopicCard
           title="Past Tenses"
           description="Learn how to express completed actions, past habits, and events that happened before others."
-          border-color-class="border-blue-500"
+          border-color-class="border-blue-700"
           title-color-class="text-blue-700"
         >
           <p class="mb-4">
@@ -100,12 +111,12 @@ useSeoMeta({
           <li>
             <NuxtLink to="/past/perfect-continuous" class="text-blue-600 hover:underline">Past Perfect Continuous</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
 
-        <TenseCard
+        <TopicCard
           title="Future Tenses"
           description="Understand how to express future plans, predictions, and scheduled events."
-          border-color-class="border-purple-500"
+          border-color-class="border-purple-700"
           title-color-class="text-purple-700"
         >
           <p class="mb-4">
@@ -123,12 +134,12 @@ useSeoMeta({
           <li>
             <NuxtLink to="/future/perfect-continuous" class="text-blue-600 hover:underline">Future Perfect Continuous</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
 
-        <TenseCard
+        <TopicCard
           title="Special Cases"
           description="Master complex structures like Infinitive vs. Gerund usage in sentences."
-          border-color-class="border-yellow-500"
+          border-color-class="border-yellow-700"
           title-color-class="text-yellow-700"
         >
           <li>
@@ -140,7 +151,7 @@ useSeoMeta({
           <li>
             <NuxtLink to="/special/2-verbs-gerund-examples" class="text-yellow-600 hover:underline">2 Verbs gerund examples</NuxtLink>
           </li>
-        </TenseCard>
+        </TopicCard>
       </div>
 
       <FaqsBlock />
