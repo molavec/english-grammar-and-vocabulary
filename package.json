@@ -8,13 +8,14 @@
   },
   "scripts": {
     "build": "nuxt build",
+    "build:clean": "rm -rf .output",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "push": "node --env-file=.env deploy.mjs",
     "push:dry-run": "node --env-file=.env deploy.mjs --dry-run",
-    "push:full": "npm run build && npm run push"
+    "push:full": "npm run build:clean && npm run build && npm run push"
   },
   "dependencies": {
     "@nuxt/scripts": "0.13.2",
