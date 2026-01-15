@@ -90,7 +90,6 @@ useSeoMeta({
         </TopicCard>
       </main>
 
-      <AppFooter />
     </div>
   </div>
 </template>
