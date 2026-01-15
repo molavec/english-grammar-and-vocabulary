@@ -33,6 +33,11 @@ useSeoMeta({
         <BasicGrammarSection />
       </section>
 
+      <!-- Feedback -->
+      <section>
+        <FeedbackSection />
+      </section>
+
       <!-- Faqs -->
       <section>
         <FaqsSection />
