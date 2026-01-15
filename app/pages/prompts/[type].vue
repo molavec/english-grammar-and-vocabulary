@@ -41,6 +41,12 @@ useSeoMeta({
         <NuxtLink to="/" class="text-blue-600 hover:underline mb-4 inline-block">&larr; Back to Home</NuxtLink>
       </header>
 
+      <!-- how to use it -->
+      <div class="mb-8">
+        <h2 class="text-2xl font-semibold mb-2">How to Use It</h2>
+        <p><strong class="text-amber-700">Copy the prompt</strong> and <strong class="text-amber-700">paste it into your favorite AI assistant</strong> to get a grammar English coach.</p>
+      </div>
+
       <div v-if="promptData">
         <TopicCard
           :title="promptData.title"
