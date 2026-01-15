@@ -8,18 +8,18 @@ useSeoMeta({
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-7xl mx-auto">
-      <header class="mb-12">
+      <header class="mb-4">
         <PageTitle 
           title="Future Tense" 
           description="Structure of future tenses" 
         />
-        <NuxtLink to="/" class="text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>
+        <NuxtLink to="/" class="print-hidden text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>
         <StructureKey />
       </header>
 
       <!-- Section: Future -->
       <div class="mb-16">
-        <h2 class="text-2xl font-bold text-purple-700 mb-6 flex items-center gap-2">
+        <h2 class="text-xl font-bold text-purple-700 mb-6 flex items-center gap-2">
           <span class="px-3 py-1 bg-purple-100 rounded-lg">3</span> Future Tenses
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -30,23 +30,47 @@ useSeoMeta({
             <p class="text-xs text-slate-500 mb-4">Predictions & Promises</p>
             <div class="space-y-4 text-sm">
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Affirmative</span>
-                <span class="subject">We</span> <span class="auxiliary">will</span> <span class="main-verb">travel</span>
-                <span class="complement">soon</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+                </div>
+                <!-- <span class="subject">We</span> <span class="auxiliary">will</span> <span class="main-verb">travel</span>
+                <span class="complement">soon</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Negative</span>
-                <span class="subject">We</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
-                  class="main-verb">travel</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="subject">We</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
+                  class="main-verb">travel</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Interrogative</span>
-                <span class="auxiliary">Will</span> <span class="subject">we</span> <span class="main-verb">travel</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="auxiliary">Will</span> <span class="subject">we</span> <span class="main-verb">travel</span>? -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Question Word</span>
-                <span class="question-word">Where</span> <span class="auxiliary">will</span> <span
-                  class="subject">we</span> <span class="main-verb">travel</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="question-word">Where</span> <span class="auxiliary">will</span> <span
+                  class="subject">we</span> <span class="main-verb">travel</span>? -->
               </div>
             </div>
           </BlockContainer>
@@ -57,24 +81,48 @@ useSeoMeta({
             <p class="text-xs text-slate-500 mb-4">Future in-progress actions</p>
             <div class="space-y-4 text-sm">
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Affirmative</span>
-                <span class="subject">I</span> <span class="auxiliary">will be</span> <span
-                  class="main-verb">flying</span> <span class="complement">at 9</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+                </div>
+                <!-- <span class="subject">I</span> <span class="auxiliary">will be</span> <span
+                  class="main-verb">flying</span> <span class="complement">at 9</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Negative</span>
-                <span class="subject">I</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
-                  class="auxiliary">be</span> <span class="main-verb">flying</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="subject">I</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
+                  class="auxiliary">be</span> <span class="main-verb">flying</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Interrogative</span>
-                <span class="auxiliary">Will</span> <span class="subject">I</span> <span class="auxiliary">be</span> <span
-                  class="main-verb">flying</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="auxiliary">Will</span> <span class="subject">I</span> <span class="auxiliary">be</span> <span
+                  class="main-verb">flying</span>? -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Question Word</span>
-                <span class="question-word">When</span> <span class="auxiliary">will</span> <span class="subject">I</span>
-                <span class="auxiliary">be</span> <span class="main-verb">flying</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="question-word">When</span> <span class="auxiliary">will</span> <span class="subject">I</span>
+                <span class="auxiliary">be</span> <span class="main-verb">flying</span>? -->
               </div>
             </div>
           </BlockContainer>
@@ -85,24 +133,48 @@ useSeoMeta({
             <p class="text-xs text-slate-500 mb-4">Finished by future point</p>
             <div class="space-y-4 text-sm">
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Affirmative</span>
-                <span class="subject">He</span> <span class="auxiliary">will have</span> <span
-                  class="main-verb">won</span> <span class="complement">by June</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+                </div>
+                <!-- <span class="subject">He</span> <span class="auxiliary">will have</span> <span
+                  class="main-verb">won</span> <span class="complement">by June</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Negative</span>
-                <span class="subject">He</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
-                  class="auxiliary">have</span> <span class="main-verb">won</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="subject">He</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
+                  class="auxiliary">have</span> <span class="main-verb">won</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Interrogative</span>
-                <span class="auxiliary">Will</span> <span class="subject">he</span> <span class="auxiliary">have</span>
-                <span class="main-verb">won</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="auxiliary">Will</span> <span class="subject">he</span> <span class="auxiliary">have</span>
+                <span class="main-verb">won</span>? -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Question Word</span>
-                <span class="question-word">What</span> <span class="auxiliary">will</span> <span
-                  class="subject">he</span> <span class="auxiliary">have</span> <span class="main-verb">won</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="question-word">What</span> <span class="auxiliary">will</span> <span
+                  class="subject">he</span> <span class="auxiliary">have</span> <span class="main-verb">won</span>? -->
               </div>
             </div>
           </BlockContainer>
@@ -113,25 +185,49 @@ useSeoMeta({
             <p class="text-xs text-slate-500 mb-4">Duration up to future point</p>
             <div class="space-y-4 text-sm">
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Affirmative</span>
-                <span class="subject">You</span> <span class="auxiliary">will have been</span> <span
-                  class="main-verb">living</span> <span class="complement">here</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+                </div>
+                <!-- <span class="subject">You</span> <span class="auxiliary">will have been</span> <span
+                  class="main-verb">living</span> <span class="complement">here</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Negative</span>
-                <span class="subject">You</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
-                  class="auxiliary">have been</span> <span class="main-verb">living</span>.
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="subject">You</span> <span class="auxiliary">will</span> <span class="not">not</span> <span
+                  class="auxiliary">have been</span> <span class="main-verb">living</span>. -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Interrogative</span>
-                <span class="auxiliary">Will</span> <span class="subject">you</span> <span class="auxiliary">have
-                  been</span> <span class="main-verb">living</span>?
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="auxiliary">Will</span> <span class="subject">you</span> <span class="auxiliary">have
+                  been</span> <span class="main-verb">living</span>? -->
               </div>
               <div>
-                <span class="block text-[10px] uppercase font-bold text-slate-400">Question Word</span>
-                <span class="question-word">How long</span> <span class="auxiliary">will</span> <span
+                <div class="flex items-center gap-2">
+                  <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/future/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                </div>
+                <div class="text-slate-500 mb-1">
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+                </div>
+                <!-- <span class="question-word">How long</span> <span class="auxiliary">will</span> <span
                   class="subject">you</span> <span class="auxiliary">have been</span> <span
-                  class="main-verb">living</span>?
+                  class="main-verb">living</span>? -->
               </div>
             </div>
           </BlockContainer>
