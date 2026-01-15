@@ -50,7 +50,10 @@ export default defineNuxtConfig({
         { property: 'og:image', content: '/ecs.jpg' },
         { name: 'twitter:image', content: '/ecs.jpg' },
         { name: 'twitter:card', content: 'summary_large_image' }
-      ]
+      ],
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
+      ],
     }
   }
 })

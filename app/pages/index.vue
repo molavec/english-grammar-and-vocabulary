@@ -8,12 +8,13 @@ useSeoMeta({
 <template>
   <div class="p-4 md:p-8">
     <div class="max-w-4xl mx-auto">
+      <div class="flex items-center justify-center gap-2 mb-6">
+        <img src="/favicon.svg" alt="Cheat Sheets for grammar and vocabulary in English" class="w-16 h-16">  
+      </div>
       <PageTitle 
         title="English Cheat Sheets" 
         description="Explore vocabulary, examples of English tenses grouped by category." 
       />
-[lines 9-142]
-
       <h2 class="text-3xl font-bold text-slate-700 mb-6 flex items-center gap-2">
         <span class="px-3 py-1 bg-slate-100 rounded-lg">1</span> Vocabulary
       </h2>
