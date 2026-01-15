@@ -30,15 +30,31 @@ useSeoMeta({
           borderColorClass="border-blue-700"
           titleColorClass="text-blue-700"
         >
-          <ol class="list-decimal list-inside space-y-2 text-slate-700">
-            <li v-for="(sentence, index) in affirmativeSentences" :key="index">
-              <SentencePart 
-                v-for="(part, pIndex) in sentence.parts" 
-                :key="pIndex" 
-                :type="part.type"
-              >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
-            </li>
-          </ol>
+          <!-- Structure -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
+            </div>
+            <div class="text-slate-500 mb-1">
+              <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+            </div>
+          </div>
+
+          <!-- Examples -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Examples</span>
+            </div>
+            <ol class="list-decimal list-inside space-y-2 text-slate-700">
+              <li v-for="(sentence, index) in affirmativeSentences" :key="index">
+                <SentencePart 
+                  v-for="(part, pIndex) in sentence.parts" 
+                  :key="pIndex" 
+                  :type="part.type"
+                >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
+              </li>
+            </ol>
+          </div>
         </TopicCard>
 
         <TopicCard 
@@ -46,15 +62,31 @@ useSeoMeta({
           borderColorClass="border-blue-700"
           titleColorClass="text-blue-700"
         >
-          <ol class="list-decimal list-inside space-y-2 text-slate-700">
-            <li v-for="(sentence, index) in negativeSentences" :key="index">
-              <SentencePart 
-                v-for="(part, pIndex) in sentence.parts" 
-                :key="pIndex" 
-                :type="part.type"
-              >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
-            </li>
-          </ol>
+          <!-- Structure -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
+            </div>
+            <div class="text-slate-500 mb-1">
+              <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+            </div>
+          </div>
+
+          <!-- Examples -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Examples</span>
+            </div>
+            <ol class="list-decimal list-inside space-y-2 text-slate-700">
+              <li v-for="(sentence, index) in negativeSentences" :key="index">
+                <SentencePart 
+                  v-for="(part, pIndex) in sentence.parts" 
+                  :key="pIndex" 
+                  :type="part.type"
+                >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
+              </li>
+            </ol>
+          </div>
         </TopicCard>
 
         <TopicCard 
@@ -62,15 +94,31 @@ useSeoMeta({
           borderColorClass="border-blue-700"
           titleColorClass="text-blue-700"
         >
-          <ol class="list-decimal list-inside space-y-2 text-slate-700">
-            <li v-for="(sentence, index) in yesNoSentences" :key="index">
-              <SentencePart 
-                v-for="(part, pIndex) in sentence.parts" 
-                :key="pIndex" 
-                :type="part.type"
-              >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
-            </li>
-          </ol>
+          <!-- Structure -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
+            </div>
+            <div class="text-slate-500 mb-1">
+              <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+            </div>
+          </div>
+
+          <!-- Examples -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Examples</span>
+            </div>
+            <ol class="list-decimal list-inside space-y-2 text-slate-700">
+              <li v-for="(sentence, index) in yesNoSentences" :key="index">
+                <SentencePart 
+                  v-for="(part, pIndex) in sentence.parts" 
+                  :key="pIndex" 
+                  :type="part.type"
+                >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
+              </li>
+            </ol>
+          </div>
         </TopicCard>
 
         <TopicCard 
@@ -78,15 +126,31 @@ useSeoMeta({
           borderColorClass="border-blue-700"
           titleColorClass="text-blue-700"
         >
-          <ol class="list-decimal list-inside space-y-2 text-slate-700">
-            <li v-for="(sentence, index) in questionWordsSentences" :key="index">
-              <SentencePart 
-                v-for="(part, pIndex) in sentence.parts" 
-                :key="pIndex" 
-                :type="part.type"
-              >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
-            </li>
-          </ol>
+          <!-- Structure -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
+            </div>
+            <div class="text-slate-500 mb-1">
+              <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
+            </div>
+          </div>
+
+          <!-- Examples -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="block text-[10px] uppercase font-normal text-slate-400">Examples</span>
+            </div>
+            <ol class="list-decimal list-inside space-y-2 text-slate-700">
+              <li v-for="(sentence, index) in questionWordsSentences" :key="index">
+                <SentencePart 
+                  v-for="(part, pIndex) in sentence.parts" 
+                  :key="pIndex" 
+                  :type="part.type"
+                >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
+              </li>
+            </ol>
+          </div>
         </TopicCard>
       </main>
 
