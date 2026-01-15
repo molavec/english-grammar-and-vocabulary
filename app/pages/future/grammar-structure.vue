@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Future Tense Formula',
-  description: 'Learn the structure and formulas for all English future tenses.'
+  title: 'Future Tenses Grammar Structure',
+  description: 'Learn the grammar structure for all English future tenses.'
 })
 </script>
 

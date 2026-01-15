@@ -10,7 +10,7 @@
       title-color-class="text-green-700"
     >
       <p class="mb-4">
-        <NuxtLink to="/present/formula" class="text-green-600 hover:underline">Present Tense Formula</NuxtLink>
+        <NuxtLink to="/present/grammar-structure" class="text-green-600 hover:underline">Present Tenses: Grammar Structure</NuxtLink>
       </p>
       <li>
         <NuxtLink to="/present/simple" class="text-blue-600 hover:underline">Present Simple</NuxtLink>
@@ -33,7 +33,7 @@
       title-color-class="text-blue-700"
     >
       <p class="mb-4">
-        <NuxtLink to="/past/formula" class="text-blue-600 hover:underline">Past Tense Formula</NuxtLink>
+        <NuxtLink to="/past/grammar-structure" class="text-blue-600 hover:underline">Past Tenses: Grammar Structure</NuxtLink>
       </p>
       <li>
         <NuxtLink to="/past/simple" class="text-blue-600 hover:underline">Past Simple</NuxtLink>
@@ -56,7 +56,7 @@
       title-color-class="text-purple-700"
     >
       <p class="mb-4">
-        <NuxtLink to="/future/formula" class="text-purple-600 hover:underline">Future Tense Formula</NuxtLink>
+        <NuxtLink to="/future/grammar-structure" class="text-purple-600 hover:underline">Future Tenses: Grammar Structure</NuxtLink>
       </p>
       <li>
         <NuxtLink to="/future/simple" class="text-blue-600 hover:underline">Future Simple</NuxtLink>

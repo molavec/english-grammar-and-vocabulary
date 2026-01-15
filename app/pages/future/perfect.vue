@@ -8,7 +8,7 @@ import {
 
 useSeoMeta({
   title: 'Future Perfect — Example Sentences',
-  description: 'Ten example sentences for each form using the same colors and structure as the formula pages.'
+  description: 'Ten example sentences for each form using the same colors and structure as the grammar structure pages.'
 })
 </script>
 
@@ -17,7 +17,7 @@ useSeoMeta({
     <div class="max-w-4xl mx-auto">
       <PageTitle 
         title="Future Perfect — Example Sentences" 
-        description="Ten example sentences for each form using the same colors and structure as the formula pages." 
+        description="Ten example sentences for each form using the same colors and structure as the grammar structure pages." 
       />
 
       <NuxtLink to="/" class="text-blue-600 hover:underline inline-block">&larr; Back to Home</NuxtLink>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Past Tense Formula',
-  description: 'Learn the structure and formulas for all English past tenses.'
+  title: 'Past Tenses Grammar Structure',
+  description: 'Learn the grammar structure for all English past tenses.'
 })
 </script>
 

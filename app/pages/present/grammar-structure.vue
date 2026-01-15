@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Present Tense Formula',
-  description: 'Learn the structure and formulas for all English present tenses.'
+  title: 'Present Tenses Grammar Structure',
+  description: 'Learn the grammar structure for all English present tenses.'
 })
 </script>
 

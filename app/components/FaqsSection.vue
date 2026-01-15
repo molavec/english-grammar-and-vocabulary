@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     question: "Can I print the cheat sheets or save them as PDF?",
-    answer: "Absolutely. Every page, from our <b>English grammar</b> formulas to our vocabulary guides, is optimized for printing. Simply press Ctrl+P (or Cmd+P on Mac) to print or save the page as a PDF."
+    answer: "Absolutely. Every page, from our <b>English grammar</b> structures to our vocabulary guides, is optimized for printing. Simply press Ctrl+P (or Cmd+P on Mac) to print or save the page as a PDF."
   },
   {
-    question: "How do I find the <b>English grammar</b> formula for a specific tense?",
-    answer: "Navigate to the 'Grammar' section on the home page. There, you can click the 'Formula' link under each <b>English grammar</b> tense category (Present, Past, or Future) to see the structural breakdown."
+    question: "How do I find the <b>English grammar</b> structure for a specific tense?",
+    answer: "Navigate to the 'Grammar' section on the home page. There, you can click the 'Grammar Structure' link under each <b>English grammar</b> tense category (Present, Past, or Future) to see the structural breakdown."
   },
   {
     question: "What is the difference between the 'Grammar' and 'Special Cases' sections?",
