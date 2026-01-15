@@ -1,0 +1,22 @@
+export const adverbs = [
+  { english: 'Everywhere', spanish: 'En todas partes', synonyms: 'Ubiquitously', example: 'I looked everywhere' },
+  { english: 'Nowhere', spanish: 'En ningún lugar', synonyms: 'Not anywhere', example: 'There is nowhere to go' },
+  { english: 'Somewhere', spanish: 'En algún lugar', synonyms: 'Anyplace', example: 'Let\'s go somewhere' },
+  { english: 'Anywhere', spanish: 'Cualquier lugar', synonyms: 'Everywhere', example: 'You can sit anywhere' },
+  { english: 'Here', spanish: 'Aquí', synonyms: 'In this place', example: 'Come here' },
+  { english: 'There', spanish: 'Allí', synonyms: 'In 그 place', example: 'Go there' },
+  { english: 'Nearby', spanish: 'Cerca', synonyms: 'Close by', example: 'She lives nearby' },
+  { english: 'Far', spanish: 'Lejos', synonyms: 'Distant', example: 'He traveled far' },
+  { english: 'Away', spanish: 'Lejos', synonyms: 'Off', example: 'Go away' },
+  { english: 'Inside', spanish: 'Dentro', synonyms: 'Within', example: 'Stay inside' },
+  { english: 'Outside', spanish: 'Fuera', synonyms: 'Outdoors', example: 'Wait outside' },
+  { english: 'Upstairs', spanish: 'Piso de arriba', synonyms: 'Above', example: 'They are upstairs' },
+  { english: 'Downstairs', spanish: 'Piso de abajo', synonyms: 'Below', example: 'I\'ll go downstairs' },
+  { english: 'Abroad', spanish: 'En el extranjero', synonyms: 'Overseas', example: 'He lives abroad' },
+  { english: 'Indoors', spanish: 'Bajo techo', synonyms: 'Inside', example: 'Let\'s play indoors' },
+  { english: 'Outdoors', spanish: 'Al aire libre', synonyms: 'Outside', example: 'I love being outdoors' },
+  { english: 'Home', spanish: 'A casa', synonyms: 'Homeward', example: 'Let\'s go home' },
+  { english: 'Down', spanish: 'Abajo', synonyms: 'Below', example: 'Sit down' },
+  { english: 'Back', spanish: 'Atrás', synonyms: 'Behind', example: 'Step back' },
+  { english: 'Ahead', spanish: 'Adelante', synonyms: 'Forward', example: 'Look ahead' }
+];

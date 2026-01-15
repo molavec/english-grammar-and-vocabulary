@@ -1,0 +1,22 @@
+export const adverbs = [
+  { english: 'Already', spanish: 'Ya', synonyms: 'By now', example: 'I have already finished' },
+  { english: 'Still', spanish: 'Todavía', synonyms: 'Yet', example: 'Are you still working?' },
+  { english: 'Soon', spanish: 'Pronto', synonyms: 'Shortly', example: 'We will be home soon' },
+  { english: 'Late', spanish: 'Tarde', synonyms: 'Behind time', example: 'They arrived late' },
+  { english: 'Early', spanish: 'Temprano', synonyms: 'Ahead of time', example: 'I woke up early' },
+  { english: 'Now', spanish: 'Ahora', synonyms: 'Instantly', example: 'Do it now' },
+  { english: 'Then', spanish: 'Entonces', synonyms: 'At that time', example: 'I was young then' },
+  { english: 'Today', spanish: 'Hoy', synonyms: 'This day', example: 'I\'m busy today' },
+  { english: 'Yesterday', spanish: 'Ayer', synonyms: 'Prior day', example: 'It rained yesterday' },
+  { english: 'Tomorrow', spanish: 'Mañana', synonyms: 'Next day', example: 'See you tomorrow' },
+  { english: 'Tonight', spanish: 'Esta noche', synonyms: 'This evening', example: 'Let\'s dance tonight' },
+  { english: 'Lately', spanish: 'Últimamente', synonyms: 'Recently', example: 'I haven\'t seen him lately' },
+  { english: 'Recently', spanish: 'Recientemente', synonyms: 'Lately', example: 'She moved here recently' },
+  { english: 'Immediately', spanish: 'Inmediatamente', synonyms: 'At once', example: 'Call me immediately' },
+  { english: 'Normally', spanish: 'Normalmente', synonyms: 'Usually', example: 'Normally, I don\'t do this' },
+  { english: 'Previously', spanish: 'Previamente', synonyms: 'Before', example: 'I worked there previously' },
+  { english: 'Eventually', spanish: 'Finalmente / A la larga', synonyms: 'In the end', example: 'We will win eventually' },
+  { english: 'Finally', spanish: 'Finalmente', synonyms: 'Lastly', example: 'Finally, the rain stopped' },
+  { english: 'Shortly', spanish: 'En breve', synonyms: 'Soon', example: 'He will arrive shortly' },
+  { english: 'Recently', spanish: 'Recientemente', synonyms: 'Lately', example: 'I saw her recently' }
+];

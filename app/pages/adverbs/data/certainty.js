@@ -1,0 +1,22 @@
+export const adverbs = [
+  { english: 'Actually', spanish: 'De hecho', synonyms: 'In fact', example: 'Actually, I am busy' },
+  { english: 'Maybe', spanish: 'Tal vez', synonyms: 'Perhaps', example: 'Maybe we can go' },
+  { english: 'Perhaps', spanish: 'Quizás', synonyms: 'Maybe', example: 'Perhaps you are right' },
+  { english: 'Probably', spanish: 'Probablemente', synonyms: 'Likely', example: 'It will probably rain' },
+  { english: 'Possibly', spanish: 'Posiblemente', synonyms: 'Perhaps', example: 'Could you possibly help?' },
+  { english: 'Definitely', spanish: 'Definitivamente', synonyms: 'Certainly', example: 'I am definitely going' },
+  { english: 'Certainly', spanish: 'Ciertamente', synonyms: 'Surely', example: 'I will certainly come' },
+  { english: 'Surely', spanish: 'Seguramente', synonyms: 'Certainly', example: 'Surely you jest' },
+  { english: 'Clearly', spanish: 'Claramente', synonyms: 'Obviously', example: 'He clearly misunderstood' },
+  { english: 'Obviously', spanish: 'Obviamente', synonyms: 'Evidently', example: 'Obviously, he is lying' },
+  { english: 'Apparently', spanish: 'Aparentemente', synonyms: 'Seemingly', example: 'Apparently, it works' },
+  { english: 'Seemingly', spanish: 'Al parecer', synonyms: 'Apparenty', example: 'Seemingly easy tasks' },
+  { english: 'Hopefully', spanish: 'Con suerte', synonyms: 'Ideally', example: 'Hopefully, it works' },
+  { english: 'Fortunately', spanish: 'Afortunadamente', synonyms: 'Luckily', example: 'Fortunately, I was there' },
+  { english: 'Unfortunately', spanish: 'Desafortunadamente', synonyms: 'Regrettably', example: 'Unfortunately, it\'s closed' },
+  { english: 'Honestly', spanish: 'Honestamente', synonyms: 'Frankly', example: 'Honestly, I don\'t know' },
+  { english: 'Frankly', spanish: 'Francamente', synonyms: 'Honestly', example: 'Frankly, I don\'t care' },
+  { english: 'Specifically', spanish: 'Específicamente', synonyms: 'Particularly', example: 'He specifically asked for it' },
+  { english: 'Basically', spanish: 'Básicamente', synonyms: 'Essentially', example: 'It is basically the same' },
+  { english: 'Literally', spanish: 'Literalmente', synonyms: 'Exactly', example: 'I literally just got here' }
+];

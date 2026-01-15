@@ -1,0 +1,22 @@
+export const adverbs = [
+  { english: 'Almost', spanish: 'Casi', synonyms: 'Nearly', example: 'I am almost done' },
+  { english: 'Very', spanish: 'Muy', synonyms: 'Extremely', example: 'It is very cold' },
+  { english: 'Quite', spanish: 'Bastante', synonyms: 'Fairly', example: 'The movie was quite good' },
+  { english: 'Too', spanish: 'Demasiado', synonyms: 'Excessively', example: 'It is too hot' },
+  { english: 'Enough', spanish: 'Suficiente', synonyms: 'Sufficiently', example: 'Is it warm enough?' },
+  { english: 'Extremely', spanish: 'Extremadamente', synonyms: 'Incredibly', example: 'She is extremely smart' },
+  { english: 'Fairly', spanish: 'Bastante / Justamente', synonyms: 'Quite', example: 'The test was fairly easy' },
+  { english: 'Highly', spanish: 'Altamente', synonyms: 'Greatly', example: 'It is highly recommended' },
+  { english: 'Just', spanish: 'Solo / Justo', synonyms: 'Only', example: 'I just wanted to say hi' },
+  { english: 'Mainly', spanish: 'Principalmente', synonyms: 'Mostly', example: 'The audience was mainly kids' },
+  { english: 'Partly', spanish: 'En parte', synonyms: 'Incomplete', example: 'I am partly responsible' },
+  { english: 'Perfectly', spanish: 'Perfectamente', synonyms: 'Fully', example: 'It is perfectly clear' },
+  { english: 'Rather', spanish: 'Más bien', synonyms: 'Quite', example: 'It\'s rather cold today' },
+  { english: 'Scarcely', spanish: 'Apenas', synonyms: 'Hardly', example: 'I scarcely know him' },
+  { english: 'Slightly', spanish: 'Ligeramente', synonyms: 'A bit', example: 'The prices rose slightly' },
+  { english: 'Totally', spanish: 'Totalmente', synonyms: 'Completely', example: 'I totally agree' },
+  { english: 'Utterly', spanish: 'Completamente', synonyms: 'Absolutely', example: 'I was utterly shocked' },
+  { english: 'Wholly', spanish: 'Enteramente', synonyms: 'Fully', example: 'I am wholly committed' },
+  { english: 'So', spanish: 'Tan', synonyms: 'Very', example: 'He is so tall' },
+  { english: 'Enough', spanish: 'Suficiente', synonyms: 'Adequately', example: 'I have had enough' }
+];
