@@ -10,16 +10,16 @@
       title-color-class="text-indigo-700"
     >
       <li>
-        <NuxtLink to="/nouns?type=commons" class="text-indigo-600 hover:underline">Common</NuxtLink>
+        <NuxtLink to="/nouns/commons" class="text-indigo-600 hover:underline">Common</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/nouns?type=marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
+        <NuxtLink to="/nouns/marketing" class="text-indigo-600 hover:underline">Marketing</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/nouns?type=body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
+        <NuxtLink to="/nouns/body-parts" class="text-indigo-600 hover:underline">Body Parts</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/nouns?type=food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
+        <NuxtLink to="/nouns/food-cook" class="text-indigo-600 hover:underline">Food & Cooking</NuxtLink>
       </li>
     </TopicCard>
 
@@ -52,22 +52,22 @@
       title-color-class="text-teal-700"
     >
       <li>
-        <NuxtLink to="/adverbs?type=frequency" class="text-teal-600 hover:underline">Frequency</NuxtLink>
+        <NuxtLink to="/adverbs/frequency" class="text-teal-600 hover:underline">Frequency</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/adverbs?type=manner" class="text-teal-600 hover:underline">Manner</NuxtLink>
+        <NuxtLink to="/adverbs/manner" class="text-teal-600 hover:underline">Manner</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/adverbs?type=place" class="text-teal-600 hover:underline">Place</NuxtLink>
+        <NuxtLink to="/adverbs/place" class="text-teal-600 hover:underline">Place</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/adverbs?type=time" class="text-teal-600 hover:underline">Time</NuxtLink>
+        <NuxtLink to="/adverbs/time" class="text-teal-600 hover:underline">Time</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/adverbs?type=degree" class="text-teal-600 hover:underline">Degree</NuxtLink>
+        <NuxtLink to="/adverbs/degree" class="text-teal-600 hover:underline">Degree</NuxtLink>
       </li>
       <li>
-        <NuxtLink to="/adverbs?type=certainty" class="text-teal-600 hover:underline">Certainty</NuxtLink>
+        <NuxtLink to="/adverbs/certainty" class="text-teal-600 hover:underline">Certainty</NuxtLink>
       </li>
     </TopicCard>
 

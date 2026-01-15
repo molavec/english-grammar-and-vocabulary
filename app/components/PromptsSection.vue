@@ -4,13 +4,13 @@
   </h2>
   <div>
     <TopicCard
-      title="Prompts"
-      description="Common English prompts for writing and speaking using your favoriteAI assistant."
+      title="English Exercises Prompts"
+      description="Prompts for practicing English grammar and pronunciation using your favorite AI assistant."
       border-color-class="border-amber-700"
       title-color-class="text-amber-700"
     >
       <div class="mb-6">
-        <NuxtLink to="/prompts?type=fluency-coach" class="text-amber-600 hover:underline">English Fluency Coach</NuxtLink>
+        <NuxtLink to="/prompts/fluency-coach" class="text-amber-600 hover:underline">English Fluency Coach</NuxtLink>
         <p>High-intensity practice for mastering tenses, phrasal verbs, and native-level pronunciation in real-world contexts.</p>
       </div>
     </TopicCard>
