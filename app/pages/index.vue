@@ -68,7 +68,22 @@ useSeoMeta({
           title-color-class="text-teal-700"
         >
           <li>
-            <NuxtLink to="/adverbs" class="text-teal-600 hover:underline">Common Adverbs List</NuxtLink>
+            <NuxtLink to="/adverbs?type=frequency" class="text-teal-600 hover:underline">Frequency</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/adverbs?type=manner" class="text-teal-600 hover:underline">Manner</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/adverbs?type=place" class="text-teal-600 hover:underline">Place</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/adverbs?type=time" class="text-teal-600 hover:underline">Time</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/adverbs?type=degree" class="text-teal-600 hover:underline">Degree</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/adverbs?type=certainty" class="text-teal-600 hover:underline">Certainty</NuxtLink>
           </li>
         </TopicCard>
 

@@ -84,19 +84,6 @@ watch(type, (newType) => {
           :description="pageInfo.description" 
         />
         <NuxtLink to="/" class="text-blue-600 hover:underline mb-4 inline-block">&larr; Back to Home</NuxtLink>
-        
-        <!-- Category Navigation -->
-        <div class="flex flex-wrap gap-2 mt-4">
-          <NuxtLink 
-            v-for="(info, key) in titles" 
-            :key="key"
-            :to="{ path: '/adverbs', query: { type: key } }"
-            class="px-3 py-1.5 rounded-full text-sm font-medium transition-colors"
-            :class="type === key ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
-          >
-            {{ info.title.replace('Adverbs of ', '') }}
-          </NuxtLink>
-        </div>
       </header>
 
       <div v-if="isLoading" class="flex justify-center py-12">
