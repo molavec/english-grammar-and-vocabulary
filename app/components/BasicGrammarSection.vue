@@ -12,18 +12,20 @@
       <p class="mb-4">
         <NuxtLink to="/present/grammar-structure" class="text-green-600 hover:underline">Present Tenses: Grammar Structure</NuxtLink>
       </p>
-      <li>
-        <NuxtLink to="/present/simple" class="text-blue-600 hover:underline">Present Simple</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/present/continuous" class="text-blue-600 hover:underline">Present Continuous</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/present/perfect" class="text-blue-600 hover:underline">Present Perfect</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/present/perfect-continuous" class="text-blue-600 hover:underline">Present Perfect Continuous</NuxtLink>
-      </li>
+      <ul class="list-disc list-inside">
+        <li>
+          <NuxtLink to="/present/simple" class="text-blue-600 hover:underline">Present Simple Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/present/continuous" class="text-blue-600 hover:underline">Present Continuous Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/present/perfect" class="text-blue-600 hover:underline">Present Perfect Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/present/perfect-continuous" class="text-blue-600 hover:underline">Present Perfect Continuous Examples</NuxtLink>
+        </li>
+      </ul>
     </TopicCard>
 
     <TopicCard
@@ -35,18 +37,20 @@
       <p class="mb-4">
         <NuxtLink to="/past/grammar-structure" class="text-blue-600 hover:underline">Past Tenses: Grammar Structure</NuxtLink>
       </p>
-      <li>
-        <NuxtLink to="/past/simple" class="text-blue-600 hover:underline">Past Simple</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/past/continuous" class="text-blue-600 hover:underline">Past Continuous</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/past/perfect" class="text-blue-600 hover:underline">Past Perfect</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/past/perfect-continuous" class="text-blue-600 hover:underline">Past Perfect Continuous</NuxtLink>
-      </li>
+      <ul class="list-disc list-inside">
+        <li>
+          <NuxtLink to="/past/simple" class="text-blue-600 hover:underline">Past Simple Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/past/continuous" class="text-blue-600 hover:underline">Past Continuous Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/past/perfect" class="text-blue-600 hover:underline">Past Perfect Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/past/perfect-continuous" class="text-blue-600 hover:underline">Past Perfect Continuous Examples</NuxtLink>
+        </li>
+      </ul>
     </TopicCard>
 
     <TopicCard
@@ -58,18 +62,20 @@
       <p class="mb-4">
         <NuxtLink to="/future/grammar-structure" class="text-purple-600 hover:underline">Future Tenses: Grammar Structure</NuxtLink>
       </p>
-      <li>
-        <NuxtLink to="/future/simple" class="text-blue-600 hover:underline">Future Simple</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/future/continuous" class="text-blue-600 hover:underline">Future Continuous</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/future/perfect" class="text-blue-600 hover:underline">Future Perfect</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/future/perfect-continuous" class="text-blue-600 hover:underline">Future Perfect Continuous</NuxtLink>
-      </li>
+      <ul class="list-disc list-inside">
+        <li>
+          <NuxtLink to="/future/simple" class="text-blue-600 hover:underline">Future Simple Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/future/continuous" class="text-blue-600 hover:underline">Future Continuous Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/future/perfect" class="text-blue-600 hover:underline">Future Perfect Examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/future/perfect-continuous" class="text-blue-600 hover:underline">Future Perfect Continuous Examples</NuxtLink>
+        </li>
+      </ul>
     </TopicCard>
 
     <TopicCard
@@ -78,15 +84,17 @@
       border-color-class="border-yellow-700"
       title-color-class="text-yellow-700"
     >
-      <li>
-        <NuxtLink to="/special/2-verbs" class="text-yellow-600 hover:underline">2 Verbs: Infinitive vs Gerund</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/special/2-verbs-infinitive-examples" class="text-yellow-600 hover:underline">2 Verbs infinitive examples</NuxtLink>
-      </li>
-      <li>
-        <NuxtLink to="/special/2-verbs-gerund-examples" class="text-yellow-600 hover:underline">2 Verbs gerund examples</NuxtLink>
-      </li>
+      <ul class="list-disc list-inside">
+        <li>
+          <NuxtLink to="/special/2-verbs" class="text-yellow-600 hover:underline">2 Verbs: Infinitive vs Gerund</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/special/2-verbs-infinitive-examples" class="text-yellow-600 hover:underline">2 Verbs infinitive examples</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink to="/special/2-verbs-gerund-examples" class="text-yellow-600 hover:underline">2 Verbs gerund examples</NuxtLink>
+        </li>
+      </ul>
     </TopicCard>
   </div>
 </template>

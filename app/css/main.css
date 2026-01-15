@@ -81,6 +81,10 @@
   }
 
   @media print {
+    .print-hidden {
+      display: none;
+    }
+
     .print-no-break {
       page-break-inside: avoid;
     }

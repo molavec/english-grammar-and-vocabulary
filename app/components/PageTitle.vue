@@ -6,8 +6,8 @@ defineProps<{
 </script>
 
 <template>
-  <div class="text-center mb-4">
-    <h1 class="text-4xl font-extrabold text-slate-900 mb-2">{{ title }}</h1>
+  <div class="text-center mb-2">
+    <h1 class="text-3xl font-extrabold text-slate-900 mb-2">{{ title }}</h1>
     <p class="text-sm text-slate-500">{{ description }}</p>
   </div>
 </template>
