@@ -50,7 +50,7 @@ const faqs = [
 <template>
   <section class="mt-16 mb-12">
     <h2 class="text-2xl font-bold text-slate-700 mb-8 flex items-center gap-2">
-      <span class="px-3 py-1 bg-slate-100 rounded-lg">3</span> Frequently Asked Questions
+      Frequently Asked Questions
     </h2>
     
     <div class="grid gap-6 lg:grid-cols-2">
