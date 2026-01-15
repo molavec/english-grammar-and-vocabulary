@@ -49,7 +49,8 @@ export default defineNuxtConfig({
         { charset: 'utf-8' },
         { property: 'og:image', content: '/ecs.jpg' },
         { name: 'twitter:image', content: '/ecs.jpg' },
-        { name: 'twitter:card', content: 'summary_large_image' }
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'google-adsense-account', content: 'ca-pub-3855087497643666' }
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
