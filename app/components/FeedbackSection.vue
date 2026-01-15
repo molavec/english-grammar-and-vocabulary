@@ -33,7 +33,7 @@ const feedbackLink = 'https://ig.me/m/liosinfo'
            target="_blank"
            class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-3 px-6 rounded-lg transition-colors flex items-center gap-2 shadow-sm"
          >
-           <span>Contact to the author</span>
+           <span>Contact to the Author</span>
          </a>
       </div>
     </div>

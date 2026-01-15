@@ -1,6 +1,6 @@
 export const englishDrillConfig = {
   title: "English Fluency Coach",
-  description: "High-intensity practice for mastering tenses, phrasal verbs, and native-level pronunciation in real-world contexts.",
+  description: "Practice sentences in past, present and future tenses.",
   prompt: `Act as an expert English language coach.
 We are going to practice grammar and pronunciation through quick-fire challenges. 
 
