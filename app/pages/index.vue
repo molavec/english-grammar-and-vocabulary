@@ -60,6 +60,50 @@ useSeoMeta({
             <NuxtLink to="/adjectives" class="text-orange-600 hover:underline">Common Adjectives List</NuxtLink>
           </li>
         </TopicCard>
+
+        <TopicCard
+          title="Adverbs"
+          description="Common English adverbs with translations, synonyms and examples."
+          border-color-class="border-teal-700"
+          title-color-class="text-teal-700"
+        >
+          <li>
+            <NuxtLink to="/adverbs" class="text-teal-600 hover:underline">Common Adverbs List</NuxtLink>
+          </li>
+        </TopicCard>
+
+        <TopicCard
+          title="Prepositions"
+          description="Common English prepositions with translations, synonyms and examples."
+          border-color-class="border-cyan-700"
+          title-color-class="text-cyan-700"
+        >
+          <li>
+            <NuxtLink to="/prepositions" class="text-cyan-600 hover:underline">Common Prepositions List</NuxtLink>
+          </li>
+        </TopicCard>
+
+        <TopicCard
+          title="Conjunctions"
+          description="Common English conjunctions with translations, synonyms and examples."
+          border-color-class="border-emerald-700"
+          title-color-class="text-emerald-700"
+        >
+          <li>
+            <NuxtLink to="/conjunctions" class="text-emerald-600 hover:underline">Common Conjunctions List</NuxtLink>
+          </li>
+        </TopicCard>
+
+        <TopicCard
+          title="Interjections"
+          description="Common English interjections with translations, synonyms and examples."
+          border-color-class="border-pink-700"
+          title-color-class="text-pink-700"
+        >
+          <li>
+            <NuxtLink to="/interjections" class="text-pink-600 hover:underline">Common Interjections List</NuxtLink>
+          </li>
+        </TopicCard>
       </div>
 
       <h2 class="text-3xl font-bold text-slate-700 mt-12 mb-6 flex items-center gap-2">

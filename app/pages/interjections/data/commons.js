@@ -1,0 +1,20 @@
+export const interjections = [
+  { english: 'Wow', spanish: '¡Guau! / ¡Vaya!', synonyms: 'Amazing, Incredible', example: 'Wow! That is a beautiful sunset' },
+  { english: 'Ouch', spanish: '¡Ay!', synonyms: 'Ow', example: 'Ouch! That hurt' },
+  { english: 'Oops', spanish: '¡Uy! / ¡Huy!', synonyms: 'Whoops', example: 'Oops! I dropped my phone' },
+  { english: 'Hey', spanish: '¡Oye! / ¡Hola!', synonyms: 'Hi, Hello', example: 'Hey! How are you doing?' },
+  { english: 'Yay', spanish: '¡Sii! / ¡Hurra!', synonyms: 'Hooray', example: 'Yay! We won the game' },
+  { english: 'Eww', spanish: '¡Puaj! / ¡Qué asco!', synonyms: 'Yuck', example: 'Eww! This milk is sour' },
+  { english: 'Phew', spanish: '¡Uf!', synonyms: 'Relief', example: 'Phew! That was a close call' },
+  { english: 'Uh-oh', spanish: '¡Oh, oh!', synonyms: 'Oh no', example: 'Uh-oh! I think I broke it' },
+  { english: 'Aha', spanish: '¡Ajá!', synonyms: 'I see', example: 'Aha! So that\'s where you were hiding' },
+  { english: 'Alas', spanish: '¡Ay de mí!', synonyms: 'Unfortunately', example: 'Alas, the summer is over' },
+  { english: 'Bravo', spanish: '¡Bravo!', synonyms: 'Well done', example: 'Bravo! That was a great performance' },
+  { english: 'Hooray', spanish: '¡Hurra!', synonyms: 'Yay', example: 'Hooray! It\'s finally Friday' },
+  { english: 'Yikes', spanish: '¡Cielos! / ¡Uy!', synonyms: 'Gosh', example: 'Yikes! That spider is huge' },
+  { english: 'Oh', spanish: '¡Oh!', synonyms: 'Ah', example: 'Oh! I didn\'t see you there' },
+  { english: 'Hush', spanish: '¡Chitón! / ¡Shhh!', synonyms: 'Quiet', example: 'Hush! The baby is sleeping' },
+  { english: 'Eureka', spanish: '¡Eureka!', synonyms: 'I found it', example: 'Eureka! I solved the puzzle' },
+  { english: 'My goodness', spanish: '¡Madre mía! / ¡Cielo santo!', synonyms: 'Good grief', example: 'My goodness! Look at this mess' },
+  { english: 'Bingo', spanish: '¡Bingo! / ¡Exacto!', synonyms: 'Exactly', example: 'Bingo! That\'s exactly what I meant' }
+];

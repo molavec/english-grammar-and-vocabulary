@@ -1,0 +1,22 @@
+export const prepositions = [
+  { english: 'In', spanish: 'En (dentro)', synonyms: 'Inside, Within', example: 'The keys are in the box' },
+  { english: 'On', spanish: 'En (sobre)', synonyms: 'Upon, Atop', example: 'The book is on the table' },
+  { english: 'At', spanish: 'En (punto específico)', synonyms: 'Near, By', example: 'I will meet you at the station' },
+  { english: 'By', spanish: 'Por / Cerca de', synonyms: 'Near, Beside, Through', example: 'He lives by the river' },
+  { english: 'With', spanish: 'Con', synonyms: 'Along with, Accompanied by', example: 'I am going with my friends' },
+  { english: 'About', spanish: 'Sobre / Acerca de', synonyms: 'Concerning, Regarding', example: 'Tell me about your day' },
+  { english: 'Between', spanish: 'Entre (dos)', synonyms: 'In the middle of', example: 'The shop is between the bank and the cafe' },
+  { english: 'Among', spanish: 'Entre (muchos)', synonyms: 'Amid, Surrounded by', example: 'She was among friends' },
+  { english: 'Through', spanish: 'A través de', synonyms: 'Via, By means of', example: 'We walked through the park' },
+  { english: 'Before', spanish: 'Antes de', synonyms: 'Prior to, Ahead of', example: 'Wash your hands before eating' },
+  { english: 'After', spanish: 'Después de', synonyms: 'Following, Subsequent to', example: 'We went for a walk after dinner' },
+  { english: 'Under', spanish: 'Debajo de', synonyms: 'Below, Beneath', example: 'The cat is under the chair' },
+  { english: 'Over', spanish: 'Sobre / Encima de', synonyms: 'Above, Across', example: 'The plane flew over the city' },
+  { english: 'Between', spanish: 'Entre', synonyms: 'Betwixt', example: 'The letter is between those books' },
+  { english: 'During', spanish: 'Durante', synonyms: 'Throughout, In the course of', example: 'He fell asleep during the movie' },
+  { english: 'Against', spanish: 'Contra', synonyms: 'Versus, Opposite', example: 'Leaning against the wall' },
+  { english: 'Towards', spanish: 'Hacia', synonyms: 'To, In the direction of', example: 'They are walking towards us' },
+  { english: 'Behind', spanish: 'Detrás de', synonyms: 'At the back of', example: 'The sun disappeared behind the clouds' },
+  { english: 'Beside', spanish: 'Al lado de', synonyms: 'Next to, Adjacent to', example: 'Sit beside me' },
+  { english: 'Above', spanish: 'Arriba de', synonyms: 'Higher than, Over', example: 'The birds were flying above the trees' }
+];
