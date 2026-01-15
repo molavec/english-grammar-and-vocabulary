@@ -25,8 +25,11 @@ useSeoMeta({
 
       <main class="grid gap-6 md:grid-cols-2 mt-8">
         
-        <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
-          <h3 class="font-bold text-emerald-700 mb-2">Affirmative</h3>
+        <TopicCard 
+          title="Affirmative"
+          borderColorClass="border-emerald-700"
+          titleColorClass="text-emerald-700"
+        >
           <ol class="list-decimal list-inside space-y-2 text-slate-700">
             <li v-for="(sentence, index) in affirmativeSentences" :key="index">
               <SentencePart 
@@ -36,10 +39,13 @@ useSeoMeta({
               >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
             </li>
           </ol>
-        </section>
+        </TopicCard>
 
-        <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
-          <h3 class="font-bold text-emerald-700 mb-2">Negative (5 contractions)</h3>
+        <TopicCard 
+          title="Negative (5 contractions)"
+          borderColorClass="border-emerald-700"
+          titleColorClass="text-emerald-700"
+        >
           <ol class="list-decimal list-inside space-y-2 text-slate-700">
             <li v-for="(sentence, index) in negativeSentences" :key="index">
               <SentencePart 
@@ -49,10 +55,13 @@ useSeoMeta({
               >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
             </li>
           </ol>
-        </section>
+        </TopicCard>
 
-        <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
-          <h3 class="font-bold text-emerald-700 mb-2">Yes/No Questions</h3>
+        <TopicCard 
+          title="Yes/No Questions"
+          borderColorClass="border-emerald-700"
+          titleColorClass="text-emerald-700"
+        >
           <ol class="list-decimal list-inside space-y-2 text-slate-700">
             <li v-for="(sentence, index) in yesNoSentences" :key="index">
               <SentencePart 
@@ -62,10 +71,13 @@ useSeoMeta({
               >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
             </li>
           </ol>
-        </section>
+        </TopicCard>
 
-        <section class="bg-white p-6 rounded-xl shadow-md examples-card border-emerald-500">
-          <h3 class="font-bold text-emerald-700 mb-2">Question Words</h3>
+        <TopicCard 
+          title="Question Words"
+          borderColorClass="border-emerald-700"
+          titleColorClass="text-emerald-700"
+        >
           <ol class="list-decimal list-inside space-y-2 text-slate-700">
             <li v-for="(sentence, index) in questionWordsSentences" :key="index">
               <SentencePart 
@@ -75,7 +87,7 @@ useSeoMeta({
               >{{ part.text }}</SentencePart>{{ sentence.punctuation }}
             </li>
           </ol>
-        </section>
+        </TopicCard>
       </main>
 
       <AppFooter />
