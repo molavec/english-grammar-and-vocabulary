@@ -48,20 +48,18 @@ const faqs = [
 </script>
 
 <template>
-  <section class="mt-16 mb-12">
-    <h2 class="text-2xl font-bold text-slate-700 mb-8 flex items-center gap-2">
-      Frequently Asked Questions
-    </h2>
-    
-    <div class="grid gap-6 lg:grid-cols-2">
-      <div 
-        v-for="(faq, index) in faqs" 
-        :key="index"
-        class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
-      >
-        <h3 class="text-lg font-semibold text-slate-800 mb-2" v-html="faq.question"></h3>
-        <p class="text-slate-600 leading-relaxed text-sm" v-html="faq.answer"></p>
-      </div>
+  <h2 class="text-2xl font-bold text-slate-700 mt-12 mb-8 flex items-center gap-2">
+    Frequently Asked Questions
+  </h2>
+  
+  <div class="grid gap-6 lg:grid-cols-2">
+    <div 
+      v-for="(faq, index) in faqs" 
+      :key="index"
+      class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+    >
+      <h3 class="text-lg font-semibold text-slate-800 mb-2" v-html="faq.question"></h3>
+      <p class="text-slate-600 leading-relaxed text-sm" v-html="faq.answer"></p>
     </div>
-  </section>
+  </div>
 </template>
