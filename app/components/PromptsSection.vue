@@ -11,7 +11,7 @@
     >
       <div class="mb-6">
         <NuxtLink to="/prompts/fluency-coach" class="text-amber-600 hover:underline">English Fluency Coach</NuxtLink>
-        <p>High-intensity practice for mastering tenses, phrasal verbs, and native-level pronunciation in real-world contexts.</p>
+        <p>High-intensity practice for mastering tenses using your favorite AI assistant in real-world contexts.</p>
       </div>
     </TopicCard>
   </div>
