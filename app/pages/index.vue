@@ -22,15 +22,15 @@ useSeoMeta({
       <section>
         <PromptsSection />
       </section>
+      
+      <!-- Basic Grammar -->
+      <section>
+        <BasicGrammarSection />
+      </section>
 
       <!-- Vocabulary -->
       <section>
         <VocabularySection />
-      </section>
-
-      <!-- Basic Grammar -->
-      <section>
-        <BasicGrammarSection />
       </section>
 
       <!-- Feedback -->

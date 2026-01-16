@@ -1,6 +1,6 @@
 <template>
   <h2 class="text-3xl font-bold text-slate-700 mt-12 mb-6 flex items-center gap-2">
-    <span class="px-3 py-1 bg-slate-100 rounded-lg">2</span> Vocabulary
+    <span class="px-3 py-1 bg-slate-100 rounded-lg">3</span> Vocabulary
   </h2>
   <div class="grid gap-6 md:grid-cols-2">
     <TopicCard
