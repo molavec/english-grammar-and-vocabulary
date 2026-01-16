@@ -32,7 +32,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -43,7 +43,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -54,7 +54,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -65,7 +65,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/simple" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -84,7 +84,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -95,7 +95,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
@@ -106,7 +106,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
@@ -117,7 +117,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
@@ -136,7 +136,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -147,7 +147,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
@@ -158,7 +158,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
@@ -168,7 +168,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
@@ -187,7 +187,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Affirmative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
@@ -198,7 +198,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Negative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
@@ -209,7 +209,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Interrogative</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
@@ -220,7 +220,7 @@ useSeoMeta({
               <div>
                 <div class="flex items-center gap-2">
                   <span class="block text-md uppercase font-normal text-slate-400">Question Word</span>
-                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline">See Examples</NuxtLink></span>
+                  <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
                   <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span>
