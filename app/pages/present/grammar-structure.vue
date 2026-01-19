@@ -30,7 +30,7 @@ useSeoMeta({
         <!-- Present Simple -->
         <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Simple</h3>
-          <p class="text-xs text-slate-500 mb-2">Habits & General Truths</p>
+          <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Habits & General Truths</p>
           <TenseTimeline tenseName="Present Simple" />
           <div class="space-y-4 text-sm">
             <div>
@@ -84,7 +84,7 @@ useSeoMeta({
         <!-- Present Continuous -->
         <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Continuous</h3>
-          <p class="text-xs text-slate-500 mb-2">Actions happening now</p>
+          <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Actions happening now</p>
           <TenseTimeline tenseName="Present Continuous" />
           <div class="space-y-4 text-sm">
             <div>
@@ -136,7 +136,7 @@ useSeoMeta({
         <!-- Present Perfect -->
         <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2">Present Perfect</h3>
-          <p class="text-xs text-slate-500 mb-2">Past actions, present result</p>
+          <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Past actions, present result</p>
           <TenseTimeline tenseName="Present Perfect" />
           <div class="space-y-4 text-sm">
             <div>
@@ -189,7 +189,7 @@ useSeoMeta({
         <!-- Present Perfect Continuous -->
         <BlockContainer border-color="border-green-700">
           <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Present Perf. Cont.</h3>
-          <p class="text-xs text-slate-500 mb-2">Duration up to now</p>
+          <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Duration up to now</p>
           <TenseTimeline tenseName="Present Perfect Continuous" />
           <div class="space-y-4 text-sm">
             <div>

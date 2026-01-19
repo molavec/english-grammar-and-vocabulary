@@ -27,7 +27,7 @@ useSeoMeta({
           <!-- Past Simple -->
           <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Simple</h3>
-            <p class="text-xs text-slate-500 mb-2">Finished past actions</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Finished past actions</p>
             <TenseTimeline tenseName="Past Simple" />
             <div class="space-y-4 text-sm">
               <div>
@@ -80,7 +80,7 @@ useSeoMeta({
           <!-- Past Continuous -->
           <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Continuous</h3>
-            <p class="text-xs text-slate-500 mb-2">Interrupted past actions</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Interrupted past actions</p>
             <TenseTimeline tenseName="Past Continuous" />
             <div class="space-y-4 text-sm">
               <div>
@@ -133,7 +133,7 @@ useSeoMeta({
           <!-- Past Perfect -->
           <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2">Past Perfect</h3>
-            <p class="text-xs text-slate-500 mb-2">Past before another past</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Past before another past</p>
             <TenseTimeline tenseName="Past Perfect" />
             <div class="space-y-4 text-sm">
               <div>
@@ -185,7 +185,7 @@ useSeoMeta({
           <!-- Past Perfect Continuous -->
           <BlockContainer border-color="border-blue-700">
             <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Past Perf. Cont.</h3>
-            <p class="text-xs text-slate-500 mb-2">Ongoing past before event</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Ongoing past before event</p>
             <TenseTimeline tenseName="Past Perfect Continuous" />
             <div class="space-y-4 text-sm">
               <div>

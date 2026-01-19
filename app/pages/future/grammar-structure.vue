@@ -27,7 +27,7 @@ useSeoMeta({
           <!-- Future Simple -->
           <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Simple</h3>
-            <p class="text-xs text-slate-500 mb-2">Predictions & Promises</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Predictions & Promises</p>
             <TenseTimeline tenseName="Future Simple" />
             <div class="space-y-4 text-sm">
               <div>
@@ -79,7 +79,7 @@ useSeoMeta({
           <!-- Future Continuous -->
           <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Continuous</h3>
-            <p class="text-xs text-slate-500 mb-2">Future in-progress actions</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Future in-progress actions</p>
             <TenseTimeline tenseName="Future Continuous" />
             <div class="space-y-4 text-sm">
               <div>
@@ -132,7 +132,7 @@ useSeoMeta({
           <!-- Future Perfect -->
           <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2">Future Perfect</h3>
-            <p class="text-xs text-slate-500 mb-2">Finished by future point</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Finished by future point</p>
             <TenseTimeline tenseName="Future Perfect" />
             <div class="space-y-4 text-sm">
               <div>
@@ -185,7 +185,7 @@ useSeoMeta({
           <!-- Future Perfect Continuous -->
           <BlockContainer border-color="border-purple-500">
             <h3 class="font-extrabold text-lg mb-2 text-xs md:text-base">Future Perf. Cont.</h3>
-            <p class="text-xs text-slate-500 mb-2">Duration up to future point</p>
+            <p class="text-xs text-slate-500 mb-2"><b>Context:</b> Duration up to future point</p>
             <TenseTimeline tenseName="Future Perfect Continuous" />
             <div class="space-y-4 text-sm">
               <div>
