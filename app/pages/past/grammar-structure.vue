@@ -100,7 +100,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="subject">Subject</span> + <span class="auxiliary">Was/Were</span> + <span class="not">Not</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="subject">Subject</span> + <span class="auxiliary">Was/Were</span> + <span class="not">Not</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="subject">You</span> <span class="auxiliary">were</span> <span class="not">not</span> <span
                   class="main-verb">sleeping</span>. -->
@@ -111,7 +111,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="auxiliary">Was/Were</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="auxiliary">Was/Were</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="auxiliary">Were</span> <span class="subject">you</span> <span
                   class="main-verb">sleeping</span>? -->
@@ -122,7 +122,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="question-word">Question Word</span> + <span class="auxiliary">Was/Were</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Was/Were</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="question-word">Why</span> <span class="auxiliary">were</span> <span
                   class="subject">you</span> <span class="main-verb">sleeping</span>? -->
@@ -153,7 +153,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="subject">Subject</span> + <span class="auxiliary">Had</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
+                  <span class="subject">Subject</span> + <span class="auxiliary">Had</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="subject">I</span> <span class="auxiliary">had</span> <span class="not">not</span> <span
                   class="main-verb">left</span>. -->
@@ -164,7 +164,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                  <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="auxiliary">Had</span> <span class="subject">I</span> <span class="main-verb">left</span>? -->
               </div>
@@ -174,7 +174,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="question-word">Question Word</span> + <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="question-word">Where</span> <span class="auxiliary">had</span> <span class="subject">I</span>
                 <span class="main-verb">left</span>? -->
@@ -205,7 +205,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="subject">Subject</span> + <span class="auxiliary">Had</span> + <span class="not">Not</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="subject">Subject</span> + <span class="auxiliary">Had</span> + <span class="not">Not</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="subject">She</span> <span class="auxiliary">had</span> <span class="not">not</span> <span
                   class="auxiliary">been</span> <span class="main-verb">waiting</span>. -->
@@ -216,7 +216,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="auxiliary">Had</span> <span class="subject">she</span> <span class="auxiliary">been</span>
                 <span class="main-verb">waiting</span>? -->
@@ -227,7 +227,7 @@ useSeoMeta({
                   <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/past/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
                 </div>
                 <div class="text-slate-500 mb-1">
-                  <span class="question-word">Question Word</span> + <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                  <span class="question-word">Question Word</span> + <span class="auxiliary">Had</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
                 </div>
                 <!-- <span class="question-word">How long</span> <span class="auxiliary">had</span> <span
                   class="subject">she</span> <span class="auxiliary">been</span> <span class="main-verb">waiting</span>? -->

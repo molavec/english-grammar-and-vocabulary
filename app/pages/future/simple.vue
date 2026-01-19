@@ -36,7 +36,7 @@ useSeoMeta({
               <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
             </div>
             <div class="text-slate-500 mb-1">
-              <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
+              <span class="subject">Subject</span> + <span class="auxiliary">Will</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
             </div>
           </div>
 
@@ -68,7 +68,7 @@ useSeoMeta({
               <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
             </div>
             <div class="text-slate-500 mb-1">
-              <span class="subject">Subject</span> + <span class="auxiliary">Auxiliary</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
+              <span class="subject">Subject</span> + <span class="auxiliary">Will</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
             </div>
           </div>
 
@@ -100,7 +100,7 @@ useSeoMeta({
               <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
             </div>
             <div class="text-slate-500 mb-1">
-              <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+              <span class="auxiliary">Will</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
             </div>
           </div>
 
@@ -132,7 +132,7 @@ useSeoMeta({
               <span class="block text-[10px] uppercase font-normal text-slate-400">Structure</span>
             </div>
             <div class="text-slate-500 mb-1">
-              <span class="question-word">Question Word</span> + <span class="auxiliary">Auxiliary</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+              <span class="question-word">Question Word</span> + <span class="auxiliary">Will</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
             </div>
           </div>
 

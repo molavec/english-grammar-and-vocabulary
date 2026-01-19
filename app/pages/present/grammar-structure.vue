@@ -72,7 +72,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/simple" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="question-word">Question Word</span> + <span class="auxiliary">Do/Does</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                <span class="question-word">Question Word</span> + <span class="auxiliary">Do/Does</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="question-word">What</span> <span class="auxiliary">does</span> <span
                 class="subject">she</span> <span class="main-verb">eat</span>? -->
@@ -104,7 +104,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="subject">Subject</span> + <span class="auxiliary">Am/Is/Are</span> + <span class="not">Not</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="subject">Subject</span> + <span class="auxiliary">Am/Is/Are</span> + <span class="not">Not</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="subject">I</span> <span class="auxiliary">am</span> <span class="not">not</span> <span
                 class="main-verb">working</span>. -->
@@ -115,7 +115,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="auxiliary">Am/Is/Are</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="auxiliary">Am/Is/Are</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="auxiliary">Am</span> <span class="subject">I</span> <span class="main-verb">working</span>? -->
             </div>
@@ -125,7 +125,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="question-word">Question Word</span> + <span class="auxiliary">Am/Is/Are</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="question-word">Question Word</span> + <span class="auxiliary">Am/Is/Are</span> + <span class="subject">Subject</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="question-word">Where</span> <span class="auxiliary">am</span> <span class="subject">I</span>
               <span class="main-verb">working</span>? -->
@@ -156,7 +156,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="subject">Subject</span> + <span class="auxiliary">Have/Has</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span>
+                <span class="subject">Subject</span> + <span class="auxiliary">Have/Has</span> + <span class="not">Not</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="subject">They</span> <span class="auxiliary">have</span> <span class="not">not</span> <span
                 class="main-verb">finished</span>. -->
@@ -167,7 +167,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="auxiliary">Have</span> <span class="subject">they</span> <span
                 class="main-verb">finished</span>? -->
@@ -178,7 +178,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="question-word">Question Word</span> + <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span>
+                <span class="question-word">Question Word</span> + <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="main-verb">Main Verb</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="question-word">What</span> <span class="auxiliary">have</span> <span
                 class="subject">they</span> <span class="main-verb">finished</span>? -->
@@ -209,7 +209,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="subject">Subject</span> + <span class="auxiliary">Have/Has</span> + <span class="not">Not</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="subject">Subject</span> + <span class="auxiliary">Have/Has</span> + <span class="not">Not</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="subject">He</span> <span class="auxiliary">has</span> <span class="not">not</span> <span
                 class="auxiliary">been</span> <span class="main-verb">studying</span>. -->
@@ -220,7 +220,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="auxiliary">Has</span> <span class="subject">he</span> <span class="auxiliary">been</span>
               <span class="main-verb">studying</span>? -->
@@ -231,7 +231,7 @@ useSeoMeta({
                 <span class="block text-[10px] uppercase font-normal text-slate-400"><NuxtLink to="/present/perfect-continuous" class="print-hidden underline hover:text-blue-500 hover:font-bold">See Examples</NuxtLink></span>
               </div>
               <div class="text-slate-500 mb-1">
-                <span class="question-word">Question Word</span> + <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span>
+                <span class="question-word">Question Word</span> + <span class="auxiliary">Have/Has</span> + <span class="subject">Subject</span> + <span class="auxiliary">Been</span> + <span class="main-verb text-green-600">Verb + ing</span> + <span class="complement">Complement</span>
               </div>
               <!-- <span class="question-word">Why</span> <span class="auxiliary">has</span> <span class="subject">he</span>
               <span class="auxiliary">been</span> <span class="main-verb">studying</span>? -->
