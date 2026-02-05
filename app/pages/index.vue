@@ -1,6 +1,6 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'English Cheat Sheets',
+  title: 'English Grammar & Vocabulary',
   description: 'Explore vocabulary, examples of English tenses grouped by category.'
 })
 </script>
@@ -12,9 +12,9 @@ useSeoMeta({
       <div class="flex items-center justify-center gap-2 mb-6">
         <img src="/favicon.svg" alt="Cheat Sheets for grammar and vocabulary in English" class="w-16 h-16">  
       </div>
-
+      
       <PageTitle 
-        title="English Cheat Sheets" 
+        title="English Grammar & Vocabulary" 
         description="Explore vocabulary, examples of English tenses grouped by category." 
       />
 
